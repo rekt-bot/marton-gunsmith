@@ -105,11 +105,11 @@ export function PvpTtkPanel({
             Runner Base <span className="text-fg-soft">120 HP</span> + Modular Shields (
             <span className="text-fg-soft">+20 HP / slot</span>) ·{' '}
             <span className="text-fg">
-              {summary.perShotBodyDamage.toFixed(1)} body
+              {Number(summary.perShotBodyDamage.toFixed(2))} body
             </span>{' '}
             /{' '}
             <span className="text-stat-up">
-              {summary.perShotCritDamage.toFixed(1)} crit ({summary.precisionMultiplier.toFixed(2)}×)
+              {Number(summary.perShotCritDamage.toFixed(2))} crit ({summary.precisionMultiplier.toFixed(2)}×)
             </span>
             {summary.pelletCount > 1 && (
               <span className="text-fg-muted"> · {summary.pelletCount.toFixed(0)} pellets/shot</span>
@@ -485,11 +485,11 @@ function RangeFalloffChart({
     return Math.ceil(m * 4) / 4;
   }, [pts, plotTiers]);
 
-  const W = 760;
-  const H = 260;
-  const PAD_L = 48;
-  const PAD_R = 20;
-  const PAD_T = 16;
+  const W = 780;
+  const H = 264;
+  const PAD_L = 76;
+  const PAD_R = 24;
+  const PAD_T = 18;
   const PAD_B = 34;
   const plotW = W - PAD_L - PAD_R;
   const plotH = H - PAD_T - PAD_B;

@@ -242,7 +242,8 @@ function buildProfile(
   if (magStat > 0) {
     magazineCapacity = Math.max(1, Math.floor(magStat / ammoPerShot));
   } else if (voltDrain > 0) {
-    magazineCapacity = Math.max(1, Math.floor(100 / voltDrain));
+    // In Marathon, Volt weapons can fire as long as remaining battery > 0% (emptying on the final shot)
+    magazineCapacity = Math.max(1, Math.ceil((100 - 1e-6) / voltDrain));
   }
   const reloadSeconds = statGetter('Reload Time') ?? 2.2;
 

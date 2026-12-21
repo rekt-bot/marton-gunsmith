@@ -58,6 +58,8 @@ export function InventoryCell({
       {imgSrc && (
         <img
           alt=""
+          width={80}
+          height={80}
           loading="lazy"
           src={imgSrc}
           className={[
@@ -322,6 +324,8 @@ export function ItemsPage({
             />
           </div>
           <input
+            id="items-search"
+            name="q"
             type="search"
             placeholder="Search"
             aria-label="Search"
