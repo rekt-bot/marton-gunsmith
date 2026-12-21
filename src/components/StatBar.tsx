@@ -9,6 +9,12 @@ export interface StatBarChange {
   builtFill?: number;
 }
 
+export interface StatBarCollapsible {
+  collapsed: boolean;
+  onToggle: () => void;
+  controlsId: string;
+}
+
 export function StatBar({
   label,
   value,
@@ -18,6 +24,7 @@ export function StatBar({
   first = false,
   animate = false,
   small = false,
+  collapsible,
 }: {
   label: string;
   value?: string;
@@ -27,6 +34,7 @@ export function StatBar({
   first?: boolean;
   animate?: boolean;
   small?: boolean;
+  collapsible?: StatBarCollapsible;
 }) {
   const clamp = (v: number) => Math.min(100, Math.max(0, v));
   const baseFill = clamp(fill ?? 0);
@@ -44,6 +52,89 @@ export function StatBar({
   const minBuiltFinal = Math.min(builtFill, finalFill);
   const maxBuiltFinal = Math.max(builtFill, finalFill);
 
+  const valueNode = value !== undefined && (
+    <span
+      className={[
+        'font-uav',
+        small ? 'text-[0.93rem]' : 'text-[1.08rem]',
+        icon ? 'flex items-center gap-0.75' : '',
+      ]
+        .filter(Boolean)
+        .join(' ')}
+    >
+      {icon && <img width={40} height={40} alt="" src={icon} className="w-5 invert" />}
+      <span>
+        {value}
+        {change && <TrendArrow up={change.up} small />}
+      </span>
+    </span>
+  );
+
+  const barNode = fill !== undefined && (
+    <span className="relative mt-1 block h-1 w-full overflow-hidden bg-track">
+      <span
+        className={`absolute inset-0 block origin-left bg-fg-muted ${animClass}`}
+        style={{ transform: `translateX(0%) scaleX(${minBaseBuilt / 100})` }}
+      />
+      <span
+        className={`absolute inset-0 block origin-left ${builtBarClass} ${animClass}`}
+        style={{
+          transform: `translateX(${minBaseBuilt}%) scaleX(${(maxBaseBuilt - minBaseBuilt) / 100})`,
+        }}
+      />
+      <span
+        className={`absolute inset-0 block origin-left ${sitBarClass} ${animClass}`}
+        style={{
+          transform: `translateX(${minBuiltFinal}%) scaleX(${(maxBuiltFinal - minBuiltFinal) / 100})`,
+        }}
+      />
+    </span>
+  );
+
+  if (collapsible) {
+    return (
+      <button
+        type="button"
+        aria-expanded={!collapsible.collapsed}
+        aria-controls={collapsible.controlsId}
+        onClick={collapsible.onToggle}
+        className={[
+          'group block w-full cursor-pointer text-left focus-visible:outline focus-visible:outline-offset-4 focus-visible:outline-fg-muted',
+          !first ? 'mt-1.5' : '',
+        ]
+          .filter(Boolean)
+          .join(' ')}
+      >
+        <span className="flex items-end justify-between gap-2">
+          <span className="flex flex-wrap items-center gap-x-2 text-lg">
+            <span className="inline-flex items-center gap-2 transition-colors group-hover:text-white">
+              <span>{label}</span>
+              <svg
+                viewBox="0 0 10 6"
+                aria-hidden="true"
+                className={[
+                  'w-2.5 shrink-0 fill-current text-fg-subtle transition-transform duration-150 group-hover:text-fg motion-reduce:transition-none',
+                  collapsible.collapsed ? '-rotate-90' : '',
+                ]
+                  .filter(Boolean)
+                  .join(' ')}
+              >
+                <path d="M0 0h10L5 6z" />
+              </svg>
+            </span>
+            {change && change.parts.length > 0 && (
+              <span>
+                <DeltaPartsText parts={change.parts} />
+              </span>
+            )}
+          </span>
+          {valueNode}
+        </span>
+        {barNode}
+      </button>
+    );
+  }
+
   return (
     <>
       <div className={['flex items-end justify-between', !first ? 'mt-1.5' : ''].filter(Boolean).join(' ')}>
@@ -55,44 +146,9 @@ export function StatBar({
             </span>
           )}
         </p>
-        {value !== undefined && (
-          <span
-            className={[
-              'font-uav',
-              small ? 'text-[0.93rem]' : 'text-[1.08rem]',
-              icon ? 'flex items-center gap-0.75' : '',
-            ]
-              .filter(Boolean)
-              .join(' ')}
-          >
-            {icon && <img width={40} height={40} alt="" src={icon} className="w-5 invert" />}
-            <span>
-              {value}
-              {change && <TrendArrow up={change.up} small />}
-            </span>
-          </span>
-        )}
+        {valueNode}
       </div>
-      {fill !== undefined && (
-        <div className="relative mt-1 h-1 w-full overflow-hidden bg-track">
-          <div
-            className={`absolute inset-0 origin-left bg-fg-muted ${animClass}`}
-            style={{ transform: `translateX(0%) scaleX(${minBaseBuilt / 100})` }}
-          />
-          <div
-            className={`absolute inset-0 origin-left ${builtBarClass} ${animClass}`}
-            style={{
-              transform: `translateX(${minBaseBuilt}%) scaleX(${(maxBaseBuilt - minBaseBuilt) / 100})`,
-            }}
-          />
-          <div
-            className={`absolute inset-0 origin-left ${sitBarClass} ${animClass}`}
-            style={{
-              transform: `translateX(${minBuiltFinal}%) scaleX(${(maxBuiltFinal - minBuiltFinal) / 100})`,
-            }}
-          />
-        </div>
-      )}
+      {barNode}
     </>
   );
 }

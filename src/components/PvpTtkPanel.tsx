@@ -9,7 +9,7 @@ import {
 } from '../engine/ttk';
 import { TrendArrow } from './RichText';
 
-function useIsMobile(query = '(max-width: 639px)'): boolean {
+function useMediaMatch(query: string): boolean {
   const [matches, setMatches] = React.useState(() =>
     typeof window !== 'undefined' ? window.matchMedia(query).matches : false,
   );
@@ -25,6 +25,25 @@ function useIsMobile(query = '(max-width: 639px)'): boolean {
   return matches;
 }
 
+function useContainerWidth(ref: React.RefObject<HTMLElement | null>, fallback = 520): number {
+  const [width, setWidth] = React.useState(fallback);
+
+  React.useLayoutEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const measure = () => {
+      const w = el.getBoundingClientRect().width;
+      if (w > 0) setWidth(w);
+    };
+    measure();
+    const ro = new ResizeObserver(measure);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [ref]);
+
+  return width;
+}
+
 export function PvpTtkPanel({
   weapon,
   results,
@@ -38,7 +57,11 @@ export function PvpTtkPanel({
   chargingMode: boolean;
   shieldsRef: PvpShieldsReference;
 }) {
-  const isMobile = useIsMobile();
+  const panelRef = React.useRef<HTMLElement>(null);
+  const panelWidth = useContainerWidth(panelRef);
+  const isTouchPrimary = useMediaMatch('(hover: none)');
+  const isNarrow = panelWidth < 420;
+  const isCompact = panelWidth < 672;
   const [viewMode, setViewMode] = React.useState<'bars' | 'distance'>('bars');
   const [distanceMeters, setDistanceMeters] = React.useState<number>(0);
   const [chargeMode, setChargeMode] = React.useState<ChargeFireMode>('tap');
@@ -83,11 +106,11 @@ export function PvpTtkPanel({
   const maxDistSlider = Math.max(20, Math.ceil(summary.rangeEnd * 1.15));
   const activeTier = summary.tiers.find((t) => t.tier.id === activeTierId) ?? null;
 
-  // Responsive evenly-spaced tick marks & chart ceiling so ticks never collide at any viewport width
+  // Responsive evenly-spaced tick marks & chart ceiling so ticks never collide at any panel width
   const { ticks, scaleMaxSeconds } = React.useMemo(() => {
     const rawMax = summary.maxChartSeconds;
     const niceSteps = [0.25, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 4.0, 5.0];
-    const maxIntervals = isMobile ? 3 : 5;
+    const maxIntervals = isNarrow ? 3 : isCompact ? 4 : 5;
     const step =
       niceSteps.find((s) => Math.ceil(rawMax / s) <= maxIntervals) ??
       Math.ceil(rawMax / maxIntervals);
@@ -98,11 +121,11 @@ export function PvpTtkPanel({
       arr.push(Number((i * step).toFixed(2)));
     }
     return { ticks: arr, scaleMaxSeconds: scaleMax };
-  }, [summary.maxChartSeconds, isMobile]);
+  }, [summary.maxChartSeconds, isNarrow, isCompact]);
 
   const toggleBtnClass = (active: boolean, extra = '') =>
     [
-      'cursor-pointer border px-2.5 py-1.5 sm:py-1 text-xs sm:text-sm transition-colors text-center',
+      'cursor-pointer border px-2.5 py-1.5 @sm:py-1 text-xs @sm:text-sm transition-colors text-center',
       active
         ? 'border-fg bg-fg text-bg font-semibold'
         : 'border-divider bg-surface text-fg-soft hover:border-fg-muted',
@@ -113,22 +136,23 @@ export function PvpTtkPanel({
 
   return (
     <section
+      ref={panelRef}
       aria-labelledby="pvp-ttk-heading"
-      className="mt-8 min-w-0 border border-divider bg-surface-dark p-3.5 sm:p-5 [grid-area:ttk]"
+      className="@container min-w-0 border border-divider bg-surface-dark p-3.5 @sm:p-4 @2xl:p-5"
     >
       {/* Top Header Row */}
-      <div className="flex flex-col gap-3 border-b border-divider/60 pb-3.5 sm:flex-row sm:flex-wrap sm:items-start sm:justify-between sm:gap-4">
+      <div className="flex flex-col gap-3 border-b border-divider/60 pb-3.5 @2xl:flex-row @2xl:flex-wrap @2xl:items-start @2xl:justify-between @2xl:gap-4">
         <div className="min-w-0">
           <div className="flex items-center gap-2">
             <span className="inline-block size-2.5 shrink-0 bg-[#d0ff0b]" aria-hidden="true" />
             <h2
               id="pvp-ttk-heading"
-              className="font-display text-base leading-snug tracking-wide text-fg uppercase sm:text-lg"
+              className="font-display text-base leading-snug tracking-wide text-fg uppercase @sm:text-lg"
             >
               PvP Time-To-Kill (TTK) vs Shield Tiers
             </h2>
           </div>
-          <p className="mt-1 text-xs leading-relaxed text-fg-subtle sm:text-sm">
+          <p className="mt-1 text-xs leading-relaxed text-fg-subtle @sm:text-sm">
             Runner Base <span className="text-fg-soft">120 HP</span> + Shields (
             <span className="text-fg-soft">+20/slot</span>) ·{' '}
             <span className="text-fg">{Number(summary.perShotBodyDamage.toFixed(2))} body</span> /{' '}
@@ -147,9 +171,9 @@ export function PvpTtkPanel({
           </p>
         </div>
 
-        {/* View Mode Switcher (Full-width 2-col segmented control on mobile) */}
+        {/* View Mode Switcher (2-col segmented control in column/mobile, inline when wide) */}
         <div
-          className="grid w-full grid-cols-2 gap-1.5 sm:flex sm:w-auto sm:items-center"
+          className="grid w-full grid-cols-2 gap-1.5 @2xl:flex @2xl:w-auto @2xl:items-center"
           role="group"
           aria-label="TTK chart view"
         >
@@ -171,14 +195,14 @@ export function PvpTtkPanel({
       </div>
 
       {/* Interactive Controls Bar (Distance, Charge Stages, Spool Mode) */}
-      <div className="mt-3.5 flex flex-col gap-3 border-b border-divider/40 pb-3.5 text-sm sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:gap-4">
-        {/* Distance Slider (2-line full-width thumb slider on mobile, inline on desktop) */}
-        <div className="flex w-full flex-col gap-1.5 sm:w-auto sm:flex-row sm:flex-wrap sm:items-center sm:gap-3">
-          <div className="flex items-center justify-between gap-2 sm:justify-start sm:gap-3">
-            <label htmlFor="ttk-distance-slider" className="text-xs text-fg-subtle sm:text-sm">
+      <div className="mt-3.5 flex flex-col gap-3 border-b border-divider/40 pb-3.5 text-sm @2xl:flex-row @2xl:flex-wrap @2xl:items-center @2xl:justify-between @2xl:gap-4">
+        {/* Distance Slider */}
+        <div className="flex w-full flex-col gap-1.5 @sm:flex-row @sm:flex-wrap @sm:items-center @sm:gap-3 @2xl:w-auto">
+          <div className="flex items-center justify-between gap-2 @sm:justify-start @sm:gap-3">
+            <label htmlFor="ttk-distance-slider" className="text-xs text-fg-subtle @sm:text-sm">
               DISTANCE
             </label>
-            <div className="flex items-center gap-2 sm:hidden">
+            <div className="flex items-center gap-2 @sm:hidden">
               <span className="font-uav text-xs text-fg tabular-nums">
                 {distanceMeters === 0 ? 'POINT-BLANK' : `${distanceMeters}M`}
               </span>
@@ -207,7 +231,7 @@ export function PvpTtkPanel({
             step={1}
             value={distanceMeters}
             onChange={(e) => setDistanceMeters(e.currentTarget.valueAsNumber)}
-            className="stacks w-full sm:w-44"
+            className="stacks w-full @sm:min-w-28 @sm:flex-1 @2xl:w-44 @2xl:flex-none"
             style={
               {
                 '--fill': `${(distanceMeters / maxDistSlider) * 100}%`,
@@ -215,13 +239,13 @@ export function PvpTtkPanel({
             }
           />
 
-          <div className="hidden items-center gap-2.5 sm:flex">
+          <div className="hidden items-center gap-2.5 @sm:flex">
             <span className="font-uav text-sm text-fg tabular-nums">
               {distanceMeters === 0 ? 'POINT-BLANK' : `${distanceMeters}M`}
             </span>
             {distanceMeters > summary.rangeStart && (
               <span className="border border-stat-down/50 bg-stat-down/10 px-1.5 py-0.5 text-xs text-stat-down">
-                {Math.round(summary.distanceDamageScale * 100)}% DMG FALLOFF
+                {Math.round(summary.distanceDamageScale * 100)}% DMG
               </span>
             )}
             {distanceMeters > 0 && (
@@ -240,20 +264,20 @@ export function PvpTtkPanel({
         {(summary.hasOptionalChargeStages ||
           ((summary.isMandatoryCharge || chargeMode !== 'tap') && summary.activeChargeSeconds > 0) ||
           summary.hasVariableRpm) && (
-          <div className="flex w-full flex-wrap items-center gap-1.5 sm:w-auto sm:gap-2">
+          <div className="flex w-full flex-wrap items-center gap-1.5 @2xl:w-auto @2xl:gap-2">
             {summary.hasOptionalChargeStages && (
               <div
-                className="flex w-full flex-wrap items-center gap-1 sm:w-auto"
+                className="flex w-full flex-wrap items-center gap-1 @sm:w-auto"
                 role="group"
                 aria-label="Charge fire mode"
               >
-                <span className="mr-1 w-full text-[0.7rem] text-fg-subtle uppercase sm:w-auto sm:text-xs">
+                <span className="mr-1 w-full text-[0.7rem] text-fg-subtle uppercase @sm:w-auto @sm:text-xs">
                   FIRE MODE
                 </span>
                 <button
                   type="button"
                   onClick={() => setChargeMode('tap')}
-                  className={toggleBtnClass(chargeMode === 'tap', 'flex-1 sm:flex-initial')}
+                  className={toggleBtnClass(chargeMode === 'tap', 'flex-1 @sm:flex-initial')}
                 >
                   Tap-Fire
                 </button>
@@ -264,7 +288,7 @@ export function PvpTtkPanel({
                     onClick={() => setChargeMode(`stage-${st.stage}`)}
                     className={toggleBtnClass(
                       chargeMode === `stage-${st.stage}`,
-                      'flex-1 sm:flex-initial',
+                      'flex-1 @sm:flex-initial',
                     )}
                   >
                     Stage {st.stage}
@@ -279,7 +303,7 @@ export function PvpTtkPanel({
                 type="button"
                 aria-pressed={includeInitialCharge}
                 onClick={() => setIncludeInitialCharge((v) => !v)}
-                className={toggleBtnClass(includeInitialCharge, 'w-full sm:w-auto')}
+                className={toggleBtnClass(includeInitialCharge, 'w-full @sm:w-auto')}
               >
                 {includeInitialCharge
                   ? `+ Pre-Charge (${summary.activeChargeSeconds.toFixed(2)}S)`
@@ -289,7 +313,7 @@ export function PvpTtkPanel({
 
             {summary.hasVariableRpm && (
               <div
-                className="grid w-full grid-cols-2 gap-1 sm:flex sm:w-auto sm:items-center"
+                className="grid w-full grid-cols-2 gap-1 @sm:flex @sm:w-auto @sm:items-center"
                 role="group"
                 aria-label="Rate of fire spool mode"
               >
@@ -314,7 +338,7 @@ export function PvpTtkPanel({
       </div>
 
       {/* Legend */}
-      <div className="mt-3 flex flex-col gap-1.5 text-xs text-fg-subtle sm:flex-row sm:flex-wrap sm:items-center sm:justify-between sm:gap-2">
+      <div className="mt-3 flex flex-col gap-1.5 text-xs text-fg-subtle @sm:flex-row @sm:flex-wrap @sm:items-center @sm:justify-between @sm:gap-2">
         <div className="flex flex-wrap items-center gap-x-3.5 gap-y-1">
           <span className="flex items-center gap-1.5">
             <span className="inline-block h-2.5 w-4 shrink-0 bg-[#01df83]" />
@@ -329,7 +353,7 @@ export function PvpTtkPanel({
             <span>Stock Base</span>
           </span>
         </div>
-        <span className="text-[0.72rem] sm:text-xs">
+        <span className="text-[0.72rem] @sm:text-xs">
           Range: <strong className="text-fg-soft">{summary.rangeStart.toFixed(1)}M</strong> · Falloff End:{' '}
           <strong className="text-fg-soft">{summary.rangeEnd.toFixed(1)}M</strong>
         </span>
@@ -337,10 +361,10 @@ export function PvpTtkPanel({
 
       {/* VIEW 1: SHIELD TIER GRAPH + BREAKPOINT MATRIX */}
       {viewMode === 'bars' ? (
-        <div className="mt-3.5 sm:mt-4">
-          {/* Scale Header: Full-width scale on mobile (< md), 3-column aligned on >= md */}
-          <div className="grid grid-cols-1 items-end gap-3 pb-1.5 text-xs text-fg-subtle md:grid-cols-[12.5rem_1fr_11.5rem]">
-            <span className="hidden md:block">SHIELD TIER / EHP</span>
+        <div className="mt-3.5 @sm:mt-4">
+          {/* Scale Header: Full-width scale in column/mobile (< @2xl), 3-column aligned when >= @2xl */}
+          <div className="grid grid-cols-1 items-end gap-3 pb-1.5 text-xs text-fg-subtle @2xl:grid-cols-[12.5rem_1fr_11.5rem]">
+            <span className="hidden @2xl:block">SHIELD TIER / EHP</span>
             <div className="relative h-4 w-full">
               {ticks.map((tick, idx) => {
                 const leftPct = (tick / scaleMaxSeconds) * 100;
@@ -350,20 +374,20 @@ export function PvpTtkPanel({
                   <span
                     key={tick}
                     className={[
-                      'absolute bottom-0 font-uav text-[0.68rem] whitespace-nowrap tabular-nums sm:text-[0.72rem]',
+                      'absolute bottom-0 font-uav text-[0.68rem] whitespace-nowrap tabular-nums @sm:text-[0.72rem]',
                       isFirst ? 'left-0' : isLast ? 'right-0' : '-translate-x-1/2',
                     ].join(' ')}
                     style={isFirst || isLast ? undefined : { left: `${leftPct}%` }}
                   >
-                    {tick.toFixed(isMobile && (tick * 2) % 1 === 0 ? 1 : 2)}S
+                    {tick.toFixed(isNarrow && (tick * 2) % 1 === 0 ? 1 : 2)}S
                   </span>
                 );
               })}
             </div>
-            <span className="hidden text-right md:block">OPTIMAL / MIX / BODY</span>
+            <span className="hidden text-right @2xl:block">OPTIMAL / MIX / BODY</span>
           </div>
 
-          {/* Bars Rows: Stacked full-width bar cards on mobile (< md), 3-column table rows on >= md */}
+          {/* Bars Rows: Stacked full-width bar cards when < @2xl, 3-column table rows when >= @2xl */}
           <div className="flex flex-col divide-y divide-divider/35 border-t border-divider/60">
             {summary.tiers.map((row: TierTtkResult) => {
               const optPct = Math.min(100, (row.optimalTtk / scaleMaxSeconds) * 100);
@@ -405,17 +429,17 @@ export function PvpTtkPanel({
                     }
                   }}
                   className={[
-                    'group grid grid-cols-1 gap-1.5 py-2.5 transition-colors hover:bg-surface/60 md:grid-cols-[12.5rem_1fr_11.5rem] md:items-center md:gap-3',
+                    'group grid grid-cols-1 gap-1.5 py-2.5 transition-colors hover:bg-surface/60 @2xl:grid-cols-[12.5rem_1fr_11.5rem] @2xl:items-center @2xl:gap-3',
                     isSelected ? 'bg-surface/40' : '',
                   ]
                     .filter(Boolean)
                     .join(' ')}
                 >
-                  {/* Top (Mobile) / Left (Desktop): Shield Label, EHP & Mobile Optimal/Body Readout */}
-                  <div className="flex items-center justify-between gap-2 min-w-0">
-                    <div className="flex items-center gap-2 min-w-0">
+                  {/* Top (< @2xl) / Left (>= @2xl): Shield Label, EHP & Compact Optimal/Body Readout */}
+                  <div className="flex min-w-0 items-center justify-between gap-2">
+                    <div className="flex min-w-0 items-center gap-2">
                       <span
-                        className="h-5 w-1.5 shrink-0 md:h-7"
+                        className="h-5 w-1.5 shrink-0 @2xl:h-7"
                         style={{ backgroundColor: row.tier.color }}
                         aria-hidden="true"
                       />
@@ -424,11 +448,11 @@ export function PvpTtkPanel({
                           <span className="truncate text-sm font-semibold text-fg">
                             {row.tier.shortLabel}
                           </span>
-                          <span className="text-xs text-fg-subtle md:hidden">
+                          <span className="text-xs text-fg-subtle @2xl:hidden">
                             <span className="font-uav text-fg-soft">{row.tier.totalEhp}</span> HP
                           </span>
                         </div>
-                        <p className="hidden truncate text-xs text-fg-subtle md:block">
+                        <p className="hidden truncate text-xs text-fg-subtle @2xl:block">
                           <span className="font-uav text-fg-soft">{row.tier.totalEhp}</span> HP
                           {row.tier.effectiveShieldHp > 0
                             ? ` (120+${row.tier.effectiveShieldHp})`
@@ -437,8 +461,8 @@ export function PvpTtkPanel({
                       </div>
                     </div>
 
-                    {/* Mobile-only right-aligned Optimal / Body time readout */}
-                    <div className="flex shrink-0 items-center gap-1 font-uav text-xs text-fg tabular-nums md:hidden">
+                    {/* Compact right-aligned Optimal / Body time readout (< @2xl) */}
+                    <div className="flex shrink-0 items-center gap-1 font-uav text-xs text-fg tabular-nums @2xl:hidden">
                       <span>{fmtSec(row.optimalTtk)}</span>
                       <span className="text-fg-subtle">/</span>
                       <span className="text-fg-muted">{fmtSec(row.bodyTtk)}</span>
@@ -446,7 +470,7 @@ export function PvpTtkPanel({
                   </div>
 
                   {/* Center: Full-Width Dual Bar Chart */}
-                  <div className="relative flex min-h-7 items-center overflow-hidden bg-track/45 py-1 md:h-8 md:py-0">
+                  <div className="relative flex min-h-7 items-center overflow-hidden bg-track/45 py-1 @2xl:h-8 @2xl:py-0">
                     {/* Vertical gridlines */}
                     {ticks.map((tick) => (
                       <div
@@ -482,12 +506,12 @@ export function PvpTtkPanel({
                     )}
 
                     {/* Inline Badges on Bar */}
-                    <div className="relative z-10 mx-1.5 flex flex-wrap items-center gap-1.5 text-[0.7rem] drop-shadow-[0_1px_2px_rgba(0,0,0,0.95)] sm:ml-2 sm:gap-2 sm:text-xs">
+                    <div className="relative z-10 mx-1.5 flex flex-wrap items-center gap-1.5 text-[0.7rem] drop-shadow-[0_1px_2px_rgba(0,0,0,0.95)] @sm:ml-2 @sm:gap-2 @sm:text-xs">
                       <span className="bg-surface-dark/85 px-1.5 py-0.5 font-uav text-fg tabular-nums">
                         {fmtSec(row.optimalTtk)}
                       </span>
                       {row.optimalOneTap && (
-                        <span className="bg-[#d0ff0b] px-1.5 py-0.5 font-display text-[0.62rem] font-bold text-black uppercase sm:text-[0.65rem]">
+                        <span className="bg-[#d0ff0b] px-1.5 py-0.5 font-display text-[0.62rem] font-bold text-black uppercase @sm:text-[0.65rem]">
                           1-TAP
                         </span>
                       )}
@@ -510,16 +534,16 @@ export function PvpTtkPanel({
                     </div>
                   </div>
 
-                  {/* Mobile Sub-row: STK Mix + Expandable Implant Details on Tap */}
-                  <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-0.5 text-[0.72rem] text-fg-subtle tabular-nums md:hidden">
+                  {/* Compact Sub-row: STK Mix + Shield HP (< @2xl) */}
+                  <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-0.5 text-[0.72rem] text-fg-subtle tabular-nums @2xl:hidden">
                     {shotsMetaText}
                     <span className="text-[0.68rem] text-fg-subtle/80">
                       {row.tier.effectiveShieldHp > 0 ? `120 + ${row.tier.effectiveShieldHp} Shield` : 'Base HP'}
                     </span>
                   </div>
 
-                  {/* Desktop Right Column: Exact STK & Headshot Ratio Readout */}
-                  <div className="hidden md:flex md:flex-col md:items-end md:justify-center md:gap-0.5">
+                  {/* Wide Right Column (>= @2xl): Exact STK & Headshot Ratio Readout */}
+                  <div className="hidden @2xl:flex @2xl:flex-col @2xl:items-end @2xl:justify-center @2xl:gap-0.5">
                     <div className="flex items-center gap-1.5 font-uav text-sm text-fg tabular-nums">
                       <span>{fmtSec(row.optimalTtk)}</span>
                       <span className="text-xs text-fg-subtle">/</span>
@@ -549,7 +573,7 @@ export function PvpTtkPanel({
               </p>
             ) : (
               <p>
-                {isMobile ? 'Tap' : 'Hover'} any shield row for matching Marathon shield implants
+                {isTouchPrimary ? 'Tap' : 'Hover'} any shield row for matching Marathon shield implants
                 (Protector V1–V3, Reinforced Shields V1–V2, Spectre Armor) &amp; crit accuracy forgiveness.
               </p>
             )}
@@ -557,10 +581,12 @@ export function PvpTtkPanel({
         </div>
       ) : (
         /* VIEW 2: MULTI-SHIELD RANGE FALLOFF SVG CURVE */
-        <div className="mt-3.5 sm:mt-4">
+        <div className="mt-3.5 @sm:mt-4">
           <RangeFalloffChart
             summary={summary}
-            isMobile={isMobile}
+            isNarrow={isNarrow}
+            isCompact={isCompact}
+            isTouchPrimary={isTouchPrimary}
             hoverIdx={hoverDistIdx}
             onHoverIdx={setHoverDistIdx}
             selectedDistance={distanceMeters}
@@ -574,14 +600,18 @@ export function PvpTtkPanel({
 
 function RangeFalloffChart({
   summary,
-  isMobile,
+  isNarrow,
+  isCompact,
+  isTouchPrimary,
   hoverIdx,
   onHoverIdx,
   selectedDistance,
   onSelectDistance,
 }: {
   summary: ReturnType<typeof computeWeaponPvpTtk>;
-  isMobile: boolean;
+  isNarrow: boolean;
+  isCompact: boolean;
+  isTouchPrimary: boolean;
   hoverIdx: number | null;
   onHoverIdx: (idx: number | null) => void;
   selectedDistance: number;
@@ -603,21 +633,21 @@ function RangeFalloffChart({
     return Math.ceil(m * 4) / 4;
   }, [pts, plotTiers]);
 
-  // Adaptive SVG viewBox: compact 400x236 on mobile (no horizontal scroll, crisp native text sizes!), 780x264 on desktop
-  const W = isMobile ? 400 : 780;
-  const H = isMobile ? 236 : 264;
-  const PAD_L = isMobile ? 54 : 76;
-  const PAD_R = isMobile ? 14 : 24;
-  const PAD_T = isMobile ? 22 : 18;
-  const PAD_B = isMobile ? 30 : 34;
+  // Adaptive SVG viewBox proportioned to actual container width so text stays crisp at 1:1 scale
+  const W = isNarrow ? 400 : isCompact ? 520 : 780;
+  const H = isNarrow ? 236 : isCompact ? 252 : 264;
+  const PAD_L = isNarrow ? 54 : isCompact ? 62 : 76;
+  const PAD_R = isNarrow ? 14 : 20;
+  const PAD_T = isNarrow ? 22 : 20;
+  const PAD_B = isNarrow ? 30 : 34;
   const plotW = W - PAD_L - PAD_R;
   const plotH = H - PAD_T - PAD_B;
 
   const xOf = (d: number) => PAD_L + (d / Math.max(1, maxDist)) * plotW;
   const yOf = (sec: number) => PAD_T + plotH - (Math.min(maxY, sec) / Math.max(0.1, maxY)) * plotH;
 
-  const yFracs = isMobile ? [0, 0.3333, 0.6667, 1] : [0, 0.25, 0.5, 0.75, 1];
-  const xFracs = isMobile ? [0, 0.3333, 0.6667, 1] : [0, 0.25, 0.5, 0.75, 1];
+  const yFracs = isNarrow ? [0, 0.3333, 0.6667, 1] : [0, 0.25, 0.5, 0.75, 1];
+  const xFracs = isNarrow ? [0, 0.3333, 0.6667, 1] : [0, 0.25, 0.5, 0.75, 1];
   const yTicks = yFracs.map((f) => Number((maxY * f).toFixed(2)));
   const xTicks = xFracs.map((f) => Math.round(maxDist * f));
 
@@ -632,14 +662,14 @@ function RangeFalloffChart({
     return pts[idx];
   };
 
-  // Prevent Range & Falloff End labels from overlapping on narrow charts
+  // Prevent Range & Falloff End labels from overlapping on narrower charts
   const rangeX = xOf(summary.rangeStart);
   const falloffX = xOf(summary.rangeEnd);
-  const markersClose = Math.abs(falloffX - rangeX) < (isMobile ? 95 : 110);
+  const markersClose = Math.abs(falloffX - rangeX) < (isCompact ? 100 : 110);
 
   return (
     <div className="flex flex-col gap-3">
-      <div className="relative w-full overflow-hidden border border-divider/50 bg-bg/60 p-1.5 sm:p-2">
+      <div className="relative w-full overflow-hidden border border-divider/50 bg-bg/60 p-1.5 @sm:p-2">
         <svg
           viewBox={`0 0 ${W} ${H}`}
           role="img"
@@ -684,7 +714,7 @@ function RangeFalloffChart({
                 y={yOf(yt) + 3.5}
                 textAnchor="end"
                 fill="#8a8e9b"
-                fontSize={isMobile ? 9.5 : 11}
+                fontSize={isNarrow ? 9.5 : 11}
                 fontFamily="var(--font-uav)"
               >
                 {yt.toFixed(2)}s
@@ -709,7 +739,7 @@ function RangeFalloffChart({
                 y={H - 8}
                 textAnchor={idx === 0 ? 'start' : idx === xTicks.length - 1 ? 'end' : 'middle'}
                 fill="#8a8e9b"
-                fontSize={isMobile ? 9.5 : 11}
+                fontSize={isNarrow ? 9.5 : 11}
                 fontFamily="var(--font-uav)"
               >
                 {xt}M
@@ -734,10 +764,10 @@ function RangeFalloffChart({
                 y={PAD_T - 5}
                 textAnchor={markersClose ? 'end' : 'start'}
                 fill="#00e3b9"
-                fontSize={isMobile ? 9.5 : 10}
+                fontSize={isNarrow ? 9.5 : 10}
                 fontFamily="var(--font-sans)"
               >
-                {isMobile ? `${summary.rangeStart.toFixed(0)}m` : `Range ${summary.rangeStart.toFixed(0)}m`}
+                {isNarrow ? `${summary.rangeStart.toFixed(0)}m` : `Range ${summary.rangeStart.toFixed(0)}m`}
               </text>
             </g>
           )}
@@ -758,10 +788,10 @@ function RangeFalloffChart({
                 y={PAD_T - 5}
                 textAnchor={markersClose ? 'start' : 'end'}
                 fill="#e00254"
-                fontSize={isMobile ? 9.5 : 10}
+                fontSize={isNarrow ? 9.5 : 10}
                 fontFamily="var(--font-sans)"
               >
-                {isMobile
+                {isNarrow
                   ? `End ${summary.rangeEnd.toFixed(0)}m`
                   : `Falloff End ${summary.rangeEnd.toFixed(0)}m`}
               </text>
@@ -795,7 +825,7 @@ function RangeFalloffChart({
                 d={pathD}
                 fill="none"
                 stroke={t.tier.color}
-                strokeWidth={isMobile ? 2.0 : 2.2}
+                strokeWidth={isNarrow ? 2.0 : 2.2}
               />
             );
           })}
@@ -817,7 +847,7 @@ function RangeFalloffChart({
                   key={t.tier.id}
                   cx={xOf(activePoint.distance)}
                   cy={yOf(activePoint.optimalByTier[t.tier.id] ?? 0)}
-                  r={isMobile ? 3 : 3.5}
+                  r={isNarrow ? 3 : 3.5}
                   fill={t.tier.color}
                   stroke="#08080a"
                   strokeWidth={1.5}
@@ -828,14 +858,14 @@ function RangeFalloffChart({
         </svg>
       </div>
 
-      {/* Live Scrub Readout (Responsive Grid on Mobile!) */}
+      {/* Live Scrub Readout */}
       <div className="flex flex-col gap-2 text-xs text-fg-subtle">
         {activePoint ? (
-          <div className="flex flex-col gap-1.5 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3">
+          <div className="flex flex-col gap-1.5 @sm:flex-row @sm:flex-wrap @sm:items-center @sm:gap-3">
             <span className="font-uav text-fg">
               @ {activePoint.distance.toFixed(1)}M ({Math.round(activePoint.damageMultiplier * 100)}% DMG):
             </span>
-            <div className="grid grid-cols-2 gap-x-3 gap-y-1 sm:flex sm:flex-wrap sm:items-center sm:gap-3">
+            <div className="grid grid-cols-2 gap-x-3 gap-y-1 @sm:flex @sm:flex-wrap @sm:items-center @sm:gap-3">
               {plotTiers.map((t) => (
                 <span key={t.tier.id} className="flex items-center gap-1.5">
                   <span className="inline-block size-2 shrink-0" style={{ backgroundColor: t.tier.color }} />
@@ -851,7 +881,7 @@ function RangeFalloffChart({
           </div>
         ) : (
           <span>
-            {isMobile
+            {isTouchPrimary
               ? 'Tap or drag across chart to inspect Optimal TTK at any engagement distance.'
               : 'Move cursor across chart to inspect Optimal TTK at any engagement range (click to lock distance slider).'}
           </span>

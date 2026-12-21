@@ -270,23 +270,20 @@ dialog::backdrop {
   grid-template-areas:
     "image"
     "detail"
-    "mods"
-    "ttk";
+    "mods";
 }
 
 @media (width >= 64rem) {
   .builder {
     grid-template:
-      "image mods"
-      "detail mods"
-      "ttk ttk" 1fr / minmax(0, 32rem) 1fr;
+      "image mods" auto
+      "detail mods" 1fr / minmax(0, 32rem) minmax(0, 1fr);
   }
 
   .builder.expanded {
-    grid-template-areas:
-      "image image"
-      "detail mods"
-      "ttk ttk";
+    grid-template:
+      "image image" auto
+      "detail mods" 1fr / minmax(0, 32rem) minmax(0, 1fr);
   }
 }
 

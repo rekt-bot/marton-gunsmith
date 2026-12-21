@@ -93,6 +93,7 @@ export function WeaponsPage({
   });
 
   // Per-weapon mod selections, active inspected slot, situational state selections & stacks
+  const [modsCollapsed, setModsCollapsed] = React.useState(false);
   const [selectedModNames, setSelectedModNames] = React.useState<Record<string, string>>({});
   const [selectedModHashes, setSelectedModHashes] = React.useState<Record<string, string>>({});
   const [activeSlotName, setActiveSlotName] = React.useState<string | undefined>(undefined);
@@ -470,7 +471,7 @@ export function WeaponsPage({
           </div>
         )}
 
-        {/* Main 2-Column Weapon Builder + Full-Width PvP TTK Section */}
+        {/* Main 2-Column Weapon Builder (Left: Image + Stats, Right: Collapsible Mods + PvP TTK) */}
         <div
           className={`transition-opacity duration-150 ${loadingWeapon ? 'opacity-50' : ''}`}
           aria-busy={loadingWeapon}
@@ -513,172 +514,220 @@ export function WeaponsPage({
               />
             </div>
 
-            {/* Area 3: Mod Slots Grid & Active Mod Inspector Card */}
-            <div className="vt-mods w-90 max-w-full [grid-area:mods] max-lg:mt-10">
-              <div id="mods-label">
-                <span className="text-fg-subtle">MODS</span>
-              </div>
-              <div
-                role="group"
-                aria-labelledby="mods-label"
-                className="relative mt-1 mb-2 grid grid-cols-4 gap-2"
-              >
-                {paddedSlotGrid.map((slot, idx) => {
-                  if (!slot) {
-                    return (
-                      <img
-                        key={`empty-${idx}`}
-                        width={40}
-                        height={40}
-                        alt="Mod"
-                        src={resolveIcon('mod_plus')}
-                        className="w-full"
-                      />
-                    );
-                  }
-
-                  const slotId = `slot-${slot.name.replace(' ', '-')}`;
-                  const equippedMod = equippedBySlotMap.get(slot.name)?.mod;
-                  const isShown = inspectedSlot?.slot === slot.name;
-                  const slotKey = SLOT_ICON_KEY[slot.name] ?? 'chip';
-
-                  const renderTile = () => (
-                    <span
+            {/* Area 3: Right Column — Collapsible Mod Slots & Active Mod Inspector + Live PvP TTK Graph */}
+            <div className="vt-mods flex min-w-0 flex-col gap-6 [grid-area:mods] max-lg:mt-10">
+              <section aria-labelledby="mods-label" className="w-90 max-w-full">
+                <button
+                  type="button"
+                  id="mods-label"
+                  aria-expanded={!modsCollapsed}
+                  aria-controls="weapon-mods-panel"
+                  onClick={() => setModsCollapsed((v) => !v)}
+                  className="group flex w-full cursor-pointer items-center justify-between gap-2 py-0.5 text-left text-fg-subtle transition-colors hover:text-fg focus-visible:outline focus-visible:outline-offset-4 focus-visible:outline-fg-muted"
+                >
+                  <span className="flex items-center gap-2">
+                    <span>MODS</span>
+                    <svg
+                      viewBox="0 0 10 6"
+                      aria-hidden="true"
                       className={[
-                        'block',
-                        isShown && equippedMod ? 'outline outline-offset-2 outline-(--rarity)' : '',
+                        'w-2.5 shrink-0 fill-current transition-transform duration-150 motion-reduce:transition-none',
+                        modsCollapsed ? '-rotate-90' : '',
                       ]
                         .filter(Boolean)
                         .join(' ')}
-                      style={
-                        equippedMod
-                          ? ({ '--rarity': rarityCssVar(equippedMod.rarity) } as React.CSSProperties)
-                          : undefined
-                      }
                     >
-                      <ModSlotTile
-                        tile
-                        slot={slotKey}
-                        mod={
-                          equippedMod?.card
-                            ? {
-                                rarity: equippedMod.card.rarity,
-                                type: equippedMod.card.type,
-                                image: equippedMod.card.image,
-                              }
-                            : equippedMod
-                              ? { rarity: equippedMod.rarity, type: `mod_${slotKey}` }
-                              : null
-                        }
-                      />
-                    </span>
-                  );
-
-                  return (
-                    <React.Fragment key={slot.name}>
-                      <span id={slotId} className="sr-only">
-                        {`${slot.name}: ${equippedMod?.name ?? 'Empty'}${
-                          slot.locked || slot.blocked ? ' (locked)' : ''
-                        }${isShown ? ' (shown)' : ''}`}
-                      </span>
-
-                      {slot.blocked ? (
-                        <div className="relative" role="img" aria-labelledby={slotId}>
-                          <ModSlotTile tile slot={slotKey} />
-                          <img
-                            width={40}
-                            height={40}
-                            alt=""
-                            src={resolveIcon('locked')}
-                            className="absolute top-[85%] left-1/2 w-4 -translate-1/2"
-                            style={{ filter: 'brightness(0.5)' }}
-                          />
-                        </div>
-                      ) : slot.locked ? (
-                        <button
-                          type="button"
-                          aria-labelledby={slotId}
-                          onClick={() => setActiveSlotName(slot.name)}
-                          className="relative block w-full cursor-pointer [transition:filter_150ms_ease,scale_160ms_var(--ease-out)] enabled:hover:brightness-125 motion-safe:enabled:active:scale-97"
-                        >
-                          {renderTile()}
+                      <path d="M0 0h10L5 6z" />
+                    </svg>
+                  </span>
+                  {equippedSlots.length > 0 && (
+                    <span
+                      className="flex items-center gap-1.5 text-xs text-fg-muted"
+                      aria-label={`${equippedSlots.length} mod${equippedSlots.length === 1 ? '' : 's'} equipped`}
+                    >
+                      <span className="flex items-center gap-1">
+                        {equippedSlots.map((e) => (
                           <span
-                            className="absolute bottom-0 left-0 flex size-5 items-center justify-center bg-(--rarity)"
-                            style={
-                              {
-                                '--rarity': equippedMod
-                                  ? rarityCssVar(equippedMod.rarity)
-                                  : '#b3ee00',
-                              } as React.CSSProperties
-                            }
-                          >
+                            key={e.slot}
+                            title={`${e.slot}: ${e.mod.name} (${e.mod.rarity})`}
+                            className="size-2 bg-(--rarity)"
+                            style={{ '--rarity': rarityCssVar(e.mod.rarity) } as React.CSSProperties}
+                          />
+                        ))}
+                      </span>
+                      {modsCollapsed && (
+                        <span className="font-uav tabular-nums">{equippedSlots.length}</span>
+                      )}
+                    </span>
+                  )}
+                </button>
+
+                {!modsCollapsed && (
+                  <div id="weapon-mods-panel" className="mt-1 flex flex-col gap-3">
+                    <div
+                      role="group"
+                      aria-labelledby="mods-label"
+                      className="relative grid grid-cols-4 gap-2"
+                    >
+                      {paddedSlotGrid.map((slot, idx) => {
+                        if (!slot) {
+                          return (
                             <img
+                              key={`empty-${idx}`}
                               width={40}
                               height={40}
-                              alt="Locked"
-                              src={resolveIcon('locked')}
-                              className="inline w-4"
-                              style={{ filter: 'brightness(0)' }}
+                              alt="Mod"
+                              src={resolveIcon('mod_plus')}
+                              className="w-full"
+                            />
+                          );
+                        }
+
+                        const slotId = `slot-${slot.name.replace(' ', '-')}`;
+                        const equippedMod = equippedBySlotMap.get(slot.name)?.mod;
+                        const isShown = inspectedSlot?.slot === slot.name;
+                        const slotKey = SLOT_ICON_KEY[slot.name] ?? 'chip';
+
+                        const renderTile = () => (
+                          <span
+                            className={[
+                              'block',
+                              isShown && equippedMod ? 'outline outline-offset-2 outline-(--rarity)' : '',
+                            ]
+                              .filter(Boolean)
+                              .join(' ')}
+                            style={
+                              equippedMod
+                                ? ({ '--rarity': rarityCssVar(equippedMod.rarity) } as React.CSSProperties)
+                                : undefined
+                            }
+                          >
+                            <ModSlotTile
+                              tile
+                              slot={slotKey}
+                              mod={
+                                equippedMod?.card
+                                  ? {
+                                      rarity: equippedMod.card.rarity,
+                                      type: equippedMod.card.type,
+                                      image: equippedMod.card.image,
+                                    }
+                                  : equippedMod
+                                    ? { rarity: equippedMod.rarity, type: `mod_${slotKey}` }
+                                    : null
+                              }
                             />
                           </span>
-                        </button>
-                      ) : (
-                        <Combobox
-                          labelledBy={slotId}
-                          value={selectedModNames[slot.name] ?? ''}
-                          options={buildSlotOptions(slot)}
-                          onPress={() => {
-                            // Exact Rhea UX: clicking an equipped non-active slot focuses its card first; clicking again opens dropdown
-                            if (equippedBySlotMap.has(slot.name) && inspectedSlot?.slot !== slot.name) {
-                              setActiveSlotName(slot.name);
-                              return false;
-                            }
-                            return true;
-                          }}
-                          onChange={(newModName) => {
-                            setSelectedModNames((prev) => ({ ...prev, [slot.name]: newModName }));
-                            setActiveSlotName(slot.name);
-                          }}
-                        >
-                          {renderTile()}
-                        </Combobox>
-                      )}
-                    </React.Fragment>
-                  );
-                })}
-              </div>
+                        );
 
-              {/* Active Mod Rarity Tier Selector + Full Mod Card + Perks */}
-              {inspectedSlot && (
-                <div className="mb-8 flex flex-col gap-4">
-                  <div className="flex flex-col gap-2">
-                    {inspectedSlot.options.length > 1 && (
-                      <RarityRadioGroup
-                        options={inspectedSlot.options}
-                        selected={inspectedSlot.mod.hash}
-                        name={inspectedSlot.mod.name}
-                        onSelect={(hash) =>
-                          setSelectedModHashes((prev) => ({ ...prev, [inspectedSlot.slot]: hash }))
-                        }
-                      />
-                    )}
-                    {enrichModCard(inspectedSlot.mod) && (
-                      <RheaCard card={enrichModCard(inspectedSlot.mod)!} className="w-full" />
+                        return (
+                          <React.Fragment key={slot.name}>
+                            <span id={slotId} className="sr-only">
+                              {`${slot.name}: ${equippedMod?.name ?? 'Empty'}${
+                                slot.locked || slot.blocked ? ' (locked)' : ''
+                              }${isShown ? ' (shown)' : ''}`}
+                            </span>
+
+                            {slot.blocked ? (
+                              <div className="relative" role="img" aria-labelledby={slotId}>
+                                <ModSlotTile tile slot={slotKey} />
+                                <img
+                                  width={40}
+                                  height={40}
+                                  alt=""
+                                  src={resolveIcon('locked')}
+                                  className="absolute top-[85%] left-1/2 w-4 -translate-1/2"
+                                  style={{ filter: 'brightness(0.5)' }}
+                                />
+                              </div>
+                            ) : slot.locked ? (
+                              <button
+                                type="button"
+                                aria-labelledby={slotId}
+                                onClick={() => setActiveSlotName(slot.name)}
+                                className="relative block w-full cursor-pointer [transition:filter_150ms_ease,scale_160ms_var(--ease-out)] enabled:hover:brightness-125 motion-safe:enabled:active:scale-97"
+                              >
+                                {renderTile()}
+                                <span
+                                  className="absolute bottom-0 left-0 flex size-5 items-center justify-center bg-(--rarity)"
+                                  style={
+                                    {
+                                      '--rarity': equippedMod
+                                        ? rarityCssVar(equippedMod.rarity)
+                                        : '#b3ee00',
+                                    } as React.CSSProperties
+                                  }
+                                >
+                                  <img
+                                    width={40}
+                                    height={40}
+                                    alt="Locked"
+                                    src={resolveIcon('locked')}
+                                    className="inline w-4"
+                                    style={{ filter: 'brightness(0)' }}
+                                  />
+                                </span>
+                              </button>
+                            ) : (
+                              <Combobox
+                                labelledBy={slotId}
+                                value={selectedModNames[slot.name] ?? ''}
+                                options={buildSlotOptions(slot)}
+                                onPress={() => {
+                                  // Exact Rhea UX: clicking an equipped non-active slot focuses its card first; clicking again opens dropdown
+                                  if (equippedBySlotMap.has(slot.name) && inspectedSlot?.slot !== slot.name) {
+                                    setActiveSlotName(slot.name);
+                                    return false;
+                                  }
+                                  return true;
+                                }}
+                                onChange={(newModName) => {
+                                  setSelectedModNames((prev) => ({ ...prev, [slot.name]: newModName }));
+                                  setActiveSlotName(slot.name);
+                                }}
+                              >
+                                {renderTile()}
+                              </Combobox>
+                            )}
+                          </React.Fragment>
+                        );
+                      })}
+                    </div>
+
+                    {/* Active Mod Rarity Tier Selector + Full Mod Card + Perks */}
+                    {inspectedSlot && (
+                      <div className="flex flex-col gap-4">
+                        <div className="flex flex-col gap-2">
+                          {inspectedSlot.options.length > 1 && (
+                            <RarityRadioGroup
+                              options={inspectedSlot.options}
+                              selected={inspectedSlot.mod.hash}
+                              name={inspectedSlot.mod.name}
+                              onSelect={(hash) =>
+                                setSelectedModHashes((prev) => ({ ...prev, [inspectedSlot.slot]: hash }))
+                              }
+                            />
+                          )}
+                          {enrichModCard(inspectedSlot.mod) && (
+                            <RheaCard card={enrichModCard(inspectedSlot.mod)!} className="w-full" />
+                          )}
+                        </div>
+                        <PerksList groups={inspectedSlot.mod.perks} />
+                      </div>
                     )}
                   </div>
-                  <PerksList groups={inspectedSlot.mod.perks} />
-                </div>
-              )}
-            </div>
+                )}
+              </section>
 
-            {/* Area 4: Live PvP TTK Graph & Breakpoint Analysis */}
-            <PvpTtkPanel
-              weapon={weapon}
-              results={statResults}
-              chargeStages={chargeStages}
-              chargingMode={chargingMode}
-              shieldsRef={shieldsRef}
-            />
+              {/* Live PvP TTK Graph & Breakpoint Analysis */}
+              <PvpTtkPanel
+                weapon={weapon}
+                results={statResults}
+                chargeStages={chargeStages}
+                chargingMode={chargingMode}
+                shieldsRef={shieldsRef}
+              />
+            </div>
           </div>
         </div>
       </div>
@@ -713,6 +762,12 @@ function WeaponDetailStatsSection({
   sitStacks: Record<string, number>;
   onChangeStacks: (keys: string[], val: number) => void;
 }) {
+  const [collapsedSections, setCollapsedSections] = React.useState<Record<string, boolean>>({});
+  const COLLAPSIBLE_SECTIONS = React.useMemo(
+    () => new Set(['Firepower', 'Accuracy', 'Handling']),
+    [],
+  );
+
   const extraDetailsMap: Record<string, string[]> = {
     Firepower: ['Rounds per Burst'],
     Handling: ['Charge Time'],
@@ -819,6 +874,12 @@ function WeaponDetailStatsSection({
               }
             : undefined;
 
+        const isCollapsibleSection = COLLAPSIBLE_SECTIONS.has(row.stat) && subStats.length > 0;
+        const isSectionCollapsed = isCollapsibleSection && Boolean(collapsedSections[row.stat]);
+        const subListId = `stat-details-${row.stat.toLowerCase().replace(/\s+/g, '-')}`;
+        const toggleSection = () =>
+          setCollapsedSections((prev) => ({ ...prev, [row.stat]: !prev[row.stat] }));
+
         return (
           <div key={row.stat} className="mt-4">
             {primary ? (
@@ -830,13 +891,44 @@ function WeaponDetailStatsSection({
                 icon={AMMO_ICON_STATS.has(row.stat) ? ammoIcon : undefined}
                 animate
                 first
+                collapsible={
+                  isCollapsibleSection
+                    ? {
+                        collapsed: isSectionCollapsed,
+                        onToggle: toggleSection,
+                        controlsId: subListId,
+                      }
+                    : undefined
+                }
               />
+            ) : isCollapsibleSection ? (
+              <button
+                type="button"
+                aria-expanded={!isSectionCollapsed}
+                aria-controls={subListId}
+                onClick={toggleSection}
+                className="group flex w-full cursor-pointer items-center gap-2 text-left text-lg transition-colors hover:text-white"
+              >
+                <span>{row.stat}</span>
+                <svg
+                  viewBox="0 0 10 6"
+                  aria-hidden="true"
+                  className={[
+                    'w-2.5 shrink-0 fill-current text-fg-subtle transition-transform duration-150 group-hover:text-fg motion-reduce:transition-none',
+                    isSectionCollapsed ? '-rotate-90' : '',
+                  ]
+                    .filter(Boolean)
+                    .join(' ')}
+                >
+                  <path d="M0 0h10L5 6z" />
+                </svg>
+              </button>
             ) : (
               <p className="text-lg">{row.stat}</p>
             )}
 
-            {subStats.length > 0 && (
-              <ul className="mt-2 space-y-1 pl-5 text-lg text-fg-muted">
+            {subStats.length > 0 && !isSectionCollapsed && (
+              <ul id={subListId} className="mt-2 space-y-1 pl-5 text-lg text-fg-muted">
                 {subStats.map((sub) => {
                   const subParts = getStatDeltaParts(sub);
                   const isRampingRow = rampingStartRof && sub.name === 'Rate of Fire';
