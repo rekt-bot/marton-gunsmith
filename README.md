@@ -11,6 +11,14 @@ npm run dev
 
 Open `http://localhost:5173/` in your browser.
 
+## Deploying to GitHub Pages
+
+This project is pre-configured for **GitHub Pages** (both root/custom domains and `/<repo-name>/` project subpaths):
+
+1. Push this repository to GitHub (`main` or `master` branch).
+2. In your GitHub repository, go to **Settings → Pages → Build and deployment** and set **Source** to **GitHub Actions**.
+3. The included workflow (`.github/workflows/deploy.yml`) automatically detects your Pages `base_path`, runs `npm run build`, generates `.nojekyll`, `404.html`, and static route entrypoints (`/weapons`, `/items`, `/changelog`, `/cards`), and publishes the site.
+
 ## Key Features
 
 - **Complete Weapon & Build Customizer (`/weapons`)**:

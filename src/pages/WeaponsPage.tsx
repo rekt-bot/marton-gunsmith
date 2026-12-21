@@ -31,7 +31,7 @@ import {
   SLOT_ICON_KEY,
   UNIQUE_SLOT_NAMES,
 } from '../engine/stats';
-import { rarityCssVar, resolveIcon } from '../lib/icons';
+import { rarityCssVar, resolveIcon, withBase } from '../lib/icons';
 import { Combobox, type ComboboxOption } from '../components/Combobox';
 import { ModSlotTile, PerksList, RarityRadioGroup, RheaCard } from '../components/Card';
 import {
@@ -107,8 +107,8 @@ export function WeaponsPage({
   // Initial fetch of weapons index & cards.json
   React.useEffect(() => {
     Promise.all([
-      fetch('/api/weapons/index.json').then((r) => r.json()),
-      fetch('/api/weapons/cards.json').then((r) => r.json()),
+      fetch(withBase('/api/weapons/index.json')!).then((r) => r.json()),
+      fetch(withBase('/api/weapons/cards.json')!).then((r) => r.json()),
     ]).then(([idx, cards]) => {
       setWeaponsList(idx);
       setCardsPayload(cards);
@@ -119,14 +119,16 @@ export function WeaponsPage({
   React.useEffect(() => {
     let cancelled = false;
     setLoadingWeapon(true);
-    fetch(`/api/weapons/${encodeURIComponent(requestedSlug)}.json`)
-      .then((r) => (r.ok ? r.json() : fetch('/api/weapons/overrun-ar.json').then((r2) => r2.json())))
+    fetch(withBase(`/api/weapons/${encodeURIComponent(requestedSlug)}.json`)!)
+      .then((r) =>
+        r.ok ? r.json() : fetch(withBase('/api/weapons/overrun-ar.json')!).then((r2) => r2.json()),
+      )
       .then(async (w: WeaponDetail) => {
         if (cancelled) return;
         let slots = weaponSlotsCache[w.hash];
         if (!slots) {
           try {
-            const modResp = await fetch(`/api/weapon-mods/${w.hash}.json`);
+            const modResp = await fetch(withBase(`/api/weapon-mods/${w.hash}.json`)!);
             if (modResp.ok) {
               slots = await modResp.json();
               setWeaponSlotsCache((prev) => ({ ...prev, [w.hash]: slots }));

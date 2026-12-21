@@ -2,9 +2,20 @@ import type { RichTextNode } from '../types';
 
 let iconsCache: Record<string, string> = {};
 
+export function withBase(assetPath?: string | null): string | undefined {
+  if (!assetPath) return undefined;
+  if (/^(?:https?:|data:|blob:)/.test(assetPath)) return assetPath;
+  const base = import.meta.env.BASE_URL || '/';
+  if (base !== '/' && (assetPath === base.slice(0, -1) || assetPath.startsWith(base))) {
+    return assetPath;
+  }
+  const clean = assetPath.startsWith('/') ? assetPath.slice(1) : assetPath;
+  return `${base}${clean}`;
+}
+
 export async function loadIconsManifest(): Promise<Record<string, string>> {
   if (Object.keys(iconsCache).length > 0) return iconsCache;
-  const resp = await fetch('/api/icons.json');
+  const resp = await fetch(withBase('/api/icons.json')!);
   iconsCache = await resp.json();
   return iconsCache;
 }
@@ -15,8 +26,9 @@ export function setIconsManifest(map: Record<string, string>) {
 
 export function resolveIcon(name?: string | null): string | undefined {
   if (!name) return undefined;
-  if (name.startsWith('/')) return name;
-  return iconsCache[name] ?? iconsCache[`icon_${name}`];
+  if (name.startsWith('/')) return withBase(name);
+  const raw = iconsCache[name] ?? iconsCache[`icon_${name}`];
+  return withBase(raw);
 }
 
 export const ICON_LABELS: Record<string, string> = {

@@ -1,4 +1,5 @@
 import React from 'react';
+import { withBase } from '../lib/icons';
 
 const INTRO_STORAGE_KEY = 'intro-seen';
 
@@ -73,7 +74,7 @@ export function WelcomeDialog() {
     >
       <div className="relative aspect-836/1370 overflow-clip lg:aspect-auto">
         <img
-          src="/_app/immutable/assets/intro.CIKENPr9.webp"
+          src={withBase('/_app/immutable/assets/intro.CIKENPr9.webp')}
           width={1370}
           height={836}
           alt=""

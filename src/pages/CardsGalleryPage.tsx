@@ -1,13 +1,14 @@
 import React from 'react';
 import type { CardData } from '../types';
 import { RheaCard } from '../components/Card';
+import { withBase } from '../lib/icons';
 
 export function CardsGalleryPage() {
   const [items, setItems] = React.useState<CardData[]>([]);
 
   React.useEffect(() => {
     document.title = 'Cards Gallery | Rhea';
-    fetch('/api/cards-gallery.json')
+    fetch(withBase('/api/cards-gallery.json')!)
       .then((r) => r.json())
       .then((d) => setItems(d.items ?? []))
       .catch(() => {});

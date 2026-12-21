@@ -1,6 +1,6 @@
 import React from 'react';
 import type { CardData, ItemEntry, ItemsCategoryPayload } from '../types';
-import { parseRichString, rarityCssVar, resolveIcon, richNodesToPlainText } from '../lib/icons';
+import { parseRichString, rarityCssVar, resolveIcon, richNodesToPlainText, withBase } from '../lib/icons';
 import { Combobox, type ComboboxOption } from '../components/Combobox';
 import { PerksList, RarityRadioGroup, RheaCard } from '../components/Card';
 import { RichText } from '../components/RichText';
@@ -38,7 +38,7 @@ export function InventoryCell({
   onHoverCard?: (e: React.PointerEvent | React.FocusEvent, card: CardData) => void;
   onLeaveCard?: () => void;
 }) {
-  const imgSrc = card.image ?? (card.implantIcon ? resolveIcon(card.implantIcon) : undefined);
+  const imgSrc = withBase(card.image) ?? (card.implantIcon ? resolveIcon(card.implantIcon) : undefined);
   const style: React.CSSProperties = {
     gridColumn: `span ${size.width}`,
     gridRow: `span ${size.height}`,
@@ -127,8 +127,10 @@ export function ItemsPage({
 
   React.useEffect(() => {
     let cancelled = false;
-    fetch(`/api/items/${encodeURIComponent(activeType)}.json`)
-      .then((r) => (r.ok ? r.json() : fetch('/api/items/implant.json').then((r2) => r2.json())))
+    fetch(withBase(`/api/items/${encodeURIComponent(activeType)}.json`)!)
+      .then((r) =>
+        r.ok ? r.json() : fetch(withBase('/api/items/implant.json')!).then((r2) => r2.json()),
+      )
       .then((payload: ItemsCategoryPayload) => {
         if (cancelled) return;
         setData(payload);

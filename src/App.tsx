@@ -1,6 +1,6 @@
 import React from 'react';
 import type { PvpShieldsReference } from './types';
-import { loadIconsManifest, resolveIcon } from './lib/icons';
+import { loadIconsManifest, resolveIcon, withBase } from './lib/icons';
 import { WelcomeDialog } from './components/WelcomeDialog';
 import { WeaponsPage } from './pages/WeaponsPage';
 import { ItemsPage } from './pages/ItemsPage';
@@ -9,23 +9,43 @@ import { CardsGalleryPage } from './pages/CardsGalleryPage';
 
 const LAST_VISITED_KEY = 'last-visited';
 
+function stripBasePath(fullPathname: string): string {
+  const base = import.meta.env.BASE_URL || '/';
+  const baseNoTrailing = base.endsWith('/') && base.length > 1 ? base.slice(0, -1) : base;
+  let rel = fullPathname;
+  if (baseNoTrailing !== '/' && rel.startsWith(baseNoTrailing)) {
+    rel = rel.slice(baseNoTrailing.length) || '/';
+  }
+  if (rel.length > 1 && rel.endsWith('/')) {
+    rel = rel.slice(0, -1);
+  }
+  return rel === '/' || rel === '' ? '/weapons' : rel;
+}
+
+function toBrowserUrl(appPathAndSearch: string): string {
+  const clean = appPathAndSearch.startsWith('/') ? appPathAndSearch : `/${appPathAndSearch}`;
+  return withBase(clean) ?? clean;
+}
+
 export function App() {
   const [ready, setReady] = React.useState(false);
   const [shieldsRef, setShieldsRef] = React.useState<PvpShieldsReference | null>(null);
   const [locationState, setLocationState] = React.useState(() => ({
-    pathname: window.location.pathname === '/' ? '/weapons' : window.location.pathname,
+    pathname: stripBasePath(window.location.pathname),
     search: window.location.search,
   }));
 
   const navMenuRef = React.useRef<HTMLUListElement>(null);
 
   React.useEffect(() => {
-    if (window.location.pathname === '/') {
-      window.history.replaceState(null, '', `/weapons${window.location.search}`);
+    const curAppPath = stripBasePath(window.location.pathname);
+    const expectedBrowserPath = toBrowserUrl(curAppPath);
+    if (window.location.pathname === '/' || window.location.pathname === (import.meta.env.BASE_URL || '/')) {
+      window.history.replaceState(null, '', `${expectedBrowserPath}${window.location.search}`);
     }
     Promise.all([
       loadIconsManifest(),
-      fetch('/api/pvp-shields.json').then((r) => r.json()),
+      fetch(withBase('/api/pvp-shields.json')!).then((r) => r.json()),
     ]).then(([, shields]) => {
       setShieldsRef(shields);
       setReady(true);
@@ -35,7 +55,7 @@ export function App() {
   React.useEffect(() => {
     const onPopState = () => {
       setLocationState({
-        pathname: window.location.pathname === '/' ? '/weapons' : window.location.pathname,
+        pathname: stripBasePath(window.location.pathname),
         search: window.location.search,
       });
     };
@@ -72,15 +92,17 @@ export function App() {
     return () => mq.removeEventListener('change', onChange);
   }, []);
 
-  const navigate = React.useCallback((url: string, replace = false) => {
+  const navigate = React.useCallback((appUrl: string, replace = false) => {
+    const parsed = new URL(appUrl, window.location.origin);
+    const appPath = stripBasePath(parsed.pathname);
+    const browserUrl = `${toBrowserUrl(appPath)}${parsed.search}`;
     if (replace) {
-      window.history.replaceState(null, '', url);
+      window.history.replaceState(null, '', browserUrl);
     } else {
-      window.history.pushState(null, '', url);
+      window.history.pushState(null, '', browserUrl);
     }
-    const parsed = new URL(url, window.location.origin);
     setLocationState({
-      pathname: parsed.pathname === '/' ? '/weapons' : parsed.pathname,
+      pathname: appPath,
       search: parsed.search,
     });
   }, []);
@@ -117,7 +139,7 @@ export function App() {
     { label: 'Changelog', path: '/changelog' },
   ];
 
-  const getSavedHref = (path: string) => {
+  const getSavedAppRoute = (path: string) => {
     try {
       const stored = JSON.parse(sessionStorage.getItem(LAST_VISITED_KEY) ?? '{}');
       return `${path}${stored[path] ?? ''}`;
@@ -130,15 +152,15 @@ export function App() {
     <main className="mx-auto flex max-w-6xl flex-col gap-6 p-4 text-fg">
       <nav className="rhea-nav flex items-center gap-6 border-b border-divider" aria-label="Sections">
         <a
-          href="/weapons"
+          href={toBrowserUrl(getSavedAppRoute('/weapons'))}
           onClick={(e) => {
             e.preventDefault();
-            navigate(getSavedHref('/weapons'));
+            navigate(getSavedAppRoute('/weapons'));
           }}
           className="no-underline"
         >
           <img
-            src="/_app/immutable/assets/logo.D1wJ4VnK.svg"
+            src={withBase('/_app/immutable/assets/logo.D1wJ4VnK.svg')}
             alt="Rhea Home"
             width={733}
             height={309}
@@ -157,18 +179,19 @@ export function App() {
         <ul ref={navMenuRef} id="nav-menu" popover="auto" className="rhea-menu">
           {navItems.map((item) => {
             const isCurrent = locationState.pathname === item.path;
-            const href = getSavedHref(item.path);
+            const appRoute = getSavedAppRoute(item.path);
+            const browserHref = toBrowserUrl(appRoute);
             return (
               <li key={item.path} className="flex">
                 <a
-                  href={href}
+                  href={browserHref}
                   aria-current={isCurrent ? 'page' : undefined}
                   onClick={(e) => {
                     e.preventDefault();
                     if (navMenuRef.current?.matches(':popover-open')) {
                       navMenuRef.current.hidePopover();
                     }
-                    navigate(href);
+                    navigate(appRoute);
                   }}
                   className={[
                     'flex-1 border-l-2 py-3 pl-4 text-lg no-underline transition-colors',
@@ -217,8 +240,8 @@ export function App() {
           <p>all related assets and content © Bungie, Inc.</p>
         </div>
         <img
-          src="/_app/immutable/assets/footer.DG-GvcfW.webp"
-          srcSet="/_app/immutable/assets/footer-480.RLdokh55.webp 480w, /_app/immutable/assets/footer.DG-GvcfW.webp 824w"
+          src={withBase('/_app/immutable/assets/footer.DG-GvcfW.webp')}
+          srcSet={`${withBase('/_app/immutable/assets/footer-480.RLdokh55.webp')} 480w, ${withBase('/_app/immutable/assets/footer.DG-GvcfW.webp')} 824w`}
           sizes="(min-width: 640px) 384px, calc(100vw - 2rem)"
           alt=""
           width={824}

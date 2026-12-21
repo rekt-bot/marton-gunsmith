@@ -1,6 +1,6 @@
 import React from 'react';
 import type { CardData, PerkGroup, Rarity } from '../types';
-import { rarityCssVar, resolveIcon } from '../lib/icons';
+import { rarityCssVar, resolveIcon, withBase } from '../lib/icons';
 import { formatStatNumber, getStatMeta } from '../engine/stats';
 import { RichText, TrendArrow } from './RichText';
 import { StatBar } from './StatBar';
@@ -36,7 +36,7 @@ export function ItemThumbTile({
     >
       {image && (
         <img
-          src={image}
+          src={withBase(image)}
           alt={alt}
           className={`absolute inset-0 m-auto ${compact ? 'size-9' : 'size-18 pt-1.75'} object-contain`}
         />

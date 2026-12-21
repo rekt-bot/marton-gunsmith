@@ -1,7 +1,7 @@
 import React from 'react';
 import type { SkinLayers, SpriteLayerBox } from '../types';
 import { computeSpriteCenterOffset, resolveWeaponSpriteLayers } from '../engine/stats';
-import { resolveIcon } from '../lib/icons';
+import { resolveIcon, withBase } from '../lib/icons';
 
 export function WeaponCanvas({
   layers,
@@ -17,6 +17,7 @@ export function WeaponCanvas({
   onToggleExpand?: () => void;
 }) {
   const [canvasW, canvasH] = layers.canvas;
+  const layerBaseUrl = withBase(layers.url) ?? layers.url;
   const resolvedLayers = React.useMemo(
     () => resolveWeaponSpriteLayers(layers, equippedModHashes),
     [layers, equippedModHashes],
@@ -54,7 +55,7 @@ export function WeaponCanvas({
         const img = new Image();
         img.onload = () => resolve([img, box]);
         img.onerror = reject;
-        img.src = `${layers.url}/${box.file}`;
+        img.src = `${layerBaseUrl}/${box.file}`;
       });
 
     const partsOnly = resolveWeaponSpriteLayers({ ...layers, frame: null }, equippedModHashes);
@@ -64,7 +65,7 @@ export function WeaponCanvas({
     } | null = null;
 
     const maskImg = new Image();
-    maskImg.src = `${layers.url}/${anim.mask}`;
+    maskImg.src = `${layerBaseUrl}/${anim.mask}`;
 
     const offscreen = document.createElement('canvas');
     offscreen.width = anim.w;
@@ -114,7 +115,7 @@ export function WeaponCanvas({
       .then(([frame, parts]) => {
         if (cancelled) return;
         loadedAssets = { frame, parts };
-        video.src = `${layers.url}/${anim.video}`;
+        video.src = `${layerBaseUrl}/${anim.video}`;
         video.play().catch(() => {});
       })
       .catch(() => {
@@ -129,7 +130,7 @@ export function WeaponCanvas({
       video.load();
       setVideoReady(false);
     };
-  }, [layers, equippedModHashes]);
+  }, [layers, layerBaseUrl, equippedModHashes]);
 
   const handleDownloadPng = async () => {
     setSaving(true);
@@ -142,7 +143,7 @@ export function WeaponCanvas({
               img.crossOrigin = 'anonymous';
               img.onload = () => resolve([img, box]);
               img.onerror = reject;
-              img.src = `${layers.url}/${box.file}`;
+              img.src = `${layerBaseUrl}/${box.file}`;
             }),
         ),
       );
@@ -201,7 +202,7 @@ export function WeaponCanvas({
           {resolvedLayers.map((box) => (
             <img
               key={box.file}
-              src={`${layers.url}/${box.file}`}
+              src={`${layerBaseUrl}/${box.file}`}
               width={box.w}
               height={box.h}
               alt=""
