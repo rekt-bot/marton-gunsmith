@@ -247,6 +247,23 @@ dialog::backdrop {
   height: 0.75rem;
 }
 
+@media (pointer: coarse) {
+  .stacks {
+    height: 1.5rem;
+  }
+
+  .stacks::-webkit-slider-thumb {
+    width: 0.5rem;
+    height: 1.125rem;
+    margin-top: -0.4375rem;
+  }
+
+  .stacks::-moz-range-thumb {
+    width: 0.5rem;
+    height: 1.125rem;
+  }
+}
+
 /* Weapons Builder 2-column Grid */
 .builder {
   grid-template-columns: minmax(0, 1fr);
