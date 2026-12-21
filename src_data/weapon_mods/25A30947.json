@@ -1,0 +1,585 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "8709669E",
+      "slug": "secret-compartment",
+      "name": "Secret Compartment",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 621,
+        "image": "/_app/immutable/assets/bushwhack.DIe-V3JI.webp",
+        "name": "Secret Compartment",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Opening a container grants this weapon a "
+          },
+          {
+            "kind": "text",
+            "text": "small amount of ammo",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": "."
+          }
+        ],
+        "traitName": "Trick Reload",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Using a piece of equipment "
+          },
+          {
+            "kind": "text",
+            "text": "partially reloads",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " this weapon."
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [
+        {
+          "id": "F0D1D966",
+          "name": "Secret Compartment",
+          "rules": [
+            {
+              "id": "80AA1716.2_active",
+              "passive": false,
+              "meta": [],
+              "effects": [
+                {
+                  "label": "Reload",
+                  "amount": "10%"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "C7D80AB8",
+          "name": "Trick Reload",
+          "rules": [
+            {
+              "id": "80AA173F.2_active",
+              "passive": false,
+              "meta": [],
+              "effects": [
+                {
+                  "label": "Reload",
+                  "amount": "15%"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "event",
+              "triggers": [
+                {
+                  "event": "container_opened",
+                  "text": "Open a container"
+                }
+              ]
+            },
+            "id": "80AA1716.2_active",
+            "label": "refill",
+            "layers": [
+              {
+                "name": "refill",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1716",
+            "perk": "80AA1716",
+            "state": "2 active"
+          },
+          {
+            "activation": {
+              "kind": "event",
+              "triggers": [
+                {
+                  "event": "ability_or_consumable_used",
+                  "subject": "other",
+                  "text": "Activate other ability"
+                }
+              ]
+            },
+            "id": "80AA173F.2_active",
+            "label": "refill",
+            "layers": [
+              {
+                "name": "refill",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA173F",
+            "perk": "80AA173F",
+            "state": "2 active"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Magazine",
+    "mods": [],
+    "locked": {
+      "hash": "D9A00AA1",
+      "slug": "bfm-s",
+      "name": "BFM",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_mag",
+        "typeText": "Pistol Magazine Mod",
+        "price": 459,
+        "image": "/_app/immutable/assets/bfm-s.CS-TrUBg.webp",
+        "name": "BFM",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Massively increases magazine size."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Magazine",
+            "value": 80
+          }
+        ],
+        "compatibleWeapons": [
+          "CE Tactical Sidearm",
+          "D54 Battle Pistol",
+          "KKV-9SD"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Magazine",
+          "rating_id": 18,
+          "value": 80
+        }
+      ],
+      "changes": [
+        {
+          "name": "Magazine",
+          "before": 18,
+          "after": 26,
+          "delta": 8,
+          "rating": {
+            "base": 10,
+            "modified": 90
+          }
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Optic",
+    "mods": [],
+    "locked": {
+      "hash": "A61755F1",
+      "slug": "darksight-lens-s",
+      "name": "Darksight Lens",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_optic",
+        "typeText": "Pistol Optic Mod",
+        "price": 701,
+        "image": "/_app/immutable/assets/darksight-lens-s.D1JvzYqq.webp",
+        "name": "Darksight Lens",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Greatly increases ADS speed and aim assist."
+          }
+        ],
+        "traitName": "Darksight Scope",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "[Key] Press: To "
+          },
+          {
+            "kind": "text",
+            "text": "reveal",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " structures and hostiles."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Zoom",
+            "value": 13
+          },
+          {
+            "name": "ADS Speed",
+            "value": 40
+          },
+          {
+            "name": "Aim Assist",
+            "value": 40
+          }
+        ],
+        "compatibleWeapons": [
+          "CE Tactical Sidearm",
+          "KKV-9SD",
+          "Magnum MC",
+          "V11 Punch"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Zoom",
+          "rating_id": 13,
+          "value": 13
+        },
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": 40
+        },
+        {
+          "name": "Aim Assist",
+          "rating_id": 25,
+          "value": 40
+        }
+      ],
+      "changes": [
+        {
+          "name": "Zoom",
+          "before": 1.1,
+          "after": 1.3,
+          "delta": 0.19999999999999996,
+          "rating": {
+            "base": 0,
+            "modified": 13
+          }
+        },
+        {
+          "name": "ADS Time",
+          "before": 0.333,
+          "after": 0.233,
+          "delta": -0.1,
+          "rating": {
+            "base": 10,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Aim Assist",
+          "before": 2.0401502,
+          "after": 2.2001622,
+          "delta": 0.16001200000000004,
+          "rating": {
+            "base": 10,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 59.132404,
+          "after": 60.084785,
+          "delta": 0.9523809999999955
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "always"
+            },
+            "id": "80AA1725.0_default_state",
+            "label": "0 default state",
+            "layers": [
+              {
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1725",
+            "perk": "80AA1725",
+            "state": "0 default_state"
+          },
+          {
+            "activation": {
+              "kind": "condition",
+              "triggers": [
+                {
+                  "conditions": [
+                    "#E8C13411 0.5 to 1.5"
+                  ],
+                  "event": "while",
+                  "text": "While · if #E8C13411 0.5 to 1.5"
+                }
+              ]
+            },
+            "id": "nvg.2",
+            "label": "nvg player hopon",
+            "layers": [
+              {
+                "name": "nvg_player_hopon",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1467",
+            "perk": "nvg",
+            "state": "2"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {
+          "#E8C13411": 1
+        }
+      }
+    }
+  },
+  {
+    "name": "Barrel",
+    "mods": [],
+    "locked": {
+      "hash": "EE61EAEE",
+      "slug": "nano-suppressor-s",
+      "name": "Nano-Suppressor",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_barrel",
+        "typeText": "CQC Barrel Mod",
+        "price": 621,
+        "image": "/_app/immutable/assets/nano-suppressor-s.BUygLLdn.webp",
+        "name": "Nano-Suppressor",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Greatly increases accuracy when firing from the hip."
+          }
+        ],
+        "traitName": "Suppressor",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Shots fired from this weapon are "
+          },
+          {
+            "kind": "text",
+            "text": "silenced",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": "."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Accuracy",
+            "value": 90
+          }
+        ],
+        "compatibleWeapons": [
+          "BRRT SMG",
+          "Bully SMG",
+          "CE Tactical Sidearm",
+          "Copperhead RF",
+          "D54 Battle Pistol",
+          "Magnum MC",
+          "Maverick"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Accuracy",
+          "rating_id": 17,
+          "value": 90
+        }
+      ],
+      "changes": [
+        {
+          "name": "Hipfire Spread",
+          "before": 1.9341424,
+          "after": 1.2535923,
+          "delta": -0.6805501,
+          "rating": {
+            "base": 10,
+            "modified": 100
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 46.58824,
+          "after": 51.449318,
+          "delta": 4.861077999999999
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "always"
+            },
+            "id": "base.0_inactive",
+            "label": "0 inactive",
+            "layers": [
+              {
+                "strength": {
+                  "kind": "full"
+                }
+              },
+              {
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA16FF",
+            "perk": "base",
+            "state": "0 inactive"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {
+          "#7E327EC6": 1
+        }
+      }
+    }
+  },
+  {
+    "name": "Unique",
+    "mods": [],
+    "locked": {
+      "hash": "88E1FE1F",
+      "slug": "unique-mod-conjuration-std",
+      "name": "Unique Mod (Conjuration)",
+      "rarity": "Standard",
+      "card": {
+        "rarity": "Standard",
+        "type": "mod_unique",
+        "typeText": "Unique Mod",
+        "price": 20,
+        "name": "Unique Mod (Conjuration)",
+        "ratings": [
+          {
+            "name": "Range",
+            "value": 40
+          },
+          {
+            "name": "ADS Spread",
+            "value": 60
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Range",
+          "rating_id": 16,
+          "value": 40
+        },
+        {
+          "name": "ADS Spread",
+          "rating_id": 66,
+          "value": 60
+        }
+      ],
+      "changes": [
+        {
+          "name": "ADS Spread",
+          "before": 1.49311,
+          "after": 1.1045814,
+          "delta": -0.3885285999999999,
+          "rating": {
+            "base": 10,
+            "modified": 70
+          }
+        },
+        {
+          "name": "Range",
+          "before": 26,
+          "after": 30,
+          "delta": 4,
+          "rating": {
+            "base": 10,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Damage Falloff End",
+          "before": 42,
+          "after": 50,
+          "delta": 8,
+          "rating": {
+            "base": 10,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 46.58824,
+          "after": 50.120323,
+          "delta": 3.532083
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

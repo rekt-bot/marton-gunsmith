@@ -1,0 +1,1 @@
+var e=e=>e.toLowerCase().replaceAll(/[^a-z0-9]+/g,`-`).replaceAll(/^-|-$/g,``),t={basic:`basic.png`,page:t=>`pages/${e(t)}.png`,item:(t,n)=>`items/${e(t)}/${n}.png`,weapon:e=>`weapons/${e}.png`},n=(e,t)=>`https://cdn.rhea.sarl/og/${e}?v=${t}`;export{n,t};

@@ -1,0 +1,326 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "C5ABF0D0",
+      "slug": "exit-buddy",
+      "name": "Exit Buddy",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 207,
+        "image": "/_app/immutable/assets/heat-sink.B79_C2xt.webp",
+        "name": "Exit Buddy",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Downing or eliminating a hostile grants you and nearby allies "
+          },
+          {
+            "kind": "text",
+            "text": "increased movement speed",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " with their equipped weapons for a long duration."
+          }
+        ],
+        "traitName": "Universal Chip Mod",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Chip mods can be installed onto any weapon."
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [
+        {
+          "id": "C5ABF0D0",
+          "rules": [
+            {
+              "id": "kills_grant_crew_speed.1_active",
+              "passive": false,
+              "meta": [
+                "For 20s",
+                "Within 25m",
+                "5s Cooldown"
+              ],
+              "effects": [
+                {
+                  "label": "Weight Reduction",
+                  "amount": "+80",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Agility",
+                  "amount": "+10"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Grip",
+    "mods": [],
+    "locked": {
+      "hash": "64EF1C01",
+      "slug": "quickdraw-grip-d",
+      "name": "Quickdraw Grip",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_grip",
+        "typeText": "Shotgun Grip Mod",
+        "price": 180,
+        "image": "/_app/immutable/assets/quickdraw-grip-d.CjD9RI2b.webp",
+        "name": "Quickdraw Grip",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Increases movement speed with this weapon and ready speed."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Weight Reduction",
+            "value": 30
+          },
+          {
+            "name": "Handling",
+            "value": 50
+          }
+        ],
+        "compatibleWeapons": [
+          "Misriah 2442",
+          "V85 Circuit Breaker",
+          "WSTR Combat Shotgun"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Weight Reduction",
+          "rating_id": 21,
+          "value": 30
+        },
+        {
+          "name": "Handling",
+          "rating_id": 23,
+          "value": 50
+        }
+      ],
+      "changes": [
+        {
+          "name": "Equip Time",
+          "before": 0.9,
+          "after": 0.74,
+          "delta": -0.16000000000000003,
+          "rating": {
+            "base": 10,
+            "modified": 60
+          }
+        },
+        {
+          "name": "Weight",
+          "before": 36,
+          "after": 30.000002,
+          "delta": -5.9999980000000015,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 49.4902,
+          "after": 53.490196,
+          "delta": 3.999995999999996
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Barrel",
+    "mods": [],
+    "locked": {
+      "hash": "9F97238D",
+      "slug": "precision-choke-d",
+      "name": "Precision Choke",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_barrel",
+        "typeText": "Underbarrel Mod",
+        "price": 180,
+        "image": "/_app/immutable/assets/precision-choke-d.CGhacooz.webp",
+        "name": "Precision Choke",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Increases range and aim assist."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Range",
+            "value": 40
+          },
+          {
+            "name": "Aim Assist",
+            "value": 20
+          }
+        ],
+        "compatibleWeapons": [
+          "Misriah 2442",
+          "WSTR Combat Shotgun"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Range",
+          "rating_id": 16,
+          "value": 40
+        },
+        {
+          "name": "Aim Assist",
+          "rating_id": 25,
+          "value": 20
+        }
+      ],
+      "changes": [
+        {
+          "name": "Range",
+          "before": 3.4,
+          "after": 4.5,
+          "delta": 1.1,
+          "rating": {
+            "base": 10,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Damage Falloff End",
+          "before": 8.6,
+          "after": 11,
+          "delta": 2.4000000000000004,
+          "rating": {
+            "base": 10,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Aim Assist",
+          "before": 2.700199,
+          "after": 5.70042,
+          "delta": 3.0002210000000002,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Unique",
+    "mods": [],
+    "locked": {
+      "hash": "0B3CDD41",
+      "slug": "unique-mod-two-for-one-std",
+      "name": "Unique Mod (Two for One)",
+      "rarity": "Standard",
+      "card": {
+        "rarity": "Standard",
+        "type": "mod_unique",
+        "typeText": "Unique Mod",
+        "price": 20,
+        "name": "Unique Mod (Two for One)",
+        "ratings": [
+          {
+            "name": "ADS Speed",
+            "value": 40
+          },
+          {
+            "name": "Spread angle scale",
+            "value": 50
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": 40
+        },
+        {
+          "name": "Spread angle scale",
+          "rating_id": 30,
+          "value": 50
+        }
+      ],
+      "changes": [
+        {
+          "name": "ADS Time",
+          "before": 0.42499998,
+          "after": 0.325,
+          "delta": -0.09999997999999999,
+          "rating": {
+            "base": 10,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 49.4902,
+          "after": 50.442577,
+          "delta": 0.9523769999999985
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

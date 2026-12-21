@@ -1,0 +1,542 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "1BDB358B",
+      "slug": "rocket-start",
+      "name": "Rocket Start",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 621,
+        "image": "/_app/immutable/assets/hurricane.B5Vj4x3Q.webp",
+        "name": "Rocket Start",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Eliminating a hostile shortly after sprinting grants you the effects of "
+          },
+          {
+            "kind": "text",
+            "text": "Cardio Kick",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " for a long duration."
+          }
+        ],
+        "traitName": "Endless Runner",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "While under the effects of "
+          },
+          {
+            "kind": "text",
+            "text": "Cardio Kick",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": ", eliminating hostiles with this weapon extends its duration by a massive amount."
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [
+        {
+          "id": "0957DAC9",
+          "name": "Rocket Start",
+          "rules": [
+            {
+              "id": "adrenaline.3_reward",
+              "passive": false,
+              "meta": [
+                "Within 4s"
+              ],
+              "effects": [
+                {
+                  "label": "Duration",
+                  "amount": "36s"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "B987B020",
+          "name": "Endless Runner",
+          "rules": [
+            {
+              "id": "80AA16E8.3_reward",
+              "passive": false,
+              "meta": [],
+              "effects": [
+                {
+                  "label": "Extend",
+                  "amount": "+24s, up to 120s",
+                  "polarity": "up"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "event",
+              "triggers": [
+                {
+                  "event": "elimination",
+                  "prerequisite": "Lose player_sprinting",
+                  "text": "Eliminate any hostile · not tick · within 4 s after Lose player_sprinting",
+                  "victims": [
+                    "runner",
+                    "uesc_base",
+                    "uesc_elite",
+                    "uesc_miniboss",
+                    "uesc_boss"
+                  ],
+                  "window_seconds": 4,
+                  "with": [
+                    "not tick"
+                  ]
+                }
+              ]
+            },
+            "id": "adrenaline.3_reward",
+            "label": "adrenaline hopon",
+            "layers": [
+              {
+                "duration_seconds": 36,
+                "inputs": [
+                  {
+                    "input": "duration_scalar",
+                    "value": 0.3
+                  }
+                ],
+                "name": "adrenaline_hopon",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA141A",
+            "perk": "adrenaline",
+            "state": "3 reward"
+          },
+          {
+            "activation": {
+              "kind": "event",
+              "triggers": [
+                {
+                  "event": "elimination",
+                  "text": "Eliminate"
+                }
+              ]
+            },
+            "id": "80AA16E8.3_reward",
+            "label": "buff adrenaline",
+            "layers": [
+              {
+                "name": "buff_adrenaline",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA16E8",
+            "perk": "80AA16E8",
+            "state": "3 reward"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Magazine",
+    "mods": [],
+    "locked": {
+      "hash": "904E3960",
+      "slug": "fastload-mag-iii-s",
+      "name": "Fastload Mag III",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_mag",
+        "typeText": "Magazine Mod",
+        "price": 540,
+        "image": "/_app/immutable/assets/fastload-mag-iii-s.Cz3fLg7q.webp",
+        "name": "Fastload Mag III",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Greatly increases reload speed and magazine size."
+          }
+        ],
+        "traitName": "Vector Rounds",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "After aiming down sights for a short duration, this weapon's next shot "
+          },
+          {
+            "kind": "text",
+            "text": "reveals",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " nearby structures and hostiles."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Magazine",
+            "value": 20
+          },
+          {
+            "name": "Reload",
+            "value": 60
+          }
+        ],
+        "compatibleWeapons": [
+          "Misriah 2442"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Magazine",
+          "rating_id": 18,
+          "value": 20
+        },
+        {
+          "name": "Reload",
+          "rating_id": 19,
+          "value": 60
+        }
+      ],
+      "changes": [
+        {
+          "name": "Magazine",
+          "before": 4,
+          "after": 6,
+          "delta": 2,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Reload Time",
+          "before": 0.84470004,
+          "after": 0.6149,
+          "delta": -0.22980003999999998,
+          "rating": {
+            "base": 10,
+            "modified": 70
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 54.355167,
+          "after": 54.805756,
+          "delta": 0.4505890000000008
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "event",
+              "threshold": {
+                "input": {
+                  "name": "#091D1D44"
+                },
+                "op": "<",
+                "value": 1
+              },
+              "triggers": [
+                {
+                  "conditions": [
+                    "#091D1D44 < 1"
+                  ],
+                  "event": "trigger 0x1c",
+                  "text": "trigger 0x1c · if #091D1D44 < 1"
+                }
+              ]
+            },
+            "id": "glow_rounds.3_active",
+            "label": "glow round projectile",
+            "layers": [
+              {
+                "area_radius": 4,
+                "name": "glow_round_projectile",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1726",
+            "perk": "glow_rounds",
+            "state": "3 active"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Grip",
+    "mods": [],
+    "locked": {
+      "hash": "64EF1C02",
+      "slug": "quickdraw-grip-s",
+      "name": "Quickdraw Grip",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_grip",
+        "typeText": "Shotgun Grip Mod",
+        "price": 540,
+        "image": "/_app/immutable/assets/quickdraw-grip-s.BwQoJisJ.webp",
+        "name": "Quickdraw Grip",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Greatly increases movement and ready speeds with this weapon."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Weight Reduction",
+            "value": 80
+          },
+          {
+            "name": "Handling",
+            "value": 80
+          }
+        ],
+        "compatibleWeapons": [
+          "Misriah 2442",
+          "V85 Circuit Breaker",
+          "WSTR Combat Shotgun"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Weight Reduction",
+          "rating_id": 21,
+          "value": 80
+        },
+        {
+          "name": "Handling",
+          "rating_id": 23,
+          "value": 80
+        }
+      ],
+      "changes": [
+        {
+          "name": "Equip Time",
+          "before": 0.9,
+          "after": 0.45,
+          "delta": -0.45,
+          "rating": {
+            "base": 10,
+            "modified": 90
+          }
+        },
+        {
+          "name": "Weight",
+          "before": 36,
+          "after": 20,
+          "delta": -16,
+          "rating": {
+            "base": 10,
+            "modified": 90
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 54.355167,
+          "after": 63.406094,
+          "delta": 9.050927000000001
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Barrel",
+    "mods": [],
+    "locked": {
+      "hash": "866325B0",
+      "slug": "ironhold-choke-s",
+      "name": "Ironhold Choke",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_barrel",
+        "typeText": "Underbarrel Mod",
+        "price": 540,
+        "image": "/_app/immutable/assets/ironhold-choke-s.N_BMPyuG.webp",
+        "name": "Ironhold Choke",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Greatly increases aim assist and stability."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Stability",
+            "value": 40
+          },
+          {
+            "name": "Aim Assist",
+            "value": 80
+          }
+        ],
+        "compatibleWeapons": [
+          "Misriah 2442",
+          "WSTR Combat Shotgun"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Stability",
+          "rating_id": 15,
+          "value": 40
+        },
+        {
+          "name": "Aim Assist",
+          "rating_id": 25,
+          "value": 80
+        }
+      ],
+      "changes": [
+        {
+          "name": "Recoil",
+          "before": 93,
+          "after": 65,
+          "delta": -28,
+          "rating": {
+            "base": 10,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Aim Assist",
+          "before": 5.100375,
+          "after": 5.900435,
+          "delta": 0.8000600000000002,
+          "rating": {
+            "base": 10,
+            "modified": 90
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 54.355167,
+          "after": 59.02183,
+          "delta": 4.666663
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Unique",
+    "mods": [],
+    "locked": {
+      "hash": "976B013E",
+      "slug": "unique-mod-misery-surge-std",
+      "name": "Unique Mod (Misery Surge)",
+      "rarity": "Standard",
+      "card": {
+        "rarity": "Standard",
+        "type": "mod_unique",
+        "typeText": "Unique Mod",
+        "price": 20,
+        "name": "Unique Mod (Misery Surge)",
+        "ratings": [
+          {
+            "name": "Reload",
+            "value": 40
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Reload",
+          "rating_id": 19,
+          "value": 40
+        }
+      ],
+      "changes": [
+        {
+          "name": "Reload Time",
+          "before": 0.84470004,
+          "after": 0.6915,
+          "delta": -0.15320003999999998,
+          "rating": {
+            "base": 10,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 54.355167,
+          "after": 54.65556,
+          "delta": 0.3003929999999997
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

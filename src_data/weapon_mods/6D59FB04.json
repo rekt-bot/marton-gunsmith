@@ -1,0 +1,470 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "88223913",
+      "slug": "battle-runner",
+      "name": "Battle Runner",
+      "rarity": "Enhanced",
+      "card": {
+        "rarity": "Enhanced",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 69,
+        "image": "/_app/immutable/assets/hurricane.B5Vj4x3Q.webp",
+        "name": "Battle Runner",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Eliminations with this weapon grant "
+          },
+          {
+            "kind": "text",
+            "text": "increased sprint speed",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " for a long duration."
+          }
+        ],
+        "traitName": "Universal Chip Mod",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Chip mods can be installed onto any weapon."
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [
+        {
+          "id": "88223913",
+          "rules": [
+            {
+              "id": "80AA16F4.1_active",
+              "passive": false,
+              "meta": [
+                "For 12s"
+              ],
+              "effects": [
+                {
+                  "label": "Sprint Speed",
+                  "amount": "+0.6 m/s",
+                  "polarity": "up"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Magazine",
+    "mods": [],
+    "locked": {
+      "hash": "7C8D12D7",
+      "slug": "balanced-payload-d",
+      "name": "Balanced Payload",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_mag",
+        "typeText": "Magazine Mod",
+        "price": 207,
+        "image": "/_app/immutable/assets/balanced-payload-d.D0ehYxUc.webp",
+        "name": "Balanced Payload",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Increases magazine size, stability, and reload speed."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Stability",
+            "value": 20
+          },
+          {
+            "name": "Magazine",
+            "value": 20
+          },
+          {
+            "name": "Reload",
+            "value": 20
+          }
+        ],
+        "compatibleWeapons": [
+          "ARES RG"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Stability",
+          "rating_id": 15,
+          "value": 20
+        },
+        {
+          "name": "Magazine",
+          "rating_id": 18,
+          "value": 20
+        },
+        {
+          "name": "Reload",
+          "rating_id": 19,
+          "value": 20
+        }
+      ],
+      "changes": [
+        {
+          "name": "Magazine",
+          "before": 6,
+          "after": 8,
+          "delta": 2,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Recoil",
+          "before": 33.8,
+          "after": 31.400002,
+          "delta": -2.3999979999999965,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Reload Time",
+          "before": 4.464,
+          "after": 4.032,
+          "delta": -0.4320000000000004,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 48.874054,
+          "after": 50.12111,
+          "delta": 1.2470560000000006
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Generator",
+    "mods": [],
+    "locked": {
+      "hash": "F2644A3B",
+      "slug": "tuned-generator-d",
+      "name": "Tuned Generator",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_generator",
+        "typeText": "Generator Mod",
+        "price": 207,
+        "image": "/_app/immutable/assets/tuned-generator-d.CXwGJak-.webp",
+        "name": "Tuned Generator",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Increases ready speed and movement speed with this weapon."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Weight Reduction",
+            "value": 60
+          },
+          {
+            "name": "Handling",
+            "value": 50
+          }
+        ],
+        "compatibleWeapons": [
+          "ARES RG",
+          "V00 ZEUS RG"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Weight Reduction",
+          "rating_id": 21,
+          "value": 60
+        },
+        {
+          "name": "Handling",
+          "rating_id": 23,
+          "value": 50
+        }
+      ],
+      "changes": [
+        {
+          "name": "Equip Time",
+          "before": 0.94,
+          "after": 0.7,
+          "delta": -0.24,
+          "rating": {
+            "base": 10,
+            "modified": 60
+          }
+        },
+        {
+          "name": "Weight",
+          "before": 38,
+          "after": 27.5,
+          "delta": -10.5,
+          "rating": {
+            "base": 10,
+            "modified": 70
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 48.874054,
+          "after": 54.429607,
+          "delta": 5.555552999999996
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Unique",
+    "mods": [],
+    "locked": {
+      "hash": "10019465",
+      "slug": "unique-mod-warmonger-rg-std",
+      "name": "Unique Mod (Warmonger RG)",
+      "rarity": "Standard",
+      "card": {
+        "rarity": "Standard",
+        "type": "mod_unique",
+        "typeText": "Unique Mod",
+        "price": 20,
+        "name": "Unique Mod (Warmonger RG)",
+        "ratings": [
+          {
+            "name": "Stability",
+            "value": 10
+          },
+          {
+            "name": "Range",
+            "value": 10
+          },
+          {
+            "name": "Accuracy",
+            "value": 30
+          },
+          {
+            "name": "Reload",
+            "value": 10
+          },
+          {
+            "name": "Charge Time",
+            "value": 10
+          },
+          {
+            "name": "Battery efficiency",
+            "value": 10
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Stability",
+          "rating_id": 15,
+          "value": 10
+        },
+        {
+          "name": "Range",
+          "rating_id": 16,
+          "value": 10
+        },
+        {
+          "name": "Accuracy",
+          "rating_id": 17,
+          "value": 30
+        },
+        {
+          "name": "Reload",
+          "rating_id": 19,
+          "value": 10
+        },
+        {
+          "name": "Charge Time",
+          "rating_id": 26,
+          "value": 10
+        },
+        {
+          "name": "Battery efficiency",
+          "rating_id": 28,
+          "value": 10
+        }
+      ],
+      "changes": [
+        {
+          "name": "Hipfire Spread",
+          "before": 4.1003017,
+          "after": 3.9127882,
+          "delta": -0.1875135000000001,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Recoil",
+          "before": 33.8,
+          "after": 32.600002,
+          "delta": -1.1999979999999937,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Range",
+          "before": 55,
+          "after": 60,
+          "delta": 5,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Damage Falloff End",
+          "before": 105,
+          "after": 110,
+          "delta": 5,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Reload Time",
+          "before": 4.464,
+          "after": 4.248,
+          "delta": -0.2160000000000002,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Charge Time",
+          "before": 1.2,
+          "after": 1.15,
+          "delta": -0.050000000000000044,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 48.874054,
+          "after": 49.77536,
+          "delta": 0.9013059999999982
+        }
+      ],
+      "perks": [
+        {
+          "id": "10019465",
+          "rules": [
+            {
+              "id": "railguns.1_active",
+              "passive": true,
+              "meta": [],
+              "effects": [
+                {
+                  "label": "Hipfire Spread",
+                  "amount": "-65%",
+                  "polarity": "up"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "always",
+              "triggers": [
+                {
+                  "event": "equip",
+                  "text": "Ready a weapon"
+                }
+              ]
+            },
+            "id": "railguns.1_active",
+            "label": "bonus hipfire accuracy hopon",
+            "layers": [
+              {
+                "name": "bonus_hipfire_accuracy_hopon",
+                "stat_effects": [
+                  {
+                    "applies_to_card": false,
+                    "factor": 0.35,
+                    "op": "multiply",
+                    "stat": "Hipfire Spread"
+                  }
+                ],
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1854",
+            "perk": "railguns",
+            "state": "1 active"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

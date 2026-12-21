@@ -1,0 +1,793 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "F04CD72A",
+      "slug": "testament",
+      "name": "Testament",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 621,
+        "image": "/_app/immutable/assets/alarmist.CMkJfWjX.webp",
+        "name": "Testament",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Aiming down sights for a short duration increases this weapon's "
+          },
+          {
+            "kind": "text",
+            "text": "range",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " and "
+          },
+          {
+            "kind": "text",
+            "text": "aim assist",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " by a massive amount."
+          }
+        ],
+        "traitName": "Universal Chip Mod",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Chip mods can be installed onto any weapon."
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [
+        {
+          "id": "F04CD72A",
+          "rules": [
+            {
+              "id": "ads_grants_stats.2_active",
+              "passive": false,
+              "meta": [],
+              "effects": [
+                {
+                  "label": "Accuracy",
+                  "amount": "+50",
+                  "polarity": "up"
+                },
+                {
+                  "label": "ADS Spread",
+                  "amount": "+50",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Moving Accuracy",
+                  "amount": "+50",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Muzzle Velocity",
+                  "amount": "+90",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Aim Assist",
+                  "amount": "+90",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Range",
+                  "amount": "+90",
+                  "polarity": "up"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "condition",
+              "triggers": [
+                {
+                  "conditions": [
+                    "fp_iron_sight 1 to 1"
+                  ],
+                  "event": "while",
+                  "held_seconds": 1.3,
+                  "text": "While · if fp_iron_sight 1 to 1 · held 1.3 s"
+                }
+              ]
+            },
+            "id": "ads_grants_stats.2_active",
+            "label": "ads grants stats t4",
+            "layers": [
+              {
+                "name": "ads_grants_stats_t4",
+                "ratings": {
+                  "16": 90,
+                  "17": 50,
+                  "25": 90,
+                  "27": 90,
+                  "65": 50,
+                  "66": 50
+                },
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA15C1",
+            "perk": "ads_grants_stats",
+            "state": "2 active"
+          }
+        ],
+        "controls": [
+          {
+            "hold_seconds": 1.3,
+            "id": "F04CD72A:ads_grants_stats.2_active",
+            "kind": "condition",
+            "label": "Testament",
+            "state_id": "ads_grants_stats.2_active"
+          }
+        ],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Magazine",
+    "mods": [],
+    "locked": {
+      "hash": "D9A00AA1",
+      "slug": "bfm-s",
+      "name": "BFM",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_mag",
+        "typeText": "Pistol Magazine Mod",
+        "price": 459,
+        "image": "/_app/immutable/assets/bfm-s.CS-TrUBg.webp",
+        "name": "BFM",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Massively increases magazine size."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Magazine",
+            "value": 80
+          }
+        ],
+        "compatibleWeapons": [
+          "CE Tactical Sidearm",
+          "D54 Battle Pistol",
+          "KKV-9SD"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Magazine",
+          "rating_id": 18,
+          "value": 80
+        }
+      ],
+      "changes": [
+        {
+          "name": "Magazine",
+          "before": 21,
+          "after": 45,
+          "delta": 24,
+          "rating": {
+            "base": 10,
+            "modified": 90
+          }
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Barrel",
+    "mods": [],
+    "locked": {
+      "hash": "2A520F42",
+      "slug": "weighted-barrel-s",
+      "name": "Weighted Barrel",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_barrel",
+        "typeText": "CQC Barrel Mod",
+        "price": 540,
+        "image": "/_app/immutable/assets/weighted-barrel-s.CkMeR0fQ.webp",
+        "name": "Weighted Barrel",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Greatly increases aim assist and accuracy while moving."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Aim Assist",
+            "value": 50
+          },
+          {
+            "name": "Moving Accuracy",
+            "value": 80
+          }
+        ],
+        "compatibleWeapons": [
+          "BRRT SMG",
+          "Bully SMG",
+          "CE Tactical Sidearm",
+          "Copperhead RF",
+          "D54 Battle Pistol",
+          "Magnum MC",
+          "Maverick"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Aim Assist",
+          "rating_id": 25,
+          "value": 50
+        },
+        {
+          "name": "Moving Accuracy",
+          "rating_id": 65,
+          "value": 80
+        }
+      ],
+      "changes": [
+        {
+          "name": "Aim Assist",
+          "before": 2.4721818,
+          "after": 2.8322086,
+          "delta": 0.3600268,
+          "rating": {
+            "base": 10,
+            "modified": 60
+          }
+        },
+        {
+          "name": "Moving Inaccuracy",
+          "before": 17.727272,
+          "after": 7.272727,
+          "delta": -10.454545,
+          "rating": {
+            "base": 10,
+            "modified": 90
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 60.524826,
+          "after": 61.831646,
+          "delta": 1.3068200000000019
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Stock",
+    "mods": [],
+    "locked": {
+      "hash": "969C7C03",
+      "slug": "daredevil-stock-p",
+      "name": "Daredevil Stock",
+      "rarity": "Prestige",
+      "card": {
+        "rarity": "Prestige",
+        "type": "mod_stock",
+        "typeText": "Shield Mod",
+        "price": 1620,
+        "image": "/_app/immutable/assets/daredevil-stock-p.BoQgl_mT.webp",
+        "name": "Daredevil Stock",
+        "description": [
+          {
+            "kind": "text",
+            "text": "A custom-tuned folding stock for the D54 Battle Pistol."
+          }
+        ],
+        "traitName": "Prize Fighter",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "[Key] Press: Toggle stock."
+          },
+          {
+            "kind": "br"
+          },
+          {
+            "kind": "br"
+          },
+          {
+            "kind": "text",
+            "text": "While the stock is folded, eliminating hostiles "
+          },
+          {
+            "kind": "text",
+            "text": "builds stacks",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " and improves firing from the hip."
+          },
+          {
+            "kind": "br"
+          },
+          {
+            "kind": "br"
+          },
+          {
+            "kind": "text",
+            "text": "While the stock is unfolded, stacks are converted to a "
+          },
+          {
+            "kind": "text",
+            "text": "super burst",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " upon firing and improves ADS speed and ADS accuracy."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "ADS Spread",
+            "value": 60
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "ADS Spread",
+          "rating_id": 66,
+          "value": 60
+        }
+      ],
+      "changes": [
+        {
+          "name": "ADS Spread",
+          "before": 1.1600854,
+          "after": 0.8600633,
+          "delta": -0.30002210000000007,
+          "rating": {
+            "base": 10,
+            "modified": 70
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 60.524826,
+          "after": 63.2523,
+          "delta": 2.727474000000001
+        }
+      ],
+      "perks": [
+        {
+          "id": "969C7C03",
+          "rules": [
+            {
+              "id": "burst_pistol.1_inactive",
+              "passive": false,
+              "meta": [],
+              "effects": [
+                {
+                  "label": "Accuracy",
+                  "amount": "+90",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Hipfire Spread",
+                  "amount": "-99%",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Moving Accuracy",
+                  "amount": "+90",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Weight Reduction",
+                  "amount": "+90",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Stability",
+                  "amount": "+95",
+                  "polarity": "up"
+                }
+              ]
+            },
+            {
+              "id": "burst_pistol.3_active",
+              "passive": false,
+              "meta": [],
+              "effects": [
+                {
+                  "label": "Rate of Fire",
+                  "amount": "+90",
+                  "polarity": "up"
+                },
+                {
+                  "label": "ADS Time",
+                  "amount": "-10%",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Recoil",
+                  "amount": "-80%",
+                  "polarity": "up"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "event",
+              "triggers": [
+                {
+                  "event": "equip",
+                  "text": "Ready a weapon"
+                },
+                {
+                  "event": "reload",
+                  "text": "Reload"
+                }
+              ],
+              "until": [
+                {
+                  "counter": {
+                    "cap": 3,
+                    "events": [
+                      {
+                        "event": "elimination",
+                        "text": "Eliminate any hostile · 1 point",
+                        "victims": [
+                          "runner",
+                          "uesc_base",
+                          "uesc_elite",
+                          "uesc_miniboss",
+                          "uesc_boss"
+                        ],
+                        "weight": 1
+                      },
+                      {
+                        "event": "runner_downed",
+                        "text": "Down a Runner · 1 point",
+                        "victims": [
+                          "runner"
+                        ],
+                        "weight": 1
+                      }
+                    ],
+                    "fires_at": 100
+                  },
+                  "event": "counter",
+                  "text": "Count points, fires at 100 (cap 3)"
+                }
+              ]
+            },
+            "id": "burst_pistol.1_inactive",
+            "label": "hipfire bonus hopon",
+            "layers": [
+              {
+                "name": "hipfire_bonus_hopon",
+                "ratings": {
+                  "15": 95,
+                  "17": 90,
+                  "21": 90,
+                  "65": 90
+                },
+                "stat_effects": [
+                  {
+                    "applies_to_card": true,
+                    "factor": 0.01,
+                    "op": "multiply",
+                    "stat": "Hipfire Spread"
+                  }
+                ],
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA18B2",
+            "perk": "burst_pistol",
+            "state": "1 inactive"
+          },
+          {
+            "activation": {
+              "kind": "event",
+              "triggers": [
+                {
+                  "event": "reload",
+                  "text": "Reload"
+                }
+              ],
+              "until": [
+                {
+                  "counter": {
+                    "cap": 10,
+                    "events": [
+                      {
+                        "event": "trigger 0x0d",
+                        "text": "trigger 0x0d · -1 points",
+                        "weight": -1
+                      },
+                      {
+                        "conditions": [
+                          "#DC971979 = 0"
+                        ],
+                        "event": "while",
+                        "text": "While · if #DC971979 = 0 · 10 points",
+                        "weight": 10
+                      }
+                    ],
+                    "fires_at": 3
+                  },
+                  "event": "counter",
+                  "text": "Count points, fires at 3 (cap 10)"
+                }
+              ]
+            },
+            "id": "burst_pistol.3_active",
+            "label": "gold burst pistol rof",
+            "layers": [
+              {
+                "name": "gold_burst_pistol_rof",
+                "ratings": {
+                  "11": 90
+                },
+                "stat_effects": [
+                  {
+                    "applies_to_card": true,
+                    "factor": 0.9,
+                    "op": "multiply",
+                    "stat": "ADS Time"
+                  },
+                  {
+                    "applies_to_card": true,
+                    "factor": 0.2,
+                    "op": "multiply",
+                    "stat": "Recoil"
+                  }
+                ],
+                "strength": {
+                  "kind": "full"
+                }
+              },
+              {
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA18B2",
+            "perk": "burst_pistol",
+            "state": "3 active"
+          },
+          {
+            "activation": {
+              "default_on": true,
+              "kind": "toggle",
+              "until": [
+                {
+                  "event": "reload",
+                  "text": "Reload"
+                }
+              ]
+            },
+            "id": "folding_stock.0_folded",
+            "label": "folding stock folded hopon",
+            "layers": [
+              {
+                "name": "folding_stock_folded_hopon",
+                "ratings": {
+                  "32": -45
+                },
+                "strength": {
+                  "input": {
+                    "name": "#E1456349"
+                  },
+                  "kind": "scaled",
+                  "points": [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      0.25,
+                      0.75
+                    ],
+                    [
+                      0.5,
+                      0.5
+                    ],
+                    [
+                      0.75,
+                      0.25
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0
+                    ]
+                  ]
+                }
+              }
+            ],
+            "machine": "80AA184C",
+            "perk": "folding_stock",
+            "state": "0 folded"
+          },
+          {
+            "activation": {
+              "kind": "toggle",
+              "triggers": [
+                {
+                  "event": "reload",
+                  "text": "Reload"
+                }
+              ]
+            },
+            "id": "folding_stock.1_unfolded",
+            "label": "folding stock unfolded hopon",
+            "layers": [
+              {
+                "name": "folding_stock_unfolded_hopon",
+                "ratings": {
+                  "32": 45
+                },
+                "strength": {
+                  "input": {
+                    "name": "#E1456349"
+                  },
+                  "kind": "scaled",
+                  "points": [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      0.25,
+                      0.75
+                    ],
+                    [
+                      0.5,
+                      0.5
+                    ],
+                    [
+                      0.75,
+                      0.25
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0
+                    ]
+                  ]
+                }
+              }
+            ],
+            "machine": "80AA184C",
+            "perk": "folding_stock",
+            "state": "1 unfolded"
+          }
+        ],
+        "controls": [
+          {
+            "id": "969C7C03:burst_pistol.1_inactive",
+            "kind": "condition",
+            "label": "Folded Bonus",
+            "state_id": "burst_pistol.1_inactive"
+          },
+          {
+            "id": "969C7C03:burst_pistol.3_active",
+            "kind": "condition",
+            "label": "Super Burst",
+            "state_id": "burst_pistol.3_active"
+          },
+          {
+            "default_option": "folded",
+            "id": "969C7C03:80AA184C",
+            "kind": "mode",
+            "label": "Stock",
+            "options": [
+              {
+                "id": "folded",
+                "label": "Folded",
+                "state_id": "folding_stock.0_folded"
+              },
+              {
+                "id": "unfolded",
+                "label": "Unfolded",
+                "state_id": "folding_stock.1_unfolded"
+              }
+            ]
+          }
+        ],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Unique",
+    "mods": [],
+    "locked": {
+      "hash": "362F5F23",
+      "slug": "unique-mod-hand-of-fate-p",
+      "name": "Unique Mod (Hand of Fate)",
+      "rarity": "Prestige",
+      "card": {
+        "rarity": "Prestige",
+        "type": "mod_unique",
+        "typeText": "Unique Mod",
+        "price": 1620,
+        "name": "Unique Mod (Hand of Fate)",
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

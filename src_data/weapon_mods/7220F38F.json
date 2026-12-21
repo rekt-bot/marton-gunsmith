@@ -1,0 +1,690 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "B987B020",
+      "slug": "endless-runner",
+      "name": "Endless Runner",
+      "rarity": "Standard",
+      "card": {
+        "rarity": "Standard",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 23,
+        "image": "/_app/immutable/assets/alarmist.CMkJfWjX.webp",
+        "name": "Endless Runner",
+        "description": [
+          {
+            "kind": "text",
+            "text": "While under the effects of "
+          },
+          {
+            "kind": "text",
+            "text": "Cardio Kick",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": ", eliminating hostiles with this weapon extends its duration by a massive amount."
+          }
+        ],
+        "traitName": "Universal Chip Mod",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Chip mods can be installed onto any weapon."
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [
+        {
+          "id": "B987B020",
+          "rules": [
+            {
+              "id": "80AA16E8.3_reward",
+              "passive": false,
+              "meta": [],
+              "effects": [
+                {
+                  "label": "Extend",
+                  "amount": "+24s, up to 120s",
+                  "polarity": "up"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "event",
+              "triggers": [
+                {
+                  "event": "elimination",
+                  "text": "Eliminate"
+                }
+              ]
+            },
+            "id": "80AA16E8.3_reward",
+            "label": "buff adrenaline",
+            "layers": [
+              {
+                "name": "buff_adrenaline",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA16E8",
+            "perk": "80AA16E8",
+            "state": "3 reward"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Optic",
+    "mods": [],
+    "locked": {
+      "hash": "80D4D234",
+      "slug": "shortwave-scout-optic-s",
+      "name": "Shortwave Scout Optic",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_optic",
+        "typeText": "Assault Optic Mod",
+        "price": 701,
+        "image": "/_app/immutable/assets/shortwave-scout-optic-s.BWNvFD9D.webp",
+        "name": "Shortwave Scout Optic",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Slightly increases zoom and greatly increases accuracy while moving and range."
+          },
+          {
+            "kind": "br"
+          },
+          {
+            "kind": "glyph",
+            "glyph": "arrow_down"
+          },
+          {
+            "kind": "text",
+            "text": " Decreases ADS speed."
+          }
+        ],
+        "traitName": "Thermal Sight",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "This sight "
+          },
+          {
+            "kind": "text",
+            "text": "highlights",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " hostile heat signatures."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Zoom",
+            "value": 14
+          },
+          {
+            "name": "Range",
+            "value": 60
+          },
+          {
+            "name": "ADS Speed",
+            "value": -20
+          },
+          {
+            "name": "Moving Accuracy",
+            "value": 60
+          }
+        ],
+        "compatibleWeapons": [
+          "BRRT SMG",
+          "Bully SMG",
+          "Copperhead RF",
+          "Impact H-AR",
+          "Overrun AR",
+          "V75 SCAR"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Zoom",
+          "rating_id": 13,
+          "value": 14
+        },
+        {
+          "name": "Range",
+          "rating_id": 16,
+          "value": 60
+        },
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": -20
+        },
+        {
+          "name": "Moving Accuracy",
+          "rating_id": 65,
+          "value": 60
+        }
+      ],
+      "changes": [
+        {
+          "name": "Zoom",
+          "before": 1.1,
+          "after": 1.4,
+          "delta": 0.2999999999999998,
+          "rating": {
+            "base": 0,
+            "modified": 14
+          }
+        },
+        {
+          "name": "Range",
+          "before": 26.7,
+          "after": 36.9,
+          "delta": 10.2,
+          "rating": {
+            "base": 10,
+            "modified": 70
+          }
+        },
+        {
+          "name": "Damage Falloff End",
+          "before": 41.4,
+          "after": 61.8,
+          "delta": 20.4,
+          "rating": {
+            "base": 10,
+            "modified": 70
+          }
+        },
+        {
+          "name": "ADS Time",
+          "before": 0.35,
+          "after": 0.383,
+          "delta": 0.03300000000000003,
+          "rating": {
+            "base": 10,
+            "modified": 0
+          }
+        },
+        {
+          "name": "Moving Inaccuracy",
+          "before": 17.727272,
+          "after": 9.545454,
+          "delta": -8.181818,
+          "rating": {
+            "base": 10,
+            "modified": 70
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 60.524826,
+          "after": 61.547554,
+          "delta": 1.0227280000000007
+        },
+        {
+          "name": "Handling",
+          "before": 34.526962,
+          "after": 34.212677,
+          "delta": -0.31428499999999815
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Barrel",
+    "mods": [],
+    "locked": {
+      "hash": "48F8FD5A",
+      "slug": "flechette-split-action-p",
+      "name": "Flechette Split Action",
+      "rarity": "Prestige",
+      "card": {
+        "rarity": "Prestige",
+        "type": "mod_barrel",
+        "typeText": "CQC Barrel Mod",
+        "price": 1620,
+        "image": "/_app/immutable/assets/flechette-split-action-p.sY79q_Jt.webp",
+        "name": "Flechette Split Action",
+        "description": [
+          {
+            "kind": "text",
+            "text": "A custom-made mod for the BRRT SMG. Increases stability, handling, and accuracy when firing from the hip."
+          }
+        ],
+        "traitName": "Hypertemporal Shot",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Fire all 5 rounds of a burst at once in a "
+          },
+          {
+            "kind": "text",
+            "text": "tight spread",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": "."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Stability",
+            "value": 30
+          },
+          {
+            "name": "Accuracy",
+            "value": 15
+          },
+          {
+            "name": "Handling",
+            "value": 15
+          }
+        ],
+        "compatibleWeapons": [
+          "BRRT SMG"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Accuracy",
+          "rating_id": 17,
+          "value": 15
+        },
+        {
+          "name": "Stability",
+          "rating_id": 15,
+          "value": 30
+        },
+        {
+          "name": "Handling",
+          "rating_id": 23,
+          "value": 15
+        }
+      ],
+      "changes": [
+        {
+          "name": "Hipfire Spread",
+          "before": 1.9341424,
+          "after": 1.8578868,
+          "delta": -0.07625560000000009,
+          "rating": {
+            "base": 10,
+            "modified": 25
+          }
+        },
+        {
+          "name": "Recoil",
+          "before": 143.6,
+          "after": 104.4,
+          "delta": -39.19999999999999,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Equip Time",
+          "before": 0.9,
+          "after": 0.85,
+          "delta": -0.050000000000000044,
+          "rating": {
+            "base": 10,
+            "modified": 25
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 60.524826,
+          "after": 61.06951,
+          "delta": 0.5446840000000037
+        },
+        {
+          "name": "Handling",
+          "before": 34.526962,
+          "after": 42.783634,
+          "delta": 8.256672000000002
+        }
+      ],
+      "perks": [
+        {
+          "id": "48F8FD5A",
+          "rules": [
+            {
+              "id": "submachineguns.1_active_state",
+              "passive": false,
+              "meta": [],
+              "effects": [
+                {
+                  "label": "Rate of Fire",
+                  "amount": "-40",
+                  "polarity": "down"
+                },
+                {
+                  "label": "Rounds per Burst",
+                  "amount": "-4",
+                  "polarity": "down"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "always",
+              "triggers": [
+                {
+                  "event": "equip",
+                  "text": "Ready a weapon"
+                }
+              ]
+            },
+            "id": "submachineguns.1_active_state",
+            "label": "flechettespread hopon",
+            "layers": [
+              {
+                "name": "flechettespread_hopon",
+                "ratings": {
+                  "11": -40
+                },
+                "stat_effects": [
+                  {
+                    "amount": -4,
+                    "applies_to_card": false,
+                    "op": "add",
+                    "stat": "Rounds per Burst"
+                  }
+                ],
+                "strength": {
+                  "kind": "full"
+                }
+              },
+              {
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA185D",
+            "perk": "submachineguns",
+            "state": "1 active_state"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {
+          "#1638C416": 5,
+          "is_gold_mod_active": 1
+        }
+      }
+    }
+  },
+  {
+    "name": "Unique",
+    "mods": [],
+    "locked": {
+      "hash": "D3F658BF",
+      "slug": "compact-rounds-p",
+      "name": "Compact Rounds",
+      "rarity": "Prestige",
+      "card": {
+        "rarity": "Prestige",
+        "type": "mod_unique",
+        "typeText": "Unique Mod",
+        "price": 1620,
+        "name": "Compact Rounds",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Special Mod for unique Weapon"
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Stability",
+            "value": 10
+          },
+          {
+            "name": "Range",
+            "value": -60
+          },
+          {
+            "name": "Accuracy",
+            "value": 10
+          },
+          {
+            "name": "Magazine",
+            "value": 10
+          },
+          {
+            "name": "Reload",
+            "value": 10
+          },
+          {
+            "name": "Weapon Reserves",
+            "value": 10
+          },
+          {
+            "name": "ADS Speed",
+            "value": 10
+          },
+          {
+            "name": "Handling",
+            "value": 10
+          },
+          {
+            "name": "Recoil Direction",
+            "value": 10
+          },
+          {
+            "name": "Aim Assist",
+            "value": 10
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Stability",
+          "rating_id": 15,
+          "value": 10
+        },
+        {
+          "name": "Range",
+          "rating_id": 16,
+          "value": -60
+        },
+        {
+          "name": "Accuracy",
+          "rating_id": 17,
+          "value": 10
+        },
+        {
+          "name": "Magazine",
+          "rating_id": 18,
+          "value": 10
+        },
+        {
+          "name": "Reload",
+          "rating_id": 19,
+          "value": 10
+        },
+        {
+          "name": "Weapon Reserves",
+          "rating_id": 20,
+          "value": 10
+        },
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": 10
+        },
+        {
+          "name": "Handling",
+          "rating_id": 23,
+          "value": 10
+        },
+        {
+          "name": "Recoil Direction",
+          "rating_id": 24,
+          "value": 10
+        },
+        {
+          "name": "Aim Assist",
+          "rating_id": 25,
+          "value": 10
+        }
+      ],
+      "changes": [
+        {
+          "name": "Magazine",
+          "before": 45,
+          "after": 55,
+          "delta": 10,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Hipfire Spread",
+          "before": 1.9341424,
+          "after": 1.8681375,
+          "delta": -0.06600490000000003,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Recoil",
+          "before": 143.6,
+          "after": 137.2,
+          "delta": -6.400000000000006,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Range",
+          "before": 26.7,
+          "after": 25,
+          "delta": -1.6999999999999993,
+          "rating": {
+            "base": 10,
+            "modified": 0
+          }
+        },
+        {
+          "name": "Damage Falloff End",
+          "before": 41.4,
+          "after": 38,
+          "delta": -3.3999999999999986,
+          "rating": {
+            "base": 10,
+            "modified": 0
+          }
+        },
+        {
+          "name": "Reload Time",
+          "before": 3,
+          "after": 2.82,
+          "delta": -0.18000000000000016,
+          "rating": {
+            "base": 50,
+            "modified": 60
+          }
+        },
+        {
+          "name": "Equip Time",
+          "before": 0.9,
+          "after": 0.88,
+          "delta": -0.020000000000000018,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "ADS Time",
+          "before": 0.35,
+          "after": 0.333,
+          "delta": -0.01699999999999996,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Aim Assist",
+          "before": 2.4361794,
+          "after": 2.4601812,
+          "delta": 0.024001800000000184,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 60.524826,
+          "after": 60.996292,
+          "delta": 0.4714659999999995
+        },
+        {
+          "name": "Handling",
+          "before": 34.526962,
+          "after": 36.55907,
+          "delta": 2.032108000000001
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

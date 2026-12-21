@@ -1,0 +1,440 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "F04CD72A",
+      "slug": "testament",
+      "name": "Testament",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 621,
+        "image": "/_app/immutable/assets/alarmist.CMkJfWjX.webp",
+        "name": "Testament",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Aiming down sights for a short duration increases this weapon's "
+          },
+          {
+            "kind": "text",
+            "text": "range",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " and "
+          },
+          {
+            "kind": "text",
+            "text": "aim assist",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " by a massive amount."
+          }
+        ],
+        "traitName": "Universal Chip Mod",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Chip mods can be installed onto any weapon."
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [
+        {
+          "id": "F04CD72A",
+          "rules": [
+            {
+              "id": "ads_grants_stats.2_active",
+              "passive": false,
+              "meta": [],
+              "effects": [
+                {
+                  "label": "Accuracy",
+                  "amount": "+50",
+                  "polarity": "up"
+                },
+                {
+                  "label": "ADS Spread",
+                  "amount": "+50",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Moving Accuracy",
+                  "amount": "+50",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Muzzle Velocity",
+                  "amount": "+90",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Aim Assist",
+                  "amount": "+90",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Range",
+                  "amount": "+90",
+                  "polarity": "up"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "condition",
+              "triggers": [
+                {
+                  "conditions": [
+                    "fp_iron_sight 1 to 1"
+                  ],
+                  "event": "while",
+                  "held_seconds": 1.3,
+                  "text": "While · if fp_iron_sight 1 to 1 · held 1.3 s"
+                }
+              ]
+            },
+            "id": "ads_grants_stats.2_active",
+            "label": "ads grants stats t4",
+            "layers": [
+              {
+                "name": "ads_grants_stats_t4",
+                "ratings": {
+                  "16": 90,
+                  "17": 50,
+                  "25": 90,
+                  "27": 90,
+                  "65": 50,
+                  "66": 50
+                },
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA15C1",
+            "perk": "ads_grants_stats",
+            "state": "2 active"
+          }
+        ],
+        "controls": [
+          {
+            "hold_seconds": 1.3,
+            "id": "F04CD72A:ads_grants_stats.2_active",
+            "kind": "condition",
+            "label": "Testament",
+            "state_id": "ads_grants_stats.2_active"
+          }
+        ],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Optic",
+    "mods": [],
+    "locked": {
+      "hash": "F03E3EDA",
+      "slug": "hi-zoom-optic-e",
+      "name": "Hi-Zoom Optic",
+      "rarity": "Enhanced",
+      "card": {
+        "rarity": "Enhanced",
+        "type": "mod_optic",
+        "typeText": "Precision Optic Mod",
+        "price": 69,
+        "image": "/_app/immutable/assets/hi-zoom-optic-e.CwxpM5N4.webp",
+        "name": "Hi-Zoom Optic",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Greatly increases zoom and slightly increases range and ADS accuracy."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Zoom",
+            "value": 30
+          },
+          {
+            "name": "Range",
+            "value": 20
+          },
+          {
+            "name": "ADS Spread",
+            "value": 20
+          }
+        ],
+        "compatibleWeapons": [
+          "BR33 Volley Rifle",
+          "Hardline PR",
+          "Repeater HPR",
+          "Stryder M1T",
+          "Twin Tap HBR",
+          "V66 Lookout"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Zoom",
+          "rating_id": 13,
+          "value": 30
+        },
+        {
+          "name": "Range",
+          "rating_id": 16,
+          "value": 20
+        },
+        {
+          "name": "ADS Spread",
+          "rating_id": 66,
+          "value": 20
+        }
+      ],
+      "changes": [
+        {
+          "name": "Zoom",
+          "before": 1.2,
+          "after": 3,
+          "delta": 1.8,
+          "rating": {
+            "base": 0,
+            "modified": 30
+          }
+        },
+        {
+          "name": "ADS Spread",
+          "before": 0.92421806,
+          "after": 0.7577558,
+          "delta": -0.16646225999999997,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Range",
+          "before": 53,
+          "after": 67,
+          "delta": 14,
+          "rating": {
+            "base": 20,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Damage Falloff End",
+          "before": 87,
+          "after": 99,
+          "delta": 12,
+          "rating": {
+            "base": 20,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 68.450714,
+          "after": 69.96401,
+          "delta": 1.5132959999999969
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Barrel",
+    "mods": [],
+    "locked": {
+      "hash": "34510FAE",
+      "slug": "steady-barrel-e",
+      "name": "Steady Barrel",
+      "rarity": "Enhanced",
+      "card": {
+        "rarity": "Enhanced",
+        "type": "mod_barrel",
+        "typeText": "Precision Barrel Mod",
+        "price": 60,
+        "image": "/_app/immutable/assets/steady-barrel-e.eVBoLC9d.webp",
+        "name": "Steady Barrel",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Slightly increases stability."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Stability",
+            "value": 30
+          }
+        ],
+        "compatibleWeapons": [
+          "BR33 Volley Rifle",
+          "Hardline PR",
+          "Longshot",
+          "Outland",
+          "Repeater HPR",
+          "Stryder M1T",
+          "Twin Tap HBR"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Stability",
+          "rating_id": 15,
+          "value": 30
+        }
+      ],
+      "changes": [
+        {
+          "name": "Recoil",
+          "before": 57.85,
+          "after": 37.825,
+          "delta": -20.025,
+          "rating": {
+            "base": 35,
+            "modified": 65
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 52.235474,
+          "after": 56.240475,
+          "delta": 4.005001
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Unique",
+    "mods": [],
+    "locked": {
+      "hash": "95A82EE7",
+      "slug": "unique-mod-underdog-mentality-std",
+      "name": "Unique Mod (Underdog Mentality)",
+      "rarity": "Standard",
+      "card": {
+        "rarity": "Standard",
+        "type": "mod_unique",
+        "typeText": "Unique Mod",
+        "price": 20,
+        "name": "Unique Mod (Underdog Mentality)",
+        "ratings": [
+          {
+            "name": "Reload",
+            "value": 50
+          },
+          {
+            "name": "ADS Speed",
+            "value": 60
+          },
+          {
+            "name": "Aim Assist",
+            "value": 50
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Reload",
+          "rating_id": 19,
+          "value": 50
+        },
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": 60
+        },
+        {
+          "name": "Aim Assist",
+          "rating_id": 25,
+          "value": 50
+        }
+      ],
+      "changes": [
+        {
+          "name": "Reload Time",
+          "before": 0.867,
+          "after": 0.55,
+          "delta": -0.31699999999999995,
+          "rating": {
+            "base": 50,
+            "modified": 100
+          }
+        },
+        {
+          "name": "ADS Time",
+          "before": 0.34,
+          "after": 0.207,
+          "delta": -0.13300000000000003,
+          "rating": {
+            "base": 10,
+            "modified": 70
+          }
+        },
+        {
+          "name": "Aim Assist",
+          "before": 1.6051182,
+          "after": 1.7551293,
+          "delta": 0.15001109999999995,
+          "rating": {
+            "base": 10,
+            "modified": 60
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 52.235474,
+          "after": 54.248016,
+          "delta": 2.0125419999999963
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

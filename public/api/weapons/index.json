@@ -1,0 +1,982 @@
+[
+  {
+    "hash": "EA9F475F",
+    "slug": "impact-h-ar",
+    "name": "Impact H-AR",
+    "group": "Assault Rifle",
+    "ammo": "heavy",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "4F9C787D",
+    "slug": "private-instigator",
+    "name": "Private Instigator",
+    "group": "Assault Rifle",
+    "ammo": "heavy",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "F000AA5F",
+    "slug": "pestilent",
+    "name": "Pestilent",
+    "group": "Assault Rifle",
+    "ammo": "heavy",
+    "rarity": "Superior",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "6F95AD10",
+    "slug": "m77-assault-rifle",
+    "name": "M77 Assault Rifle",
+    "group": "Assault Rifle",
+    "ammo": "light",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "D2E6F970",
+    "slug": "m77-riotrunner",
+    "name": "M77 Riotrunner",
+    "group": "Assault Rifle",
+    "ammo": "light",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "DF4263CA",
+    "slug": "m77-omnipositor",
+    "name": "M77 Omnipositor",
+    "group": "Assault Rifle",
+    "ammo": "light",
+    "rarity": "Prestige",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "6F95AD13",
+    "slug": "overrun-ar",
+    "name": "Overrun AR",
+    "group": "Assault Rifle",
+    "ammo": "light",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "4E09DAE9",
+    "slug": "full-throttle-ar",
+    "name": "Full Throttle AR",
+    "group": "Assault Rifle",
+    "ammo": "light",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "0C8FF593",
+    "slug": "exitus",
+    "name": "Exitus",
+    "group": "Assault Rifle",
+    "ammo": "light",
+    "rarity": "Superior",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "8A399235",
+    "slug": "v75-scar",
+    "name": "V75 SCAR",
+    "group": "Assault Rifle",
+    "ammo": "volt",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "77B2BC83",
+    "slug": "mark-of-the-beast",
+    "name": "Mark of the Beast",
+    "group": "Assault Rifle",
+    "ammo": "volt",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "855010DC",
+    "slug": "torment-disciple",
+    "name": "Torment Disciple",
+    "group": "Assault Rifle",
+    "ammo": "volt",
+    "rarity": "Prestige",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "A3DF1228",
+    "slug": "biotoxic-disinjector",
+    "name": "Biotoxic Disinjector",
+    "group": "Hybrid Weapon",
+    "ammo": "hyphatic",
+    "rarity": "Contraband",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "B29BAD62",
+    "slug": "conquest-lmg",
+    "name": "Conquest LMG",
+    "group": "Machine Gun",
+    "ammo": "light",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "C8516E72",
+    "slug": "siege-engine-lmg",
+    "name": "Siege Engine LMG",
+    "group": "Machine Gun",
+    "ammo": "light",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "6C56ACC8",
+    "slug": "salt-wages",
+    "name": "Salt Wages",
+    "group": "Machine Gun",
+    "ammo": "light",
+    "rarity": "Prestige",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "A08DD0B1",
+    "slug": "demolition-hmg",
+    "name": "Demolition HMG",
+    "group": "Machine Gun",
+    "ammo": "heavy",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "39F66F91",
+    "slug": "3d-printer",
+    "name": "3D Printer",
+    "group": "Machine Gun",
+    "ammo": "heavy",
+    "rarity": "Superior",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "B29BAD61",
+    "slug": "retaliator-lmg",
+    "name": "Retaliator LMG",
+    "group": "Machine Gun",
+    "ammo": "light",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "74C39147",
+    "slug": "vigilante-lmg",
+    "name": "Vigilante LMG",
+    "group": "Machine Gun",
+    "ammo": "light",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "C5DECE08",
+    "slug": "nemesis-siphon",
+    "name": "Nemesis Siphon",
+    "group": "Machine Gun",
+    "ammo": "light",
+    "rarity": "Prestige",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "C66EFC47",
+    "slug": "ce-tactical-sidearm",
+    "name": "CE Tactical Sidearm",
+    "group": "Pistol",
+    "ammo": "light",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "56FF76D5",
+    "slug": "fool-s-gold",
+    "name": "Fool's Gold",
+    "group": "Pistol",
+    "ammo": "light",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "25A30947",
+    "slug": "conjuration",
+    "name": "Conjuration",
+    "group": "Pistol",
+    "ammo": "light",
+    "rarity": "Superior",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "F3D66647",
+    "slug": "d54-battle-pistol",
+    "name": "D54 Battle Pistol",
+    "group": "Pistol",
+    "ammo": "light",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "CFA914D5",
+    "slug": "d54-raptor",
+    "name": "D54 Raptor",
+    "group": "Pistol",
+    "ammo": "light",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "9E4CA747",
+    "slug": "agony-disciple",
+    "name": "Agony Disciple",
+    "group": "Pistol",
+    "ammo": "light",
+    "rarity": "Superior",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "4D025B52",
+    "slug": "hand-of-fate",
+    "name": "Hand of Fate",
+    "group": "Pistol",
+    "ammo": "light",
+    "rarity": "Prestige",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "88510E14",
+    "slug": "magnum-mc",
+    "name": "Magnum MC",
+    "group": "Pistol",
+    "ammo": "heavy",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "E715B87C",
+    "slug": "infiltrator-mc",
+    "name": "Infiltrator MC",
+    "group": "Pistol",
+    "ammo": "heavy",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "CACB777D",
+    "slug": "ranger-mc",
+    "name": "Ranger MC",
+    "group": "Pistol",
+    "ammo": "heavy",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "B9B6EE5B",
+    "slug": "pfhorrunner",
+    "name": "Pfhorrunner",
+    "group": "Pistol",
+    "ammo": "heavy",
+    "rarity": "Prestige",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "8C6391C8",
+    "slug": "pfhorrunner-q",
+    "name": "Pfhorrunner",
+    "group": "Pistol",
+    "ammo": null,
+    "rarity": "Priority",
+    "unique": false,
+    "variant": true
+  },
+  {
+    "hash": "F0F8B532",
+    "slug": "maverick",
+    "name": "Maverick",
+    "group": "Pistol",
+    "ammo": "heavy",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "F72B8C25",
+    "slug": "unforgiven",
+    "name": "Unforgiven",
+    "group": "Pistol",
+    "ammo": "heavy",
+    "rarity": "Prestige",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "DFD81ECC",
+    "slug": "unforgiven-q",
+    "name": "Unforgiven",
+    "group": "Pistol",
+    "ammo": null,
+    "rarity": "Priority",
+    "unique": false,
+    "variant": true
+  },
+  {
+    "hash": "B9935412",
+    "slug": "v11-punch",
+    "name": "V11 Punch",
+    "group": "Pistol",
+    "ammo": "volt",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "0A2E3A42",
+    "slug": "v11-quick-charge",
+    "name": "V11 Quick Charge",
+    "group": "Pistol",
+    "ammo": "volt",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "ED7C6490",
+    "slug": "br33-volley-rifle",
+    "name": "BR33 Volley Rifle",
+    "group": "Precision Rifle",
+    "ammo": "light",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "7A8727F0",
+    "slug": "br33-victory-lap",
+    "name": "BR33 Victory Lap",
+    "group": "Precision Rifle",
+    "ammo": "light",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "1F48EE37",
+    "slug": "competitive-integrity",
+    "name": "Competitive Integrity",
+    "group": "Precision Rifle",
+    "ammo": "light",
+    "rarity": "Prestige",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "01AD1959",
+    "slug": "firestorm",
+    "name": "Firestorm",
+    "group": "Precision Rifle",
+    "ammo": null,
+    "rarity": "Priority",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "6B3F177E",
+    "slug": "hardline-pr",
+    "name": "Hardline PR",
+    "group": "Precision Rifle",
+    "ammo": "heavy",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "8C24D0E6",
+    "slug": "flexline-hpr",
+    "name": "Flexline HPR",
+    "group": "Precision Rifle",
+    "ammo": "heavy",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "6B3F177D",
+    "slug": "repeater-hpr",
+    "name": "Repeater HPR",
+    "group": "Precision Rifle",
+    "ammo": "heavy",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "B79AE25B",
+    "slug": "underdog-mentality",
+    "name": "Underdog Mentality",
+    "group": "Precision Rifle",
+    "ammo": "heavy",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "FD75B90D",
+    "slug": "say-it-again",
+    "name": "Say It Again",
+    "group": "Precision Rifle",
+    "ammo": "heavy",
+    "rarity": "Superior",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "95579489",
+    "slug": "stryder-m1t",
+    "name": "Stryder M1T",
+    "group": "Precision Rifle",
+    "ammo": "light",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "4FF54DFF",
+    "slug": "stellar-sextant",
+    "name": "Stellar Sextant",
+    "group": "Precision Rifle",
+    "ammo": "light",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "F8F5A9F1",
+    "slug": "fist-of-phobos",
+    "name": "Fist of Phobos",
+    "group": "Precision Rifle",
+    "ammo": "light",
+    "rarity": "Prestige",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "6885FEDF",
+    "slug": "twin-tap-hbr",
+    "name": "Twin Tap HBR",
+    "group": "Precision Rifle",
+    "ammo": "heavy",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "F73CA6FD",
+    "slug": "two-pair",
+    "name": "Two Pair",
+    "group": "Precision Rifle",
+    "ammo": "heavy",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "B80D4230",
+    "slug": "v66-lookout",
+    "name": "V66 Lookout",
+    "group": "Precision Rifle",
+    "ammo": "volt",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "033EC2D0",
+    "slug": "v66-shepherd",
+    "name": "V66 Shepherd",
+    "group": "Precision Rifle",
+    "ammo": "volt",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "AFE6ED2C",
+    "slug": "ares-rg",
+    "name": "ARES RG",
+    "group": "Railgun",
+    "ammo": "mips",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "6D59FB04",
+    "slug": "warmonger-rg",
+    "name": "Warmonger RG",
+    "group": "Railgun",
+    "ammo": "mips",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "895E544F",
+    "slug": "v00-zeus-rg",
+    "name": "V00 ZEUS RG",
+    "group": "Railgun",
+    "ammo": "cell",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "504D034D",
+    "slug": "v00-lineage",
+    "name": "V00 Lineage",
+    "group": "Railgun",
+    "ammo": "cell",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "7CB390EF",
+    "slug": "v00-fulmina",
+    "name": "V00 Fulmina",
+    "group": "Railgun",
+    "ammo": "cell",
+    "rarity": "Superior",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "0A5EB48B",
+    "slug": "v00-deicide-machine",
+    "name": "V00 DEICIDE MACHINE",
+    "group": "Railgun",
+    "ammo": "cell",
+    "rarity": "Prestige",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "5012EBFF",
+    "slug": "misriah-2442",
+    "name": "Misriah 2442",
+    "group": "Shotgun",
+    "ammo": "mips",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "3A28FADD",
+    "slug": "misery-disciple",
+    "name": "Misery Disciple",
+    "group": "Shotgun",
+    "ammo": "mips",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "06CC3DBF",
+    "slug": "misery-surge",
+    "name": "Misery Surge",
+    "group": "Shotgun",
+    "ammo": "mips",
+    "rarity": "Superior",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "3D514DDC",
+    "slug": "misery-disciple-q",
+    "name": "Misery Disciple",
+    "group": "Shotgun",
+    "ammo": null,
+    "rarity": "Priority",
+    "unique": false,
+    "variant": true
+  },
+  {
+    "hash": "9349575F",
+    "slug": "v85-circuit-breaker",
+    "name": "V85 Circuit Breaker",
+    "group": "Shotgun",
+    "ammo": "cell",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "7509A87D",
+    "slug": "circuit-overload",
+    "name": "Circuit Overload",
+    "group": "Shotgun",
+    "ammo": "cell",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "D07293BB",
+    "slug": "v85-free-tail",
+    "name": "V85 Free-Tail",
+    "group": "Shotgun",
+    "ammo": "cell",
+    "rarity": "Prestige",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "5012EBFC",
+    "slug": "wstr-combat-shotgun",
+    "name": "WSTR Combat Shotgun",
+    "group": "Shotgun",
+    "ammo": "mips",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "82C62234",
+    "slug": "two-for-one",
+    "name": "Two for One",
+    "group": "Shotgun",
+    "ammo": "mips",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "31CEF1D2",
+    "slug": "brass-knuckle",
+    "name": "Brass Knuckle",
+    "group": "Shotgun",
+    "ammo": "mips",
+    "rarity": "Superior",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "758D5CC3",
+    "slug": "magic-bullet",
+    "name": "Magic Bullet",
+    "group": "Shotgun",
+    "ammo": "mips",
+    "rarity": "Prestige",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "202E5843",
+    "slug": "longshot",
+    "name": "Longshot",
+    "group": "Sniper Rifle",
+    "ammo": "mips",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "396129B9",
+    "slug": "macro-ls",
+    "name": "Macro LS",
+    "group": "Sniper Rifle",
+    "ammo": "mips",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "702DFB60",
+    "slug": "shot-in-the-dark",
+    "name": "Shot in the Dark",
+    "group": "Sniper Rifle",
+    "ammo": "mips",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "BA191C63",
+    "slug": "tilt-shift-ls",
+    "name": "Tilt-Shift LS",
+    "group": "Sniper Rifle",
+    "ammo": "mips",
+    "rarity": "Superior",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "4CFFAFDC",
+    "slug": "tilt-shift-ls-q",
+    "name": "Tilt-Shift LS",
+    "group": "Sniper Rifle",
+    "ammo": null,
+    "rarity": "Priority",
+    "unique": false,
+    "variant": true
+  },
+  {
+    "hash": "202E5840",
+    "slug": "outland",
+    "name": "Outland",
+    "group": "Sniper Rifle",
+    "ammo": "mips",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "1F3E0666",
+    "slug": "quicksight",
+    "name": "Quicksight",
+    "group": "Sniper Rifle",
+    "ammo": "mips",
+    "rarity": "Superior",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "F0FEC680",
+    "slug": "v99-channel-rifle",
+    "name": "V99 Channel Rifle",
+    "group": "Sniper Rifle",
+    "ammo": "cell",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "5261B380",
+    "slug": "v99-deep-cover",
+    "name": "V99 Deep Cover",
+    "group": "Sniper Rifle",
+    "ammo": "cell",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "2C30605A",
+    "slug": "v99-watchtower",
+    "name": "V99 Watchtower",
+    "group": "Sniper Rifle",
+    "ammo": "cell",
+    "rarity": "Prestige",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "D96E0003",
+    "slug": "brrt-smg",
+    "name": "BRRT SMG",
+    "group": "Submachine Gun",
+    "ammo": "light",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "3AE50D79",
+    "slug": "brrrrrt-smg",
+    "name": "BRRRRRT SMG",
+    "group": "Submachine Gun",
+    "ammo": "light",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "7220F38F",
+    "slug": "drrvish",
+    "name": "DRRVISH",
+    "group": "Submachine Gun",
+    "ammo": "light",
+    "rarity": "Prestige",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "36AA52B8",
+    "slug": "bully-smg",
+    "name": "Bully SMG",
+    "group": "Submachine Gun",
+    "ammo": "heavy",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "181F6E28",
+    "slug": "try-me",
+    "name": "Try Me",
+    "group": "Submachine Gun",
+    "ammo": "heavy",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "1A9653DE",
+    "slug": "the-boss",
+    "name": "The Boss",
+    "group": "Submachine Gun",
+    "ammo": "heavy",
+    "rarity": "Superior",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "21CBC4FF",
+    "slug": "the-tyrant",
+    "name": "The Tyrant",
+    "group": "Submachine Gun",
+    "ammo": "heavy",
+    "rarity": "Prestige",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "D96E0000",
+    "slug": "copperhead-rf",
+    "name": "Copperhead RF",
+    "group": "Submachine Gun",
+    "ammo": "light",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "0B154800",
+    "slug": "sidewinder-rf",
+    "name": "Sidewinder RF",
+    "group": "Submachine Gun",
+    "ammo": "light",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "700AD3A1",
+    "slug": "snake-bite",
+    "name": "Snake Bite",
+    "group": "Submachine Gun",
+    "ammo": "light",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "C33FDB60",
+    "slug": "kkv-9sd",
+    "name": "KKV-9SD",
+    "group": "Submachine Gun",
+    "ammo": "light",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "D22E8A20",
+    "slug": "lost-sight",
+    "name": "Lost Sight",
+    "group": "Submachine Gun",
+    "ammo": "light",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "C39AED07",
+    "slug": "ems-operator",
+    "name": "EMS Operator",
+    "group": "Submachine Gun",
+    "ammo": "light",
+    "rarity": "Prestige",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "09C7930E",
+    "slug": "v22-volt-thrower",
+    "name": "V22 Volt Thrower",
+    "group": "Submachine Gun",
+    "ammo": "volt",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "9D8BD696",
+    "slug": "v22-cascade",
+    "name": "V22 Cascade",
+    "group": "Submachine Gun",
+    "ammo": "volt",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  },
+  {
+    "hash": "9A4D51C9",
+    "slug": "v17-flamethrower",
+    "name": "V17 Flamethrower",
+    "group": "Thrower",
+    "ammo": "cell",
+    "rarity": "Standard",
+    "unique": false,
+    "variant": false
+  },
+  {
+    "hash": "B6A84A1E",
+    "slug": "final-inferno",
+    "name": "Final Inferno",
+    "group": "Thrower",
+    "ammo": "cell",
+    "rarity": "Deluxe",
+    "unique": true,
+    "variant": true
+  }
+]

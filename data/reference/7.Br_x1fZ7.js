@@ -1,0 +1,1 @@
+import{ct as e,j as t,k as n,pt as r,r as i,st as a,v as o,z as s}from"../chunks/CheySg46.js";import{t as c}from"../chunks/CXVpygqa.js";var l=t(`<div class="flex flex-wrap items-start justify-center gap-4 p-4"></div>`);function u(t,u){e(u,!0);var d=l();o(d,21,()=>u.data.items,e=>e.name,(e,t)=>{c(e,i({class:`w-90`},()=>s(t)))}),r(d),n(t,d),a()}export{u as component};

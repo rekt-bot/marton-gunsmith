@@ -1,0 +1,686 @@
+[
+  null,
+  {
+    "items": [
+      {
+        "rarity": "Superior",
+        "type": "mod_optic",
+        "factionIcon": null,
+        "implantIcon": null,
+        "typeText": "Precision Optic Mod",
+        "price": 621,
+        "image": "/_app/immutable/assets/thermal-optic-s.BwhFQA7E.webp",
+        "name": "Thermal Optic",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Slightly increases zoom and greatly increases ADS accuracy and accuracy while moving.",
+            "color": null
+          },
+          {
+            "kind": "br"
+          },
+          {
+            "kind": "glyph",
+            "glyph": "arrow_down"
+          },
+          {
+            "kind": "text",
+            "text": " Decreases ADS speed.",
+            "color": null
+          }
+        ],
+        "traitName": "Thermal Sight",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "This sight ",
+            "color": null
+          },
+          {
+            "kind": "text",
+            "text": "highlights",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " hostile heat signatures.",
+            "color": null
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Zoom",
+            "value": 18
+          },
+          {
+            "name": "ADS Speed",
+            "value": -20
+          },
+          {
+            "name": "Moving Accuracy",
+            "value": 60
+          },
+          {
+            "name": "ADS Spread",
+            "value": 60
+          }
+        ],
+        "compatibleWeapons": [
+          "BR33 Volley Rifle",
+          "Hardline PR",
+          "Repeater HPR",
+          "Stryder M1T",
+          "Twin Tap HBR",
+          "V66 Lookout"
+        ],
+        "stats": null,
+        "perks": null,
+        "weapon": null,
+        "sources": null,
+        "uses": null
+      },
+      {
+        "rarity": "Superior",
+        "type": "mod_chip",
+        "factionIcon": null,
+        "implantIcon": null,
+        "typeText": "Chip Mod",
+        "price": 621,
+        "image": "/_app/immutable/assets/bushwhack.DIe-V3JI.webp",
+        "name": "Chaos Theory",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Dealing a small amount of sustained damage causes hostiles to ",
+            "color": null
+          },
+          {
+            "kind": "text",
+            "text": "drop random ammo",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": ".",
+            "color": null
+          }
+        ],
+        "traitName": "Universal Chip Mod",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Chip mods can be installed onto any weapon.",
+            "color": null
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Reload",
+            "value": 40
+          }
+        ],
+        "compatibleWeapons": [],
+        "stats": null,
+        "perks": null,
+        "weapon": null,
+        "sources": null,
+        "uses": null
+      },
+      {
+        "rarity": "Prestige",
+        "type": "implant_torso",
+        "factionIcon": null,
+        "implantIcon": "implants_af95f8741eb21a02",
+        "typeText": "Torso Implant",
+        "price": 2400,
+        "image": "/_app/immutable/assets/0a3a244b8e9a54ee.ChjYNGv4.webp",
+        "name": "Back in Action",
+        "description": null,
+        "traitName": null,
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Using a Shield Charge or Patch Kit briefly increases your weapons' ready and reload speed.",
+            "color": null
+          }
+        ],
+        "ratings": null,
+        "compatibleWeapons": [],
+        "stats": [
+          {
+            "name": "Tactical Recovery",
+            "value": 20
+          },
+          {
+            "name": "Revive Speed",
+            "value": 50
+          },
+          {
+            "name": "Hardware",
+            "value": 25
+          }
+        ],
+        "perks": [
+          {
+            "id": "8A673E45",
+            "rules": [
+              {
+                "id": "medical_consumables_unstun_regen.1",
+                "passive": false,
+                "meta": [
+                  "For 8s"
+                ],
+                "effects": [
+                  {
+                    "label": "Handling",
+                    "amount": "+50",
+                    "polarity": "up"
+                  },
+                  {
+                    "label": "ADS Speed",
+                    "amount": "+50",
+                    "polarity": "up"
+                  },
+                  {
+                    "label": "Reload",
+                    "amount": "+50",
+                    "polarity": "up"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "weapon": null,
+        "sources": null,
+        "uses": null
+      },
+      {
+        "rarity": "Superior",
+        "type": "weapon",
+        "factionIcon": null,
+        "implantIcon": null,
+        "typeText": "Assault Rifle",
+        "price": null,
+        "image": null,
+        "name": "Overrun AR",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Light assault rifle with high rate of fire.",
+            "color": null
+          }
+        ],
+        "traitName": null,
+        "traitDescription": null,
+        "ratings": null,
+        "compatibleWeapons": [],
+        "stats": null,
+        "perks": null,
+        "weapon": {
+          "fills": {
+            "Firepower": 7.5,
+            "Accuracy": 50.26779,
+            "Handling": 48.484444,
+            "Range": 23.882857142857144
+          },
+          "firepower": 15,
+          "accuracy": 50.3,
+          "handling": 48,
+          "range": 40,
+          "spreadAngle": null,
+          "magazine": 28,
+          "voltDrain": null,
+          "zoom": 1.25,
+          "ammo": "light",
+          "trends": null,
+          "mods": [
+            {
+              "slot": "chip"
+            },
+            {
+              "slot": "mag"
+            },
+            {
+              "slot": "grip"
+            },
+            {
+              "slot": "optic"
+            }
+          ]
+        },
+        "sources": null,
+        "uses": null
+      },
+      {
+        "rarity": "Prestige",
+        "type": "weapon",
+        "factionIcon": null,
+        "implantIcon": null,
+        "typeText": "Precision Rifle",
+        "price": 5888,
+        "image": null,
+        "name": "Fist of Phobos",
+        "description": [
+          {
+            "kind": "text",
+            "text": "A modified Stryder M1T, with greatly enhanced proximity sensor range.",
+            "color": null
+          }
+        ],
+        "traitName": "Unique",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "This weapon uses unique upgrades, and its mod slots are locked.",
+            "color": null
+          }
+        ],
+        "ratings": null,
+        "compatibleWeapons": [],
+        "stats": null,
+        "perks": null,
+        "weapon": {
+          "fills": {
+            "Firepower": 25.6,
+            "Accuracy": 64.74687,
+            "Handling": 47.64457,
+            "Range": 54.761904761904766
+          },
+          "firepower": 51.2,
+          "accuracy": 64.7,
+          "handling": 48,
+          "range": 105,
+          "spreadAngle": null,
+          "magazine": 28,
+          "voltDrain": null,
+          "zoom": 1.4,
+          "ammo": "light",
+          "trends": {
+            "Accuracy": {
+              "up": true,
+              "baseFill": 59.39907999999999
+            },
+            "Handling": {
+              "up": true,
+              "baseFill": 39.473896
+            },
+            "Range": {
+              "up": true,
+              "baseFill": 44.71952380952381
+            },
+            "Magazine": {
+              "up": true,
+              "baseFill": null
+            }
+          },
+          "mods": [
+            {
+              "slot": "chip",
+              "preset": {
+                "rarity": "Deluxe",
+                "image": "/_app/immutable/assets/hurricane.B5Vj4x3Q.webp"
+              }
+            },
+            {
+              "slot": "mag",
+              "preset": {
+                "rarity": "Superior",
+                "image": "/_app/immutable/assets/hi-cap-mag-s.Bo7ipdAd.webp"
+              }
+            },
+            {
+              "slot": "optic",
+              "preset": {
+                "rarity": "Prestige",
+                "image": "/_app/immutable/assets/vital-intel-p.ChRTxVZ8.webp"
+              }
+            },
+            {
+              "slot": "barrel",
+              "preset": {
+                "rarity": "Superior",
+                "image": "/_app/immutable/assets/farshot-barrel-s.BMlP99nF.webp"
+              }
+            }
+          ]
+        },
+        "sources": null,
+        "uses": null
+      },
+      {
+        "rarity": "Standard",
+        "type": "weapon",
+        "factionIcon": null,
+        "implantIcon": null,
+        "typeText": "Sniper Rifle",
+        "price": 6000,
+        "image": null,
+        "name": "V99 Channel Rifle",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Powerful volt sniper rifle that charges up for increased damage while scoped. Hits almost instantly at long range.",
+            "color": null
+          }
+        ],
+        "traitName": null,
+        "traitDescription": null,
+        "ratings": null,
+        "compatibleWeapons": [],
+        "stats": null,
+        "perks": null,
+        "weapon": {
+          "fills": {
+            "Firepower": 60,
+            "Accuracy": 71.237114,
+            "Handling": 29.264948,
+            "Range": 88.09523809523809
+          },
+          "firepower": 120,
+          "accuracy": 71.2,
+          "handling": 29,
+          "range": 175,
+          "spreadAngle": null,
+          "magazine": null,
+          "voltDrain": 33.4,
+          "zoom": 4,
+          "ammo": "cell",
+          "trends": null,
+          "mods": [
+            {
+              "slot": "chip"
+            },
+            {
+              "slot": "mag"
+            },
+            {
+              "slot": "optic"
+            },
+            {
+              "slot": "barrel"
+            }
+          ]
+        },
+        "sources": null,
+        "uses": null
+      },
+      {
+        "rarity": "Standard",
+        "type": "weapon",
+        "factionIcon": null,
+        "implantIcon": null,
+        "typeText": "Shotgun",
+        "price": 2400,
+        "image": null,
+        "name": "WSTR Combat Shotgun",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Ballistic double-barrel shotgun. Packs high damage in close quarters.",
+            "color": null
+          }
+        ],
+        "traitName": null,
+        "traitDescription": null,
+        "ratings": null,
+        "compatibleWeapons": [],
+        "stats": null,
+        "perks": null,
+        "weapon": {
+          "fills": {
+            "Firepower": 55.00000000000001,
+            "Handling": 49.4902,
+            "Range": 6.380952380952381
+          },
+          "firepower": 110,
+          "accuracy": null,
+          "handling": 49,
+          "range": 3,
+          "spreadAngle": 6.31,
+          "magazine": 2,
+          "voltDrain": null,
+          "zoom": 1.1,
+          "ammo": "mips",
+          "trends": null,
+          "mods": [
+            {
+              "slot": "chip"
+            },
+            {
+              "slot": "grip"
+            },
+            {
+              "slot": "barrel"
+            }
+          ]
+        },
+        "sources": null,
+        "uses": null
+      },
+      {
+        "rarity": "Priority",
+        "type": "weapon",
+        "factionIcon": null,
+        "implantIcon": null,
+        "typeText": "Precision Rifle",
+        "price": 7777,
+        "image": null,
+        "name": "Firestorm",
+        "description": [
+          {
+            "kind": "text",
+            "text": "WARNING: Shoots fire.",
+            "color": null
+          }
+        ],
+        "traitName": "Priority",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "This item can't be extracted, and is converted to credits when the run ends.",
+            "color": null
+          }
+        ],
+        "ratings": null,
+        "compatibleWeapons": [],
+        "stats": null,
+        "perks": null,
+        "weapon": {
+          "fills": {
+            "Firepower": 45,
+            "Accuracy": 82.656006,
+            "Handling": 54.265359999999994,
+            "Range": 56.666666666666664
+          },
+          "firepower": 90,
+          "accuracy": 82.7,
+          "handling": 54,
+          "range": 109,
+          "spreadAngle": null,
+          "magazine": 7,
+          "voltDrain": null,
+          "zoom": 3.5,
+          "ammo": null,
+          "trends": null,
+          "mods": [
+            {
+              "slot": "chip",
+              "preset": {
+                "rarity": "Contraband",
+                "image": "/_app/immutable/assets/hurricane.B5Vj4x3Q.webp"
+              }
+            },
+            {
+              "slot": "mag",
+              "preset": {
+                "rarity": "Contraband",
+                "image": "/_app/immutable/assets/heart-of-fire-c.h4aQcD0E.webp"
+              }
+            },
+            {
+              "slot": "optic",
+              "preset": {
+                "rarity": "Contraband",
+                "image": "/_app/immutable/assets/eyes-of-ash-c.-4Txc7e-.webp"
+              }
+            }
+          ]
+        },
+        "sources": null,
+        "uses": null
+      },
+      {
+        "rarity": "Deluxe",
+        "type": "salvage",
+        "factionIcon": null,
+        "implantIcon": null,
+        "typeText": "Salvage",
+        "price": 300,
+        "image": "/_app/immutable/assets/8989329efc416837.B4Ym-7l4.webp",
+        "name": "Volatile Compounds",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Compound Salvage. Highly unpredictable chemicals in an ergonomic carrying case.",
+            "color": null
+          }
+        ],
+        "traitName": null,
+        "traitDescription": null,
+        "ratings": null,
+        "compatibleWeapons": [],
+        "stats": null,
+        "perks": null,
+        "weapon": null,
+        "sources": [
+          {
+            "name": [
+              {
+                "kind": "text",
+                "text": "Cryo Archive",
+                "color": null
+              }
+            ],
+            "regions": [
+              [
+                {
+                  "kind": "text",
+                  "text": "Steerage",
+                  "color": null
+                }
+              ],
+              [
+                {
+                  "kind": "text",
+                  "text": "Revival",
+                  "color": null
+                }
+              ]
+            ]
+          },
+          {
+            "name": [
+              {
+                "kind": "text",
+                "text": "Perimeter",
+                "color": null
+              }
+            ],
+            "regions": null
+          }
+        ],
+        "uses": [
+          [
+            {
+              "kind": "text",
+              "text": "CyberAcme Upgrades",
+              "color": null
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": "Traxus Upgrades",
+              "color": null
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": "Equipment Barters",
+              "color": null
+            }
+          ]
+        ]
+      },
+      {
+        "rarity": "Superior",
+        "type": "salvage",
+        "factionIcon": null,
+        "implantIcon": null,
+        "typeText": "Salvage",
+        "price": 1000,
+        "image": "/_app/immutable/assets/a1a4e77114ec095e.BY7EZQpl.webp",
+        "name": "Ballistic Turbine",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Advanced Salvage. A positive displacement turbine alternative.",
+            "color": null
+          }
+        ],
+        "traitName": null,
+        "traitDescription": null,
+        "ratings": null,
+        "compatibleWeapons": [],
+        "stats": null,
+        "perks": null,
+        "weapon": null,
+        "sources": [
+          {
+            "name": [
+              {
+                "kind": "text",
+                "text": "Locked Rooms [",
+                "color": null
+              },
+              {
+                "kind": "text",
+                "text": "Superior",
+                "color": "#c42fff"
+              },
+              {
+                "kind": "text",
+                "text": " or higher]",
+                "color": null
+              }
+            ],
+            "regions": null
+          }
+        ],
+        "uses": [
+          [
+            {
+              "kind": "text",
+              "text": "Faction Overrides",
+              "color": null
+            }
+          ],
+          [
+            {
+              "kind": "text",
+              "text": "Consumable Barters",
+              "color": null
+            }
+          ]
+        ]
+      }
+    ]
+  }
+]

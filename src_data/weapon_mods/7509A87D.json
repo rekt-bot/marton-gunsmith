@@ -1,0 +1,391 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "E9EC6B69",
+      "slug": "last-resort",
+      "name": "Last Resort",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 207,
+        "image": "/_app/immutable/assets/hurricane.B5Vj4x3Q.webp",
+        "name": "Last Resort",
+        "description": [
+          {
+            "kind": "text",
+            "text": "While you are "
+          },
+          {
+            "kind": "icon",
+            "icon": "status_overheat"
+          },
+          {
+            "kind": "text",
+            "text": " Overheated",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": ", non-precision "
+          },
+          {
+            "kind": "text",
+            "text": "damage is increased",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " by a massive amount."
+          }
+        ],
+        "traitName": "Universal Chip Mod",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Chip mods can be installed onto any weapon."
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [
+        {
+          "id": "E9EC6B69",
+          "rules": [
+            {
+              "id": "80AA14A6.1",
+              "passive": false,
+              "meta": [],
+              "effects": [
+                {
+                  "label": "Body Shot Damage",
+                  "amount": "+10%",
+                  "polarity": "up"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "condition",
+              "threshold": {
+                "input": {
+                  "name": "#E030EC8C"
+                },
+                "op": "≥",
+                "value": 1
+              },
+              "triggers": [
+                {
+                  "conditions": [
+                    "#E030EC8C ≥ 1"
+                  ],
+                  "event": "while",
+                  "text": "While · if #E030EC8C ≥ 1"
+                }
+              ]
+            },
+            "damage_bonus": [
+              {
+                "hit": "non_precision",
+                "kind": "full",
+                "multiplier": 1.1,
+                "weapon_ids": [
+                  "9349575F"
+                ],
+                "weapons": [
+                  "V85 Circuit Breaker"
+                ]
+              }
+            ],
+            "id": "80AA14A6.1",
+            "label": "1",
+            "layers": [],
+            "machine": "80AA14A6",
+            "perk": "80AA14A6",
+            "state": "1"
+          }
+        ],
+        "controls": [
+          {
+            "id": "E9EC6B69:80AA14A6.1",
+            "kind": "condition",
+            "label": "Last Resort",
+            "state_id": "80AA14A6.1"
+          }
+        ],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Magazine",
+    "mods": [],
+    "locked": {
+      "hash": "1D6F03D9",
+      "slug": "compression-chamber-d",
+      "name": "Compression Chamber",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_mag",
+        "typeText": "Volt Cell Mod",
+        "price": 207,
+        "image": "/_app/immutable/assets/compression-chamber-d.CmvhewCr.webp",
+        "name": "Compression Chamber",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Increases magazine size and range."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Range",
+            "value": 40
+          },
+          {
+            "name": "Magazine",
+            "value": 40
+          }
+        ],
+        "compatibleWeapons": [
+          "V00 ZEUS RG",
+          "V17 Flamethrower",
+          "V85 Circuit Breaker",
+          "V99 Channel Rifle"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Range",
+          "rating_id": 16,
+          "value": 40
+        },
+        {
+          "name": "Magazine",
+          "rating_id": 18,
+          "value": 40
+        }
+      ],
+      "changes": [
+        {
+          "name": "Volt Drain",
+          "before": 9.4,
+          "after": 7.1000004,
+          "delta": -2.2999996000000005,
+          "rating": {
+            "base": 30,
+            "modified": 70
+          }
+        },
+        {
+          "name": "Range",
+          "before": 14,
+          "after": 21,
+          "delta": 7,
+          "rating": {
+            "base": 20,
+            "modified": 60
+          }
+        },
+        {
+          "name": "Damage Falloff End",
+          "before": 29,
+          "after": 33,
+          "delta": 4,
+          "rating": {
+            "base": 20,
+            "modified": 60
+          }
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Grip",
+    "mods": [],
+    "locked": {
+      "hash": "6F741702",
+      "slug": "guarded-grip-d",
+      "name": "Guarded Grip",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_grip",
+        "typeText": "Shotgun Grip Mod",
+        "price": 180,
+        "image": "/_app/immutable/assets/guarded-grip-d.2pBViqAv.webp",
+        "name": "Guarded Grip",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Increases ready speed and stability."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Stability",
+            "value": 20
+          },
+          {
+            "name": "Handling",
+            "value": 40
+          }
+        ],
+        "compatibleWeapons": [
+          "Misriah 2442",
+          "V85 Circuit Breaker",
+          "WSTR Combat Shotgun"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Stability",
+          "rating_id": 15,
+          "value": 20
+        },
+        {
+          "name": "Handling",
+          "rating_id": 23,
+          "value": 40
+        }
+      ],
+      "changes": [
+        {
+          "name": "Recoil",
+          "before": 86.5,
+          "after": 76.5,
+          "delta": -10,
+          "rating": {
+            "base": 27,
+            "modified": 47
+          }
+        },
+        {
+          "name": "Equip Time",
+          "before": 0.76,
+          "after": 0.62,
+          "delta": -0.14,
+          "rating": {
+            "base": 40,
+            "modified": 80
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 41.811115,
+          "after": 44.97778,
+          "delta": 3.166665000000002
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Unique",
+    "mods": [],
+    "locked": {
+      "hash": "29AD50B8",
+      "slug": "unique-mod-circuit-overload-std",
+      "name": "Unique Mod (Circuit Overload)",
+      "rarity": "Standard",
+      "card": {
+        "rarity": "Standard",
+        "type": "mod_unique",
+        "typeText": "Unique Mod",
+        "price": 20,
+        "name": "Unique Mod (Circuit Overload)",
+        "ratings": [
+          {
+            "name": "Weight Reduction",
+            "value": 60
+          },
+          {
+            "name": "ADS Speed",
+            "value": 80
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Weight Reduction",
+          "rating_id": 21,
+          "value": 60
+        },
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": 80
+        }
+      ],
+      "changes": [
+        {
+          "name": "ADS Time",
+          "before": 0.42499998,
+          "after": 0.22500001,
+          "delta": -0.19999997,
+          "rating": {
+            "base": 10,
+            "modified": 90
+          }
+        },
+        {
+          "name": "Weight",
+          "before": 32,
+          "after": 20,
+          "delta": -12,
+          "rating": {
+            "base": 30,
+            "modified": 90
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 41.811115,
+          "after": 49.04921,
+          "delta": 7.238095000000001
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

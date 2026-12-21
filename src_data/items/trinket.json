@@ -1,0 +1,901 @@
+{
+  "types": [
+    {
+      "value": "Implant",
+      "slug": "implant",
+      "label": "Implants",
+      "icon": "implant_head"
+    },
+    {
+      "value": "Weapon Mod",
+      "slug": "weapon-mod",
+      "label": "Weapon Mods",
+      "icon": "mod_chip"
+    },
+    {
+      "value": "Runner Core",
+      "slug": "runner-core",
+      "label": "Runner Cores",
+      "icon": "core"
+    },
+    {
+      "value": "Backpack",
+      "slug": "backpack",
+      "label": "Backpacks",
+      "icon": "backpack"
+    },
+    {
+      "value": "Consumable",
+      "slug": "consumable",
+      "label": "Consumables",
+      "icon": "consumable"
+    },
+    {
+      "value": "Equipment",
+      "slug": "equipment",
+      "label": "Equipment",
+      "icon": "equip"
+    },
+    {
+      "value": "Flash Boost",
+      "slug": "flash-boost",
+      "label": "Flash Boosts",
+      "icon": "boosts"
+    },
+    {
+      "value": "Key",
+      "slug": "key",
+      "label": "Keys",
+      "icon": "key"
+    },
+    {
+      "value": "Salvage",
+      "slug": "salvage",
+      "label": "Salvage",
+      "icon": "salvage"
+    },
+    {
+      "value": "Schema",
+      "slug": "schema",
+      "label": "Schemas",
+      "icon": "schema"
+    },
+    {
+      "value": "Trinket",
+      "slug": "trinket",
+      "label": "Trinkets",
+      "icon": "trinket"
+    },
+    {
+      "value": "Valuable",
+      "slug": "valuable",
+      "label": "Valuables",
+      "icon": "valuable"
+    }
+  ],
+  "type": "trinket",
+  "sections": [
+    {
+      "name": "",
+      "items": [
+        {
+          "hash": "505951C1",
+          "name": "Commendation Generator",
+          "slug": "commendation-generator",
+          "rarity": "Enhanced",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Enhanced",
+            "type": "trinket",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Trinket",
+            "price": 250,
+            "image": "/_app/immutable/assets/acbe9958dfb339c4.DXJb5ItJ.webp",
+            "name": "Commendation Generator",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Awards CyberAcme Commendations upon exfil. A greater amount is granted if you are solo or ROOK. This benefit does not stack with other instances of the same item.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "1B1AC2F3",
+          "name": "Commissary Pass",
+          "slug": "commissary-pass",
+          "rarity": "Superior",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "trinket",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Trinket",
+            "price": 2000,
+            "image": "/_app/immutable/assets/acbe9958dfb339c4.DXJb5ItJ.webp",
+            "name": "Commissary Pass",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Increases credits gained by exfilling food-related Valuables.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "AA3519C2",
+          "name": "Folio Fiend",
+          "slug": "folio-fiend",
+          "rarity": "Superior",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "trinket",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Trinket",
+            "price": 2000,
+            "image": "/_app/immutable/assets/acbe9958dfb339c4.DXJb5ItJ.webp",
+            "name": "Folio Fiend",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Grants credits upon exfil for each folio your crew opened this run.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "2BAF6B74",
+          "name": "Materialist",
+          "slug": "materialist",
+          "rarity": "Superior",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "trinket",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Trinket",
+            "price": 2000,
+            "image": "/_app/immutable/assets/acbe9958dfb339c4.DXJb5ItJ.webp",
+            "name": "Materialist",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Grants additional ",
+                "color": null
+              },
+              {
+                "kind": "text",
+                "text": "Standard",
+                "color": "#caccd3"
+              },
+              {
+                "kind": "text",
+                "text": " and ",
+                "color": null
+              },
+              {
+                "kind": "text",
+                "text": "Enhanced",
+                "color": "#00f587"
+              },
+              {
+                "kind": "text",
+                "text": " Salvage upon exfil.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "5E58E872",
+          "name": "Remediation Agreement",
+          "slug": "remediation-agreement",
+          "rarity": "Superior",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "trinket",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Trinket",
+            "price": 2000,
+            "image": "/_app/immutable/assets/acbe9958dfb339c4.DXJb5ItJ.webp",
+            "name": "Remediation Agreement",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Grants rep for your lowest rep faction(s) upon exfil.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "6D205044",
+          "name": "Transport Manifest",
+          "slug": "transport-manifest",
+          "rarity": "Superior",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "trinket",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Trinket",
+            "price": 2000,
+            "image": "/_app/immutable/assets/acbe9958dfb339c4.DXJb5ItJ.webp",
+            "name": "Transport Manifest",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Grants random Superior Salvage upon exfil if your crew looted at least one unopened Transport Drone.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "961D8C64",
+          "name": "Locked Container Override",
+          "slug": "locked-container-override",
+          "rarity": "Prestige",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Prestige",
+            "type": "trinket",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Trinket",
+            "price": 5000,
+            "image": "/_app/immutable/assets/acbe9958dfb339c4.DXJb5ItJ.webp",
+            "name": "Locked Container Override",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Refunds used Lockbox keys upon exfil.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "2BAF6B77",
+          "name": "Materialist+",
+          "slug": "materialist-plus",
+          "rarity": "Prestige",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Prestige",
+            "type": "trinket",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Trinket",
+            "price": 5000,
+            "image": "/_app/immutable/assets/acbe9958dfb339c4.DXJb5ItJ.webp",
+            "name": "Materialist+",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Grants additional ",
+                "color": null
+              },
+              {
+                "kind": "text",
+                "text": "Deluxe",
+                "color": "#47acff"
+              },
+              {
+                "kind": "text",
+                "text": " and ",
+                "color": null
+              },
+              {
+                "kind": "text",
+                "text": "Superior",
+                "color": "#c42fff"
+              },
+              {
+                "kind": "text",
+                "text": " Salvage upon exfil.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "BC2258EA",
+          "name": "Schema Duplicator",
+          "slug": "schema-duplicator",
+          "rarity": "Prestige",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Prestige",
+            "type": "trinket",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Trinket",
+            "price": 5000,
+            "image": "/_app/immutable/assets/acbe9958dfb339c4.DXJb5ItJ.webp",
+            "name": "Schema Duplicator",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Multiplies the stock granted by Schemas.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "EBFF01CC",
+          "name": "Shield Harvester",
+          "slug": "shield-harvester",
+          "rarity": "Prestige",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Prestige",
+            "type": "trinket",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Trinket",
+            "price": 5000,
+            "image": "/_app/immutable/assets/acbe9958dfb339c4.DXJb5ItJ.webp",
+            "name": "Shield Harvester",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Grants shield Implant upon exfil if you eliminate Runners. Number of Runners eliminated determines Implant Rarity.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "1ED22249",
+          "name": "Tik Derosnops",
+          "slug": "tik-derosnops",
+          "rarity": "Prestige",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Prestige",
+            "type": "trinket",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Trinket",
+            "price": 5000,
+            "image": "/_app/immutable/assets/acbe9958dfb339c4.DXJb5ItJ.webp",
+            "name": "Tik Derosnops",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Grants a random loadout on infil. Ammo and consumables excluded.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "1EB1A9BD",
+          "name": "Arachne Favor",
+          "slug": "arachne-favor",
+          "rarity": "Contraband",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Contraband",
+            "type": "trinket",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Trinket",
+            "price": 10000,
+            "image": "/_app/immutable/assets/acbe9958dfb339c4.DXJb5ItJ.webp",
+            "name": "Arachne Favor",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Grants Arachne rep upon exfil.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "7F67D631",
+          "name": "Card Fraud",
+          "slug": "card-fraud",
+          "rarity": "Contraband",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Contraband",
+            "type": "trinket",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Trinket",
+            "price": 10000,
+            "image": "/_app/immutable/assets/acbe9958dfb339c4.DXJb5ItJ.webp",
+            "name": "Card Fraud",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Multiplies the credit value of data cards you find by a large amount.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "A410E7D8",
+          "name": "CyberAcme Favor",
+          "slug": "cyberacme-favor",
+          "rarity": "Contraband",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Contraband",
+            "type": "trinket",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Trinket",
+            "price": 10000,
+            "image": "/_app/immutable/assets/acbe9958dfb339c4.DXJb5ItJ.webp",
+            "name": "CyberAcme Favor",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Grants CyAc rep upon exfil.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "E78CF77B",
+          "name": "Durandal Snippet",
+          "slug": "durandal-snippet",
+          "rarity": "Contraband",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Contraband",
+            "type": "trinket",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Trinket",
+            "price": 10000,
+            "image": "/_app/immutable/assets/acbe9958dfb339c4.DXJb5ItJ.webp",
+            "name": "Durandal Snippet",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Generates a random key template upon exfil.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "71C46A80",
+          "name": "MIDA Favor",
+          "slug": "mida-favor",
+          "rarity": "Contraband",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Contraband",
+            "type": "trinket",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Trinket",
+            "price": 10000,
+            "image": "/_app/immutable/assets/acbe9958dfb339c4.DXJb5ItJ.webp",
+            "name": "MIDA Favor",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Grants MIDA rep upon exfil.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "9D35C69A",
+          "name": "Mod Delivery Reroute",
+          "slug": "mod-delivery-reroute",
+          "rarity": "Contraband",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Contraband",
+            "type": "trinket",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Trinket",
+            "price": 10000,
+            "image": "/_app/immutable/assets/acbe9958dfb339c4.DXJb5ItJ.webp",
+            "name": "Mod Delivery Reroute",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Grants mods for equipped weapons upon exfil.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "A1BDE63B",
+          "name": "NuCaloric Favor",
+          "slug": "nucaloric-favor",
+          "rarity": "Contraband",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Contraband",
+            "type": "trinket",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Trinket",
+            "price": 10000,
+            "image": "/_app/immutable/assets/acbe9958dfb339c4.DXJb5ItJ.webp",
+            "name": "NuCaloric Favor",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Grants NuCal rep upon exfil.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "6E73C29F",
+          "name": "Pollen Refiner",
+          "slug": "pollen-refiner",
+          "rarity": "Contraband",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Contraband",
+            "type": "trinket",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Trinket",
+            "price": 10000,
+            "image": "/_app/immutable/assets/acbe9958dfb339c4.DXJb5ItJ.webp",
+            "name": "Pollen Refiner",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Grants Self-Revives and Panacea Kits upon exfil.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "F8FB39AB",
+          "name": "Sekiguchi Favor",
+          "slug": "sekiguchi-favor",
+          "rarity": "Contraband",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Contraband",
+            "type": "trinket",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Trinket",
+            "price": 10000,
+            "image": "/_app/immutable/assets/acbe9958dfb339c4.DXJb5ItJ.webp",
+            "name": "Sekiguchi Favor",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Grants SekGen rep upon exfil.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "06504FCA",
+          "name": "Traxus Favor",
+          "slug": "traxus-favor",
+          "rarity": "Contraband",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Contraband",
+            "type": "trinket",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Trinket",
+            "price": 10000,
+            "image": "/_app/immutable/assets/acbe9958dfb339c4.DXJb5ItJ.webp",
+            "name": "Traxus Favor",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Grants Traxus rep upon exfil.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        }
+      ]
+    }
+  ]
+}

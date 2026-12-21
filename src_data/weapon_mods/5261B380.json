@@ -1,0 +1,587 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "14C52610",
+      "slug": "ghillie-suit",
+      "name": "Ghillie Suit",
+      "rarity": "Enhanced",
+      "card": {
+        "rarity": "Enhanced",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 69,
+        "image": "/_app/immutable/assets/see-ya.KLA_vxyW.webp",
+        "name": "Ghillie Suit",
+        "description": [
+          {
+            "kind": "text",
+            "text": "After crouching for a short duration, this weapon gains a massive increase to "
+          },
+          {
+            "kind": "text",
+            "text": "stability",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": ", "
+          },
+          {
+            "kind": "text",
+            "text": "range",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": ", and "
+          },
+          {
+            "kind": "text",
+            "text": "accuracy",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": "."
+          }
+        ],
+        "traitName": "Universal Chip Mod",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Chip mods can be installed onto any weapon."
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [
+        {
+          "id": "14C52610",
+          "rules": [
+            {
+              "id": "crouching_grants_stats.2_active",
+              "passive": false,
+              "meta": [],
+              "effects": [
+                {
+                  "label": "ADS Spread",
+                  "amount": "+45",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Crouch Accuracy",
+                  "amount": "+45",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Muzzle Velocity",
+                  "amount": "+25",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Stability",
+                  "amount": "+25",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Aim Assist",
+                  "amount": "+5",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Range",
+                  "amount": "+25",
+                  "polarity": "up"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "condition",
+              "threshold": {
+                "input": {
+                  "name": "is_crouching"
+                },
+                "op": ">",
+                "value": 0.5
+              },
+              "triggers": [
+                {
+                  "conditions": [
+                    "is_crouching > 0.5"
+                  ],
+                  "event": "while",
+                  "held_seconds": 2,
+                  "text": "While · if is_crouching > 0.5 · held 2 s"
+                }
+              ]
+            },
+            "id": "crouching_grants_stats.2_active",
+            "label": "crouching grants stats t4",
+            "layers": [
+              {
+                "name": "crouching_grants_stats_t4",
+                "ratings": {
+                  "15": 25,
+                  "16": 25,
+                  "25": 5,
+                  "27": 25,
+                  "64": 45,
+                  "66": 45
+                },
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1813",
+            "perk": "crouching_grants_stats",
+            "state": "2 active"
+          }
+        ],
+        "controls": [
+          {
+            "hold_seconds": 2,
+            "id": "stance.crouching",
+            "kind": "condition",
+            "label": "Crouching",
+            "state_id": "crouching_grants_stats.2_active"
+          }
+        ],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Magazine",
+    "mods": [],
+    "locked": {
+      "hash": "53B05ADA",
+      "slug": "air-cooled-chamber-d",
+      "name": "Air-Cooled Chamber",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_mag",
+        "typeText": "Volt Cell Mod",
+        "price": 207,
+        "image": "/_app/immutable/assets/air-cooled-chamber-d.kSzWjJkN.webp",
+        "name": "Air-Cooled Chamber",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Increases magazine size and stability."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Stability",
+            "value": 40
+          },
+          {
+            "name": "Magazine",
+            "value": 20
+          }
+        ],
+        "compatibleWeapons": [
+          "V00 ZEUS RG",
+          "V17 Flamethrower",
+          "V85 Circuit Breaker",
+          "V99 Channel Rifle"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Stability",
+          "rating_id": 15,
+          "value": 40
+        },
+        {
+          "name": "Magazine",
+          "rating_id": 18,
+          "value": 20
+        }
+      ],
+      "changes": [
+        {
+          "name": "Volt Drain",
+          "before": 33.399998,
+          "after": 28,
+          "delta": -5.3999979999999965,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Recoil",
+          "before": 95,
+          "after": 75,
+          "delta": -20,
+          "rating": {
+            "base": 10,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 29.264948,
+          "after": 33.26495,
+          "delta": 4.0000019999999985
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Optic",
+    "mods": [],
+    "locked": {
+      "hash": "74562C12",
+      "slug": "accu-sight-optic-d",
+      "name": "Accu-Sight Optic",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_optic",
+        "typeText": "Sniper Optic Mod",
+        "price": 207,
+        "image": "/_app/immutable/assets/accu-sight-optic-d.DKiLDCpB.webp",
+        "name": "Accu-Sight Optic",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Increases zoom. Slightly increases range and accuracy while moving. Slightly decreases ADS spread."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Zoom",
+            "value": 50
+          },
+          {
+            "name": "Range",
+            "value": 20
+          },
+          {
+            "name": "Moving Accuracy",
+            "value": 20
+          },
+          {
+            "name": "ADS Spread",
+            "value": 20
+          }
+        ],
+        "compatibleWeapons": [
+          "Longshot",
+          "Outland",
+          "V99 Channel Rifle"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Zoom",
+          "rating_id": 13,
+          "value": 50
+        },
+        {
+          "name": "Range",
+          "rating_id": 16,
+          "value": 20
+        },
+        {
+          "name": "ADS Spread",
+          "rating_id": 66,
+          "value": 20
+        },
+        {
+          "name": "Moving Accuracy",
+          "rating_id": 65,
+          "value": 20
+        }
+      ],
+      "changes": [
+        {
+          "name": "Zoom",
+          "before": 4,
+          "after": 5,
+          "delta": 1,
+          "rating": {
+            "base": 0,
+            "modified": 50
+          }
+        },
+        {
+          "name": "ADS Spread",
+          "before": 0.65004784,
+          "after": 0.55004054,
+          "delta": -0.10000730000000002,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Range",
+          "before": 175,
+          "after": 185,
+          "delta": 10,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Damage Falloff End",
+          "before": 225,
+          "after": 235,
+          "delta": 10,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Moving Inaccuracy",
+          "before": 90.90909,
+          "after": 72.72727,
+          "delta": -18.181820000000002,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 71.237114,
+          "after": 74.823006,
+          "delta": 3.585892000000001
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Barrel",
+    "mods": [],
+    "locked": {
+      "hash": "0D950038",
+      "slug": "rocksteady-barrel-d",
+      "name": "Rocksteady Barrel",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_barrel",
+        "typeText": "Ion Dampener Mod",
+        "price": 180,
+        "image": "/_app/immutable/assets/rocksteady-barrel-d.CmegDqAL.webp",
+        "name": "Rocksteady Barrel",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Increases accuracy while crouched, ADS accuracy, and range."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Range",
+            "value": 50
+          },
+          {
+            "name": "Crouch Accuracy",
+            "value": 50
+          },
+          {
+            "name": "ADS Spread",
+            "value": 15
+          }
+        ],
+        "compatibleWeapons": [
+          "V66 Lookout",
+          "V99 Channel Rifle"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Range",
+          "rating_id": 16,
+          "value": 50
+        },
+        {
+          "name": "Crouch Accuracy",
+          "rating_id": 64,
+          "value": 50
+        },
+        {
+          "name": "ADS Spread",
+          "rating_id": 66,
+          "value": 15
+        }
+      ],
+      "changes": [
+        {
+          "name": "ADS Spread",
+          "before": 0.65004784,
+          "after": 0.57504237,
+          "delta": -0.07500547000000002,
+          "rating": {
+            "base": 10,
+            "modified": 25
+          }
+        },
+        {
+          "name": "Range",
+          "before": 175,
+          "after": 200,
+          "delta": 25,
+          "rating": {
+            "base": 10,
+            "modified": 60
+          }
+        },
+        {
+          "name": "Damage Falloff End",
+          "before": 225,
+          "after": 250,
+          "delta": 25,
+          "rating": {
+            "base": 10,
+            "modified": 60
+          }
+        },
+        {
+          "name": "Crouch Spread Bonus",
+          "before": 60.000004,
+          "after": 35,
+          "delta": -25.000003999999997,
+          "rating": {
+            "base": 10,
+            "modified": 60
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 71.237114,
+          "after": 75.82047,
+          "delta": 4.583355999999995
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Unique",
+    "mods": [],
+    "locked": {
+      "hash": "E8730787",
+      "slug": "unique-mod-v99-deep-cover-std",
+      "name": "Unique Mod (V99 Deep Cover)",
+      "rarity": "Standard",
+      "card": {
+        "rarity": "Standard",
+        "type": "mod_unique",
+        "typeText": "Unique Mod",
+        "price": 20,
+        "name": "Unique Mod (V99 Deep Cover)",
+        "ratings": [
+          {
+            "name": "Reload",
+            "value": 60
+          },
+          {
+            "name": "ADS Speed",
+            "value": 60
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Reload",
+          "rating_id": 19,
+          "value": 60
+        },
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": 60
+        }
+      ],
+      "changes": [
+        {
+          "name": "Reload Time",
+          "before": 4.662,
+          "after": 3.309,
+          "delta": -1.3529999999999998,
+          "rating": {
+            "base": 10,
+            "modified": 70
+          }
+        },
+        {
+          "name": "ADS Time",
+          "before": 0.76,
+          "after": 0.52,
+          "delta": -0.24,
+          "rating": {
+            "base": 10,
+            "modified": 70
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 29.264948,
+          "after": 34.73419,
+          "delta": 5.469241999999998
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

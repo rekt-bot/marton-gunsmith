@@ -1,0 +1,595 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "031A9B6D",
+      "slug": "swarm-directive",
+      "name": "Swarm Directive",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 621,
+        "image": "/_app/immutable/assets/alarmist.CMkJfWjX.webp",
+        "name": "Swarm Directive",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Precision eliminations with this weapon spawn a large amount of "
+          },
+          {
+            "kind": "text",
+            "text": "flechette seekers that heal you",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " when damaging hostiles."
+          }
+        ],
+        "traitName": "Universal Chip Mod",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Chip mods can be installed onto any weapon."
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [
+        {
+          "id": "031A9B6D",
+          "rules": [
+            {
+              "id": "precision_kill_makes_seeker.2_active",
+              "passive": false,
+              "meta": [
+                "Within 12m"
+              ],
+              "effects": [
+                {
+                  "label": "Flechette Seekers",
+                  "amount": "6"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "event",
+              "triggers": [
+                {
+                  "event": "elimination",
+                  "text": "Eliminate · precision",
+                  "with": [
+                    "precision"
+                  ]
+                }
+              ]
+            },
+            "id": "precision_kill_makes_seeker.2_active",
+            "label": "seeker detonation t4",
+            "layers": [
+              {
+                "area_radius": 12,
+                "name": "seeker_detonation_t4",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA175D",
+            "perk": "precision_kill_makes_seeker",
+            "state": "2 active"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Magazine",
+    "mods": [],
+    "locked": {
+      "hash": "CAB377D0",
+      "slug": "hi-cap-chamber-e",
+      "name": "Hi-Cap Chamber",
+      "rarity": "Enhanced",
+      "card": {
+        "rarity": "Enhanced",
+        "type": "mod_mag",
+        "typeText": "Volt Array Mod",
+        "price": 78,
+        "image": "/_app/immutable/assets/hi-cap-chamber-e.G90f9MbA.webp",
+        "name": "Hi-Cap Chamber",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Increases magazine size."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Magazine",
+            "value": 30
+          }
+        ],
+        "compatibleWeapons": [
+          "V11 Punch",
+          "V22 Volt Thrower",
+          "V66 Lookout",
+          "V75 SCAR"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Magazine",
+          "rating_id": 18,
+          "value": 30
+        }
+      ],
+      "changes": [
+        {
+          "name": "Volt Drain",
+          "before": 3.4,
+          "after": 2.3,
+          "delta": -1.1,
+          "rating": {
+            "base": 20,
+            "modified": 50
+          }
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Optic",
+    "mods": [],
+    "locked": {
+      "hash": "BE8BF2A2",
+      "slug": "rangefinder-optic-d",
+      "name": "Rangefinder Optic",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_optic",
+        "typeText": "Precision Optic Mod",
+        "price": 207,
+        "image": "/_app/immutable/assets/rangefinder-optic-d.BvV6jPsw.webp",
+        "name": "Rangefinder Optic",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Increases zoom, ADS accuracy, accuracy while moving, and range."
+          }
+        ],
+        "traitName": "Rangefinder",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Uses laser pulses to measure distance to the target."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Zoom",
+            "value": 20
+          },
+          {
+            "name": "Range",
+            "value": 30
+          },
+          {
+            "name": "Moving Accuracy",
+            "value": 20
+          },
+          {
+            "name": "ADS Spread",
+            "value": 20
+          }
+        ],
+        "compatibleWeapons": [
+          "BR33 Volley Rifle",
+          "Hardline PR",
+          "Repeater HPR",
+          "Stryder M1T",
+          "Twin Tap HBR",
+          "V66 Lookout"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Zoom",
+          "rating_id": 13,
+          "value": 20
+        },
+        {
+          "name": "Range",
+          "rating_id": 16,
+          "value": 30
+        },
+        {
+          "name": "ADS Spread",
+          "rating_id": 66,
+          "value": 20
+        },
+        {
+          "name": "Moving Accuracy",
+          "rating_id": 65,
+          "value": 20
+        }
+      ],
+      "changes": [
+        {
+          "name": "Zoom",
+          "before": 1.4,
+          "after": 2,
+          "delta": 0.6000000000000001,
+          "rating": {
+            "base": 0,
+            "modified": 20
+          }
+        },
+        {
+          "name": "ADS Spread",
+          "before": 1.1320833,
+          "after": 1.0640785,
+          "delta": -0.06800479999999998,
+          "rating": {
+            "base": 20,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Range",
+          "before": 87.725,
+          "after": 97.678,
+          "delta": 9.953000000000003,
+          "rating": {
+            "base": 20,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Damage Falloff End",
+          "before": 150.451,
+          "after": 170.355,
+          "delta": 19.903999999999996,
+          "rating": {
+            "base": 20,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Moving Inaccuracy",
+          "before": 19.090908,
+          "after": 16.363638,
+          "delta": -2.727269999999997,
+          "rating": {
+            "base": 20,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 66.00572,
+          "after": 66.96485,
+          "delta": 0.9591300000000018
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Barrel",
+    "mods": [],
+    "locked": {
+      "hash": "93AC8EE4",
+      "slug": "accu-point-barrel-e",
+      "name": "Accu-Point Barrel",
+      "rarity": "Enhanced",
+      "card": {
+        "rarity": "Enhanced",
+        "type": "mod_barrel",
+        "typeText": "Ion Dampener Mod",
+        "price": 60,
+        "image": "/_app/immutable/assets/accu-point-barrel-e.CX3V3tuG.webp",
+        "name": "Accu-Point Barrel",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Slightly increases ADS accuracy."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "ADS Spread",
+            "value": 15
+          }
+        ],
+        "compatibleWeapons": [
+          "V66 Lookout",
+          "V99 Channel Rifle"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "ADS Spread",
+          "rating_id": 66,
+          "value": 15
+        }
+      ],
+      "changes": [
+        {
+          "name": "ADS Spread",
+          "before": 1.1320833,
+          "after": 1.0810796,
+          "delta": -0.051003699999999874,
+          "rating": {
+            "base": 20,
+            "modified": 35
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 66.00572,
+          "after": 66.46939,
+          "delta": 0.4636700000000076
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Unique",
+    "mods": [],
+    "locked": {
+      "hash": "AFC233F4",
+      "slug": "gestalt-complex-std",
+      "name": "Gestalt Complex",
+      "rarity": "Standard",
+      "card": {
+        "rarity": "Standard",
+        "type": "mod_unique",
+        "typeText": "Unique Mod",
+        "price": 20,
+        "name": "Gestalt Complex",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Specialized mod for the V66 Shepherd precision rifle."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Stability",
+            "value": 10
+          },
+          {
+            "name": "Range",
+            "value": 30
+          },
+          {
+            "name": "Accuracy",
+            "value": 10
+          },
+          {
+            "name": "Reload",
+            "value": 30
+          },
+          {
+            "name": "Weight Reduction",
+            "value": 30
+          },
+          {
+            "name": "ADS Speed",
+            "value": 40
+          },
+          {
+            "name": "Handling",
+            "value": 20
+          },
+          {
+            "name": "Aim Assist",
+            "value": 10
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Stability",
+          "rating_id": 15,
+          "value": 10
+        },
+        {
+          "name": "Range",
+          "rating_id": 16,
+          "value": 30
+        },
+        {
+          "name": "Accuracy",
+          "rating_id": 17,
+          "value": 10
+        },
+        {
+          "name": "Reload",
+          "rating_id": 19,
+          "value": 30
+        },
+        {
+          "name": "Weight Reduction",
+          "rating_id": 21,
+          "value": 30
+        },
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": 40
+        },
+        {
+          "name": "Handling",
+          "rating_id": 23,
+          "value": 20
+        },
+        {
+          "name": "Aim Assist",
+          "rating_id": 25,
+          "value": 10
+        }
+      ],
+      "changes": [
+        {
+          "name": "Hipfire Spread",
+          "before": 1.2660933,
+          "after": 1.1967131,
+          "delta": -0.06938020000000011,
+          "rating": {
+            "base": 20,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Recoil",
+          "before": 49.600002,
+          "after": 41.600002,
+          "delta": -8,
+          "rating": {
+            "base": 38,
+            "modified": 48
+          }
+        },
+        {
+          "name": "Range",
+          "before": 87.725,
+          "after": 97.678,
+          "delta": 9.953000000000003,
+          "rating": {
+            "base": 20,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Damage Falloff End",
+          "before": 150.451,
+          "after": 170.355,
+          "delta": 19.903999999999996,
+          "rating": {
+            "base": 20,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Reload Time",
+          "before": 3.757,
+          "after": 3.212,
+          "delta": -0.5449999999999999,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Equip Time",
+          "before": 0.94,
+          "after": 0.85,
+          "delta": -0.08999999999999997,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "ADS Time",
+          "before": 0.35,
+          "after": 0.267,
+          "delta": -0.08299999999999996,
+          "rating": {
+            "base": 10,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Weight",
+          "before": 39.399998,
+          "after": 37.6,
+          "delta": -1.799997999999995,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Aim Assist",
+          "before": 1.6351204,
+          "after": 1.6651226,
+          "delta": 0.03000219999999998,
+          "rating": {
+            "base": 20,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 66.00572,
+          "after": 66.5013,
+          "delta": 0.4955800000000039
+        },
+        {
+          "name": "Handling",
+          "before": 45.92357,
+          "after": 51.1464,
+          "delta": 5.222830000000002
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

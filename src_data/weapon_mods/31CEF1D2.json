@@ -1,0 +1,425 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "D0187EA4",
+      "slug": "sucker-punch",
+      "name": "Sucker Punch",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 621,
+        "image": "/_app/immutable/assets/hurricane.B5Vj4x3Q.webp",
+        "name": "Sucker Punch",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Significantly increases the "
+          },
+          {
+            "kind": "text",
+            "text": "damage of your next melee attack",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " after dealing damage with this weapon."
+          }
+        ],
+        "traitName": "Five Finger Discount",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Eliminating UESC or downing Runners with a "
+          },
+          {
+            "kind": "text",
+            "text": "melee or knife",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " attack partially "
+          },
+          {
+            "kind": "text",
+            "text": "reloads",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " this weapon by a massive amount."
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [
+        {
+          "id": "B24F6BCE",
+          "name": "Sucker Punch",
+          "rules": [
+            {
+              "id": "one_two_punch.1_active",
+              "passive": false,
+              "meta": [
+                "10s Cooldown"
+              ],
+              "effects": [
+                {
+                  "label": "Melee Damage",
+                  "amount": "+45",
+                  "polarity": "up"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "48E63B2A",
+          "name": "Five Finger Discount",
+          "rules": [
+            {
+              "id": "80AA18D1.1_active",
+              "passive": false,
+              "meta": [],
+              "effects": [
+                {
+                  "label": "Reload",
+                  "amount": "55%"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "cooldown_seconds": 10,
+              "kind": "event",
+              "triggers": [
+                {
+                  "event": "damage_dealt",
+                  "text": "Hit any hostile",
+                  "victims": [
+                    "runner",
+                    "uesc_base",
+                    "uesc_elite",
+                    "uesc_miniboss",
+                    "uesc_boss"
+                  ]
+                }
+              ]
+            },
+            "id": "one_two_punch.1_active",
+            "label": "one two punch hopon",
+            "layers": [
+              {
+                "name": "one_two_punch_hopon",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1573",
+            "perk": "one_two_punch",
+            "state": "1 active"
+          },
+          {
+            "activation": {
+              "kind": "event",
+              "triggers": [
+                {
+                  "event": "elimination",
+                  "text": "Eliminate any hostile · not tick, projectile · melee or knife",
+                  "victims": [
+                    "runner",
+                    "uesc_base",
+                    "uesc_elite",
+                    "uesc_miniboss",
+                    "uesc_boss"
+                  ],
+                  "with": [
+                    "not tick, projectile",
+                    "melee or knife"
+                  ]
+                },
+                {
+                  "event": "runner_downed",
+                  "text": "Down a Runner · melee or knife",
+                  "victims": [
+                    "runner"
+                  ],
+                  "with": [
+                    "melee or knife"
+                  ]
+                }
+              ]
+            },
+            "id": "80AA18D1.1_active",
+            "label": "refill",
+            "layers": [
+              {
+                "name": "refill",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA18D1",
+            "perk": "80AA18D1",
+            "state": "1 active"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Grip",
+    "mods": [],
+    "locked": {
+      "hash": "64EF1C02",
+      "slug": "quickdraw-grip-s",
+      "name": "Quickdraw Grip",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_grip",
+        "typeText": "Shotgun Grip Mod",
+        "price": 540,
+        "image": "/_app/immutable/assets/quickdraw-grip-s.BwQoJisJ.webp",
+        "name": "Quickdraw Grip",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Greatly increases movement and ready speeds with this weapon."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Weight Reduction",
+            "value": 80
+          },
+          {
+            "name": "Handling",
+            "value": 80
+          }
+        ],
+        "compatibleWeapons": [
+          "Misriah 2442",
+          "V85 Circuit Breaker",
+          "WSTR Combat Shotgun"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Weight Reduction",
+          "rating_id": 21,
+          "value": 80
+        },
+        {
+          "name": "Handling",
+          "rating_id": 23,
+          "value": 80
+        }
+      ],
+      "changes": [
+        {
+          "name": "Equip Time",
+          "before": 0.9,
+          "after": 0.56,
+          "delta": -0.33999999999999997,
+          "rating": {
+            "base": 10,
+            "modified": 90
+          }
+        },
+        {
+          "name": "Weight",
+          "before": 36,
+          "after": 20,
+          "delta": -16,
+          "rating": {
+            "base": 10,
+            "modified": 90
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 49.4902,
+          "after": 59.43464,
+          "delta": 9.94444
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Barrel",
+    "mods": [],
+    "locked": {
+      "hash": "9F97238E",
+      "slug": "precision-choke-s",
+      "name": "Precision Choke",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_barrel",
+        "typeText": "Underbarrel Mod",
+        "price": 540,
+        "image": "/_app/immutable/assets/precision-choke-s.PrfWPVtj.webp",
+        "name": "Precision Choke",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Greatly increases range and aim assist."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Range",
+            "value": 60
+          },
+          {
+            "name": "Aim Assist",
+            "value": 50
+          }
+        ],
+        "compatibleWeapons": [
+          "Misriah 2442",
+          "WSTR Combat Shotgun"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Range",
+          "rating_id": 16,
+          "value": 60
+        },
+        {
+          "name": "Aim Assist",
+          "rating_id": 25,
+          "value": 50
+        }
+      ],
+      "changes": [
+        {
+          "name": "Range",
+          "before": 3.4,
+          "after": 5.1,
+          "delta": 1.6999999999999997,
+          "rating": {
+            "base": 10,
+            "modified": 70
+          }
+        },
+        {
+          "name": "Damage Falloff End",
+          "before": 8.6,
+          "after": 12.2,
+          "delta": 3.5999999999999996,
+          "rating": {
+            "base": 10,
+            "modified": 70
+          }
+        },
+        {
+          "name": "Aim Assist",
+          "before": 2.700199,
+          "after": 6.000442,
+          "delta": 3.3002429999999996,
+          "rating": {
+            "base": 10,
+            "modified": 60
+          }
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Unique",
+    "mods": [],
+    "locked": {
+      "hash": "1223BF7B",
+      "slug": "unique-mod-brass-knuckle-std",
+      "name": "Unique Mod (Brass Knuckle)",
+      "rarity": "Standard",
+      "card": {
+        "rarity": "Standard",
+        "type": "mod_unique",
+        "typeText": "Unique Mod",
+        "price": 20,
+        "name": "Unique Mod (Brass Knuckle)",
+        "ratings": [
+          {
+            "name": "Reload",
+            "value": 40
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Reload",
+          "rating_id": 19,
+          "value": 40
+        }
+      ],
+      "changes": [
+        {
+          "name": "Reload Time",
+          "before": 2.645,
+          "after": 2.133,
+          "delta": -0.512,
+          "rating": {
+            "base": 10,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 49.4902,
+          "after": 50.69491,
+          "delta": 1.2047099999999986
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

@@ -1,0 +1,356 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "B6CB9D11",
+      "slug": "reverse-card",
+      "name": "Reverse Card",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 621,
+        "image": "/_app/immutable/assets/hurricane.B5Vj4x3Q.webp",
+        "name": "Reverse Card",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Breaking the shield of a hostile Runner "
+          },
+          {
+            "kind": "text",
+            "text": "restores your shields",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": "."
+          }
+        ],
+        "traitName": "Universal Chip Mod",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Chip mods can be installed onto any weapon."
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "event",
+              "triggers": [
+                {
+                  "event": "damage_dealt",
+                  "text": "Hit Runner",
+                  "victims": [
+                    "runner"
+                  ]
+                }
+              ]
+            },
+            "id": "shieldbreak_restore_shield.1_active_state",
+            "label": "restore shield hopon",
+            "layers": [
+              {
+                "duration_seconds": 0.1,
+                "name": "restore_shield_hopon",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1B70",
+            "perk": "shieldbreak_restore_shield",
+            "state": "1 active_state"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Optic",
+    "mods": [],
+    "locked": {
+      "hash": "1E485ADF",
+      "slug": "pistol-scope-p",
+      "name": "Pistol Scope",
+      "rarity": "Prestige",
+      "card": {
+        "rarity": "Prestige",
+        "type": "mod_optic",
+        "typeText": "Pistol Optic Mod",
+        "price": 1620,
+        "image": "/_app/immutable/assets/pistol-scope-p.DJLR-jrX.webp",
+        "name": "Pistol Scope",
+        "description": [
+          {
+            "kind": "text",
+            "text": "A custom-made mod for Magnum MC. "
+          },
+          {
+            "kind": "br"
+          },
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Greatly increases zoom and ADS speed."
+          }
+        ],
+        "traitName": "Shield Surge Optic",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Activates a specialized "
+          },
+          {
+            "kind": "text",
+            "text": "high zoom optic",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": ". Precision hits with this weapon restore a small amount of "
+          },
+          {
+            "kind": "text",
+            "text": "shields",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": "."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Zoom",
+            "value": 25
+          },
+          {
+            "name": "ADS Speed",
+            "value": 100
+          },
+          {
+            "name": "Recoil Direction",
+            "value": 10
+          }
+        ],
+        "compatibleWeapons": [
+          "Magnum MC"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Zoom",
+          "rating_id": 13,
+          "value": 25
+        },
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": 100
+        },
+        {
+          "name": "Recoil Direction",
+          "rating_id": 24,
+          "value": 10
+        }
+      ],
+      "changes": [
+        {
+          "name": "Zoom",
+          "before": 1.4,
+          "after": 2.5,
+          "delta": 1.1,
+          "rating": {
+            "base": 0,
+            "modified": 25
+          }
+        },
+        {
+          "name": "ADS Time",
+          "before": 0.3807,
+          "after": 0.176,
+          "delta": -0.2047,
+          "rating": {
+            "base": 10,
+            "modified": 100
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 40.04099,
+          "after": 41.990517,
+          "delta": 1.9495269999999962
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "event",
+              "triggers": [
+                {
+                  "event": "damage_dealt",
+                  "text": "Hit · precision",
+                  "with": [
+                    "precision"
+                  ]
+                }
+              ]
+            },
+            "id": "gold_magnum.1_active",
+            "label": "1 active",
+            "layers": [
+              {
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA17A7",
+            "perk": "gold_magnum",
+            "state": "1 active"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Barrel",
+    "mods": [],
+    "locked": {
+      "hash": "3FB3B34E",
+      "slug": "ironhold-barrel-s",
+      "name": "Ironhold Barrel",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_barrel",
+        "typeText": "CQC Barrel Mod",
+        "price": 540,
+        "image": "/_app/immutable/assets/ironhold-barrel-s.JYb5w2BP.webp",
+        "name": "Ironhold Barrel",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Greatly increases stability, ready speed, and accuracy while crouched."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Stability",
+            "value": 90
+          },
+          {
+            "name": "Handling",
+            "value": 45
+          },
+          {
+            "name": "Crouch Accuracy",
+            "value": 30
+          }
+        ],
+        "compatibleWeapons": [
+          "BRRT SMG",
+          "Bully SMG",
+          "CE Tactical Sidearm",
+          "Copperhead RF",
+          "D54 Battle Pistol",
+          "Magnum MC",
+          "Maverick"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Stability",
+          "rating_id": 15,
+          "value": 90
+        },
+        {
+          "name": "Handling",
+          "rating_id": 23,
+          "value": 45
+        },
+        {
+          "name": "Crouch Accuracy",
+          "rating_id": 64,
+          "value": 30
+        }
+      ],
+      "changes": [
+        {
+          "name": "Recoil",
+          "before": 130.6,
+          "after": 64.4,
+          "delta": -66.19999999999999,
+          "rating": {
+            "base": 10,
+            "modified": 100
+          }
+        },
+        {
+          "name": "Equip Time",
+          "before": 0.8,
+          "after": 0.61,
+          "delta": -0.19000000000000006,
+          "rating": {
+            "base": 10,
+            "modified": 55
+          }
+        },
+        {
+          "name": "Crouch Spread Bonus",
+          "before": 84,
+          "after": 66,
+          "delta": -18,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 56.2011,
+          "after": 58.4511,
+          "delta": 2.25
+        },
+        {
+          "name": "Handling",
+          "before": 40.04099,
+          "after": 54.864323,
+          "delta": 14.823332999999998
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

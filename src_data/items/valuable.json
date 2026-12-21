@@ -1,0 +1,2645 @@
+{
+  "types": [
+    {
+      "value": "Implant",
+      "slug": "implant",
+      "label": "Implants",
+      "icon": "implant_head"
+    },
+    {
+      "value": "Weapon Mod",
+      "slug": "weapon-mod",
+      "label": "Weapon Mods",
+      "icon": "mod_chip"
+    },
+    {
+      "value": "Runner Core",
+      "slug": "runner-core",
+      "label": "Runner Cores",
+      "icon": "core"
+    },
+    {
+      "value": "Backpack",
+      "slug": "backpack",
+      "label": "Backpacks",
+      "icon": "backpack"
+    },
+    {
+      "value": "Consumable",
+      "slug": "consumable",
+      "label": "Consumables",
+      "icon": "consumable"
+    },
+    {
+      "value": "Equipment",
+      "slug": "equipment",
+      "label": "Equipment",
+      "icon": "equip"
+    },
+    {
+      "value": "Flash Boost",
+      "slug": "flash-boost",
+      "label": "Flash Boosts",
+      "icon": "boosts"
+    },
+    {
+      "value": "Key",
+      "slug": "key",
+      "label": "Keys",
+      "icon": "key"
+    },
+    {
+      "value": "Salvage",
+      "slug": "salvage",
+      "label": "Salvage",
+      "icon": "salvage"
+    },
+    {
+      "value": "Schema",
+      "slug": "schema",
+      "label": "Schemas",
+      "icon": "schema"
+    },
+    {
+      "value": "Trinket",
+      "slug": "trinket",
+      "label": "Trinkets",
+      "icon": "trinket"
+    },
+    {
+      "value": "Valuable",
+      "slug": "valuable",
+      "label": "Valuables",
+      "icon": "valuable"
+    }
+  ],
+  "type": "valuable",
+  "sections": [
+    {
+      "name": "",
+      "items": [
+        {
+          "hash": "33119638",
+          "name": "Biohazard Canister",
+          "slug": "biohazard-canister",
+          "rarity": "Standard",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Standard",
+            "type": "valuable",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 20,
+            "image": "/_app/immutable/assets/148cc53282483416.C0OaHZBw.webp",
+            "name": "Biohazard Canister",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Small disposal container for biohazardous waste.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "3311963D",
+          "name": "Cascadian Electronics",
+          "slug": "cascadian-electronics",
+          "rarity": "Standard",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Standard",
+            "type": "valuable",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 40,
+            "image": "/_app/immutable/assets/c79d5a76b9b2f492.CMuJjQrz.webp",
+            "name": "Cascadian Electronics",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Even brave exoplanet colonists needed their diversions.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "33119632",
+          "name": "Chitin Sample",
+          "slug": "chitin-sample",
+          "rarity": "Standard",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Standard",
+            "type": "valuable",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 40,
+            "image": "/_app/immutable/assets/4a61b7756039485d.DiwCQC5T.webp",
+            "name": "Chitin Sample",
+            "description": [
+              {
+                "kind": "text",
+                "text": "A sample from the exoskeleton of a mega Cetoniinae. A valuable source of chitosan when processed.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "3311963F",
+          "name": "Empty Drink Container",
+          "slug": "empty-drink-container",
+          "rarity": "Standard",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Standard",
+            "type": "valuable",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 40,
+            "image": "/_app/immutable/assets/6d43e8a1cbf8c74f.BA0KCzDq.webp",
+            "name": "Empty Drink Container",
+            "description": [
+              {
+                "kind": "text",
+                "text": "The slogan is still legible: \"Never dream with NeverSleep.\"",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "3311963E",
+          "name": "Empty Med Cooler",
+          "slug": "empty-med-cooler",
+          "rarity": "Standard",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Standard",
+            "type": "valuable",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 30,
+            "image": "/_app/immutable/assets/bc5c5ac247903ea7.3ZVtH7S8.webp",
+            "name": "Empty Med Cooler",
+            "description": [
+              {
+                "kind": "text",
+                "text": "The slogan is still legible: \"Never hurt with NeuroHalt.\"",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "3311963A",
+          "name": "Genetic Records",
+          "slug": "genetic-records",
+          "rarity": "Standard",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Standard",
+            "type": "valuable",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 10,
+            "image": "/_app/immutable/assets/37e51c2c5433cbb9.7iWXF1rN.webp",
+            "name": "Genetic Records",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Unsorted digital paperwork containing colonist genetic markers.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "3311963C",
+          "name": "Rations Certificate",
+          "slug": "rations-certificate",
+          "rarity": "Standard",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Standard",
+            "type": "valuable",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 30,
+            "image": "/_app/immutable/assets/1622d9fcb996bd3c.B-Y0MYYQ.webp",
+            "name": "Rations Certificate",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Worn smooth with constant use.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "3311963B",
+          "name": "Spoiled Rations",
+          "slug": "spoiled-rations",
+          "rarity": "Standard",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Standard",
+            "type": "valuable",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 10,
+            "image": "/_app/immutable/assets/507a248c0cb6164b.Dw1kmu_c.webp",
+            "name": "Spoiled Rations",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Colony-era rations rendered inedible due to damage, heat, exposure, or age.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "33119639",
+          "name": "Subdermal Listener",
+          "slug": "subdermal-listener",
+          "rarity": "Standard",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Standard",
+            "type": "valuable",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 20,
+            "image": "/_app/immutable/assets/5fe7cdfa927ab325.D1Bapf8S.webp",
+            "name": "Subdermal Listener",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Discreet, but unfortunately defunct.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "E8B8EC1C",
+          "name": "Box of Keepsakes",
+          "slug": "box-of-keepsakes",
+          "rarity": "Enhanced",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Enhanced",
+            "type": "valuable",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 160,
+            "image": "/_app/immutable/assets/37e51c2c5433cbb9.7iWXF1rN.webp",
+            "name": "Box of Keepsakes",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Well loved and often mended.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "E8B8EC1D",
+          "name": "Cyberspinal Fluid",
+          "slug": "cyberspinal-fluid",
+          "rarity": "Enhanced",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Enhanced",
+            "type": "valuable",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 170,
+            "image": "/_app/immutable/assets/6d43e8a1cbf8c74f.BA0KCzDq.webp",
+            "name": "Cyberspinal Fluid",
+            "description": [
+              {
+                "kind": "text",
+                "text": "A basic buffering medium for cyborg bodies and minds.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "E8B8EC1B",
+          "name": "DIY Skin Graft",
+          "slug": "diy-skin-graft",
+          "rarity": "Enhanced",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Enhanced",
+            "type": "valuable",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 150,
+            "image": "/_app/immutable/assets/bc5c5ac247903ea7.3ZVtH7S8.webp",
+            "name": "DIY Skin Graft",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Expiry date: 2787.",
+                "color": null
+              },
+              {
+                "kind": "br"
+              },
+              {
+                "kind": "text",
+                "text": "Incompatible with biosynthetic skin.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "E8B8EC1E",
+          "name": "Nameless Organ",
+          "slug": "nameless-organ",
+          "rarity": "Enhanced",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Enhanced",
+            "type": "valuable",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 200,
+            "image": "/_app/immutable/assets/9e6946ec15017573.BKnpHjjA.webp",
+            "name": "Nameless Organ",
+            "description": [
+              {
+                "kind": "text",
+                "text": "An organ that performs an unknown function.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "E8B8EC19",
+          "name": "Quarantined Data Worm",
+          "slug": "quarantined-data-worm",
+          "rarity": "Enhanced",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Enhanced",
+            "type": "valuable",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 170,
+            "image": "/_app/immutable/assets/148cc53282483416.C0OaHZBw.webp",
+            "name": "Quarantined Data Worm",
+            "description": [
+              {
+                "kind": "text",
+                "text": "CAUTION: DO NOT INGEST",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "E8B8EC18",
+          "name": "Rejected Medical Clearance",
+          "slug": "rejected-medical-clearance",
+          "rarity": "Enhanced",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Enhanced",
+            "type": "valuable",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 150,
+            "image": "/_app/immutable/assets/c79d5a76b9b2f492.CMuJjQrz.webp",
+            "name": "Rejected Medical Clearance",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Medical clearance became an increasingly stringent, and valuable, social commodity for the colonists.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "E8B8EC1A",
+          "name": "Surveillance Mirror",
+          "slug": "surveillance-mirror",
+          "rarity": "Enhanced",
+          "size": {
+            "width": 1,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Enhanced",
+            "type": "valuable",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 160,
+            "image": "/_app/immutable/assets/5fe7cdfa927ab325.D1Bapf8S.webp",
+            "name": "Surveillance Mirror",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Unobtrusive, practical, and mandatory.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "B640A25B",
+          "name": "Anchorite Provisions",
+          "slug": "anchorite-provisions",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_nucaloric.SM0E6YXN.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/73ed545462f5b0ab.DQE9qWNO.webp",
+            "name": "Anchorite Provisions",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Once sustained desperate survivors in the colony's final, fading days.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "9E3A637B",
+          "name": "Archival PSAs",
+          "slug": "archival-psas",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_traxus.2sjXkisk.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/310aae9cef03c2e6.BAedx2mq.webp",
+            "name": "Archival PSAs",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Colony-era PSAs that catalog threats, challenges with messaging, and the slow decline of the colony AI systems.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "A3690D03",
+          "name": "B. Strauss, On AI",
+          "slug": "b-strauss-on-ai",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_arachne.C8_7MdlT.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/bf4ea495622798fe.xBiK1Eg3.webp",
+            "name": "B. Strauss, On AI",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Considered the authoritative text on artificial intelligence in the 2700s.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "B640A25C",
+          "name": "Biosynthetic Pet Prototype",
+          "slug": "biosynthetic-pet-prototype",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_sekiguchi.D1SATiWg.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/165f0c061c0df8e6.BXh5NazL.webp",
+            "name": "Biosynthetic Pet Prototype",
+            "description": [
+              {
+                "kind": "text",
+                "text": "The perfect substitute for mammalian companionship.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "B640A25D",
+          "name": "Class B Anomalous Material",
+          "slug": "class-b-anomalous-material",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_sekiguchi.D1SATiWg.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/af9776f4c095f9c1.ChOApd78.webp",
+            "name": "Class B Anomalous Material",
+            "description": [
+              {
+                "kind": "text",
+                "text": "The plasma defies explanation, and threatens to defy containment.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "62B4F826",
+          "name": "Cole, V. Recording",
+          "slug": "cole-v-recording",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_traxus.2sjXkisk.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/d119d4d0b0edd966.CKp9QA8R.webp",
+            "name": "Cole, V. Recording",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Anomalous audio recordings that contain a familiar voice.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "9E3A637F",
+          "name": "Confiscated Colonial Folklore",
+          "slug": "confiscated-colonial-folklore",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_traxus.2sjXkisk.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/604d9f5d3e76be0b.DAA76amq.webp",
+            "name": "Confiscated Colonial Folklore",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Some colonists sought comfort in building new beliefs around alien visages…",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "4B07A9FA",
+          "name": "Cryoprotectant",
+          "slug": "cryoprotectant",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_sekiguchi.D1SATiWg.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/b355edf743a5549a.B5pmFaqS.webp",
+            "name": "Cryoprotectant",
+            "description": [
+              {
+                "kind": "text",
+                "text": "A biocompatible fluid buffer medium, essential for the cryosleep used by Tau Ceti colonists.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "A3690D07",
+          "name": "Drinkable Cheeseburger",
+          "slug": "drinkable-cheeseburger",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_nucaloric.SM0E6YXN.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/592a99510f34a4e2.CK2zOqxv.webp",
+            "name": "Drinkable Cheeseburger",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Drinkable, Shareable, Shelf-Stable!",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "62B4F824",
+          "name": "Event Reinterpretation Guide",
+          "slug": "event-reinterpretation-guide",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_mida.BCRpBNox.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/5a7746561c0571f4.CekP2tJe.webp",
+            "name": "Event Reinterpretation Guide",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Restricted documents concerning an event that may or may not have taken place on New Cascadia.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "A3690D02",
+          "name": "Grievance Log Record",
+          "slug": "grievance-log-record",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_cyberacme.CQ3H9lnE.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/56895398880e392b.CWGq6R9n.webp",
+            "name": "Grievance Log Record",
+            "description": [
+              {
+                "kind": "text",
+                "text": "A record of challenges faced by BoB technicians during colony expansion.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "B640A25F",
+          "name": "History for Young Readers",
+          "slug": "history-for-young-readers",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_arachne.C8_7MdlT.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/d7e015ac04b21c57.DBJkFfw6.webp",
+            "name": "History for Young Readers",
+            "description": [
+              {
+                "kind": "text",
+                "text": "A popular edutainment series.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "62B4F827",
+          "name": "Isolation Records",
+          "slug": "isolation-records",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_nucaloric.SM0E6YXN.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/f5f82b3cef20f1c1.DGXppR-4.webp",
+            "name": "Isolation Records",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Surviving records from the isolation ward in Quarantine.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "A3690D00",
+          "name": "Mission Documents",
+          "slug": "mission-documents",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_mida.BCRpBNox.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/85ae93548069b87b.CQZ68aBU.webp",
+            "name": "Mission Documents",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Traxus, NuCaloric, and CyberAcme retained ownership in perpetuity of assets sent on the colony mission.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "0DA2FD95",
+          "name": "Mycelial Fragment",
+          "slug": "mycelial-fragment",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_arachne.C8_7MdlT.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/3b04b817236290d3.CIcTd0Dp.webp",
+            "name": "Mycelial Fragment",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Historical records of interactions with a novel organism of unknown taxonomy.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "9E3A6378",
+          "name": "Personal Log: General Reed",
+          "slug": "personal-log-general-reed",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_arachne.C8_7MdlT.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/e20a6c9c8482d4a8.Bgt1X2jL.webp",
+            "name": "Personal Log: General Reed",
+            "description": [
+              {
+                "kind": "text",
+                "text": "A set of personal logs authored by General Reed.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "B640A25E",
+          "name": "Premium Tick Milk",
+          "slug": "premium-tick-milk",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_nucaloric.SM0E6YXN.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/b5dfba53c8a778cc.BYmCiZpc.webp",
+            "name": "Premium Tick Milk",
+            "description": [
+              {
+                "kind": "text",
+                "text": "A sustainable complete protein for humans. Tastes slightly more like dairy.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "62B4F821",
+          "name": "Runner Geocache",
+          "slug": "runner-geocache",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_sekiguchi.D1SATiWg.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/c77f61e7cf93f6de.wdy8_piA.webp",
+            "name": "Runner Geocache",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Data from a physical drop site where Runners have left messages for one another.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "A3690D01",
+          "name": "Shrink-Wrapped Bonsai",
+          "slug": "shrink-wrapped-bonsai",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_mida.BCRpBNox.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/97f52a90c5318e5e.mYjmdVOa.webp",
+            "name": "Shrink-Wrapped Bonsai",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Miniature botany projects distributed for morale and public education.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "62B4F825",
+          "name": "Skrac Studies",
+          "slug": "skrac-studies",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_nucaloric.SM0E6YXN.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/ada4035020cdd63e.Ci1pCPhW.webp",
+            "name": "Skrac Studies",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Colony-era research related to the birdlike skracs.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "4B07A9FB",
+          "name": "Strauss's Journal",
+          "slug": "strauss-s-journal",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_cyberacme.CQ3H9lnE.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/04e598308b57aff0.CG-iq7Dj.webp",
+            "name": "Strauss's Journal",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Private thoughts from the desk of Bernard Strauss.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "9E3A637E",
+          "name": "Surveillance Recordings",
+          "slug": "surveillance-recordings",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_traxus.2sjXkisk.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/ca3d0cb58fa28eff.BZzewu9y.webp",
+            "name": "Surveillance Recordings",
+            "description": [
+              {
+                "kind": "text",
+                "text": "The prevalence of colony support AI created a backdrop of constant surveillance.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "A3690D06",
+          "name": "Survey Drone Cartridge",
+          "slug": "survey-drone-cartridge",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_traxus.2sjXkisk.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/6c53bd894a37ee6d.CeGLtWQk.webp",
+            "name": "Survey Drone Cartridge",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Compilations of data on Tau Ceti IV's ecology, geology, and viability for human settlement.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "0DA2FD97",
+          "name": "Tick Esoterica",
+          "slug": "tick-esoterica",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_mida.BCRpBNox.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/6df74224968a7036.DRrsiVdw.webp",
+            "name": "Tick Esoterica",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Colony-Era records regarding tick research.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "4B07A9F8",
+          "name": "UESC Marathon Model",
+          "slug": "uesc-marathon-model",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_cyberacme.CQ3H9lnE.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/9ee832a4f47dde16.C72GCZdL.webp",
+            "name": "UESC Marathon Model",
+            "description": [
+              {
+                "kind": "text",
+                "text": "A scale model of the generational colony ship.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "9E3A6379",
+          "name": "UESC Security Reports",
+          "slug": "uesc-security-reports",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_mida.BCRpBNox.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/0725b7cab6b3cf81.D6LhGmgI.webp",
+            "name": "UESC Security Reports",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Colony-era UESC mission and personnel reports.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "9E3A637A",
+          "name": "Welcome Package",
+          "slug": "welcome-package",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_cyberacme.CQ3H9lnE.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/5cdb2cf19667203b.BC5iv13M.webp",
+            "name": "Welcome Package",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Orientation materials for colonists recently out of cryo and adapting to New Cascadia.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "0DA2FD94",
+          "name": "Wellness Record",
+          "slug": "wellness-record",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_cyberacme.CQ3H9lnE.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 1100,
+            "image": "/_app/immutable/assets/3ad9f630e8db3c55.B5wRBTUT.webp",
+            "name": "Wellness Record",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Historical records from Joy, New Cascadia's community outreach AI.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "64BFE36D",
+          "name": "Archived Legal Records",
+          "slug": "archived-legal-records",
+          "rarity": "Superior",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_cyberacme.CQ3H9lnE.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 4000,
+            "image": "/_app/immutable/assets/41d166412df12b79.B10I3OV3.webp",
+            "name": "Archived Legal Records",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Illicitly assembled snippets paint a dark picture.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "316E11C9",
+          "name": "Cerebral Record",
+          "slug": "cerebral-record",
+          "rarity": "Superior",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_nucaloric.SM0E6YXN.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 4000,
+            "image": "/_app/immutable/assets/8ebfc6ff290bb3e4.CxwxW92m.webp",
+            "name": "Cerebral Record",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Data fragments left behind by defunct colony-era AI.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "B80E0757",
+          "name": "CyAc Runner Outreach",
+          "slug": "cyac-runner-outreach",
+          "rarity": "Superior",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_cyberacme.CQ3H9lnE.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 4000,
+            "image": "/_app/immutable/assets/4fd3ce13077946e2.VvrXWV4j.webp",
+            "name": "CyAc Runner Outreach",
+            "description": [
+              {
+                "kind": "text",
+                "text": "CyberAcme materials provided to prospective Runners.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "316E11CB",
+          "name": "Emotional Support Plushie",
+          "slug": "emotional-support-plushie",
+          "rarity": "Superior",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_sekiguchi.D1SATiWg.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 4000,
+            "image": "/_app/immutable/assets/81608409b427a127.CIotfMYg.webp",
+            "name": "Emotional Support Plushie",
+            "description": [
+              {
+                "kind": "text",
+                "text": "An \"emotional support plushie\" for the colony's youngsters.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "2D05F761",
+          "name": "Encrypted Communiqué",
+          "slug": "encrypted-communique",
+          "rarity": "Superior",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_nucaloric.SM0E6YXN.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 4000,
+            "image": "/_app/immutable/assets/047294c7b9c02ca8.DVM2NtRZ.webp",
+            "name": "Encrypted Communiqué",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Every idealistic mission hides a dark underbelly.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "2D05F760",
+          "name": "Expedition Manifest",
+          "slug": "expedition-manifest",
+          "rarity": "Superior",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_traxus.2sjXkisk.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 4000,
+            "image": "/_app/immutable/assets/bc958c508a21e269.gcC59Vo2.webp",
+            "name": "Expedition Manifest",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Selection interviews and statements from the pool of applicants joining the UESC Marathon mission.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "BC6C83E7",
+          "name": "Fungal Infiltration",
+          "slug": "fungal-infiltration",
+          "rarity": "Superior",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_cyberacme.CQ3H9lnE.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 4000,
+            "image": "/_app/immutable/assets/aaf5dc1161957081.2a-8nYyW.webp",
+            "name": "Fungal Infiltration",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Scientific records regarding the mycelial growth found in Perimeter.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "BC6C83E6",
+          "name": "Overmatch Initiative",
+          "slug": "overmatch-initiative",
+          "rarity": "Superior",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_cyberacme.CQ3H9lnE.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 4000,
+            "image": "/_app/immutable/assets/e20a6c9c8482d4a8.Bgt1X2jL.webp",
+            "name": "Overmatch Initiative",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Colony-Era records relating to General Davic Reed and weapons research.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "64BFE36C",
+          "name": "Personal Log: Isaak Kuzmin",
+          "slug": "personal-log-isaak-kuzmin",
+          "rarity": "Superior",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_cyberacme.CQ3H9lnE.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 4000,
+            "image": "/_app/immutable/assets/d5edcb1590eea7d0.vqWFGW6U.webp",
+            "name": "Personal Log: Isaak Kuzmin",
+            "description": [
+              {
+                "kind": "text",
+                "text": "A rare coherent glimpse into an individual colonist's life.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "2D05F763",
+          "name": "Personal Log: Pike, U.",
+          "slug": "personal-log-pike-u",
+          "rarity": "Superior",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_arachne.C8_7MdlT.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 4000,
+            "image": "/_app/immutable/assets/043d72ae52881ad8.DQpy5ztf.webp",
+            "name": "Personal Log: Pike, U.",
+            "description": [
+              {
+                "kind": "text",
+                "text": "A set of personal logs kept across generations aboard the UESC Marathon colony ship.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "EC3B0CE3",
+          "name": "Shared Nightmare Phenomenology",
+          "slug": "shared-nightmare-phenomenology",
+          "rarity": "Superior",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_mida.BCRpBNox.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 4000,
+            "image": "/_app/immutable/assets/4379853c724614f7.B6mlJKln.webp",
+            "name": "Shared Nightmare Phenomenology",
+            "description": [
+              {
+                "kind": "text",
+                "text": "A series of psychological interviews on unconscious disturbances.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "EC3B0CE2",
+          "name": "TRUTHWORM.exe",
+          "slug": "truthworm-exe",
+          "rarity": "Superior",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_mida.BCRpBNox.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 4000,
+            "image": "/_app/immutable/assets/2fd18da484eef629.BL-0vxCh.webp",
+            "name": "TRUTHWORM.exe",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Even in faraway Tau Ceti, MIDA had sympathizers among the colonists.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "B80E0754",
+          "name": "UESC Anomaly Research",
+          "slug": "uesc-anomaly-research",
+          "rarity": "Superior",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_cyberacme.CQ3H9lnE.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 4000,
+            "image": "/_app/immutable/assets/df7eb149cffacb54.DQ2HpGli.webp",
+            "name": "UESC Anomaly Research",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Secured findings from UESC research into the Anomaly.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "B80E0756",
+          "name": "UESC Engagement Orders",
+          "slug": "uesc-engagement-orders",
+          "rarity": "Superior",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_mida.BCRpBNox.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 4000,
+            "image": "/_app/immutable/assets/f05848d348bf9733.BGLYPJO-.webp",
+            "name": "UESC Engagement Orders",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Encrypted UESC information documenting an attempt at community relations.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "2D05F762",
+          "name": "UESC Tactical Records",
+          "slug": "uesc-tactical-records",
+          "rarity": "Superior",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_arachne.C8_7MdlT.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 4000,
+            "image": "/_app/immutable/assets/fb9682fecd8ddcec.B5tvxwb6.webp",
+            "name": "UESC Tactical Records",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Encrypted data from clandestine UESC Security Force operations aboard the Marathon.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "B80E0755",
+          "name": "UESC TCIV SEC OPS",
+          "slug": "uesc-tciv-sec-ops",
+          "rarity": "Superior",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_traxus.2sjXkisk.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 4000,
+            "image": "/_app/immutable/assets/e06ec2532805ebdb.unnzPnYa.webp",
+            "name": "UESC TCIV SEC OPS",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Information pertaining to the UESC security operations on Tau Ceti IV.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "EC3B0CE0",
+          "name": "Unsent Missives",
+          "slug": "unsent-missives",
+          "rarity": "Superior",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_arachne.C8_7MdlT.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 4000,
+            "image": "/_app/immutable/assets/d5b720cf394c9f41.DvJ10jQW.webp",
+            "name": "Unsent Missives",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Messages that never crossed the vast gulf from Tau Ceti back to Sol.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "316E11C8",
+          "name": "WEAVEworm Stasis Knot",
+          "slug": "weaveworm-stasis-knot",
+          "rarity": "Superior",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_arachne.C8_7MdlT.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 4000,
+            "image": "/_app/immutable/assets/f1c053ae8b66f723.DBpcGoL_.webp",
+            "name": "WEAVEworm Stasis Knot",
+            "description": [
+              {
+                "kind": "text",
+                "text": "A dense conglomeration of abandoned shell WEAVEworms.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "EC3B0CE1",
+          "name": "Xenobiopsy",
+          "slug": "xenobiopsy",
+          "rarity": "Superior",
+          "size": {
+            "width": 2,
+            "height": 1
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_sekiguchi.D1SATiWg.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 4000,
+            "image": "/_app/immutable/assets/e2047a3271ff4e78.gVcxVEys.webp",
+            "name": "Xenobiopsy",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Dissection and discussion of an advanced alien being.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "05E382BB",
+          "name": "Arachne Death Hymns",
+          "slug": "arachne-death-hymns",
+          "rarity": "Prestige",
+          "size": {
+            "width": 2,
+            "height": 2
+          },
+          "card": {
+            "rarity": "Prestige",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_arachne.C8_7MdlT.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 12000,
+            "image": "/_app/immutable/assets/d3a3f766026273fa.Cixp0yF7.webp",
+            "name": "Arachne Death Hymns",
+            "description": [
+              {
+                "kind": "text",
+                "text": "A tome of silence and sleep.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "EB0B25A9",
+          "name": "Corrupted Personal Log",
+          "slug": "corrupted-personal-log",
+          "rarity": "Prestige",
+          "size": {
+            "width": 2,
+            "height": 2
+          },
+          "card": {
+            "rarity": "Prestige",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_mida.BCRpBNox.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 12000,
+            "image": "/_app/immutable/assets/e2de2db3b5ac7569.CbtKedyP.webp",
+            "name": "Corrupted Personal Log",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Strange, cryptic, and disjointed.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "66F80A85",
+          "name": "Damaged UESC Helmet",
+          "slug": "damaged-uesc-helmet",
+          "rarity": "Prestige",
+          "size": {
+            "width": 2,
+            "height": 2
+          },
+          "card": {
+            "rarity": "Prestige",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_nucaloric.SM0E6YXN.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 12000,
+            "image": "/_app/immutable/assets/f5ebc1e84e9216fb.DK1eSKTn.webp",
+            "name": "Damaged UESC Helmet",
+            "description": [
+              {
+                "kind": "text",
+                "text": "A UESC helmet with a broken visor.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "97A8AC08",
+          "name": "The Severed Twins",
+          "slug": "the-severed-twins",
+          "rarity": "Prestige",
+          "size": {
+            "width": 2,
+            "height": 2
+          },
+          "card": {
+            "rarity": "Prestige",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_traxus.2sjXkisk.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 12000,
+            "image": "/_app/immutable/assets/32938637d24d9f2a.Cv8w_ODA.webp",
+            "name": "The Severed Twins",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Allegorical fairy tales, stored with contraband and marked as \"seditious materials.\"",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "4475F288",
+          "name": "Unknown Reverie",
+          "slug": "unknown-reverie",
+          "rarity": "Prestige",
+          "size": {
+            "width": 2,
+            "height": 2
+          },
+          "card": {
+            "rarity": "Prestige",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_sekiguchi.D1SATiWg.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 12000,
+            "image": "/_app/immutable/assets/6a75e5296d2a157d.DMkcZ9Xt.webp",
+            "name": "Unknown Reverie",
+            "description": [
+              {
+                "kind": "text",
+                "text": "A strange conversation hidden in corrupted code.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "2B0E2A88",
+          "name": "Compiler Trace",
+          "slug": "compiler-trace",
+          "rarity": "Contraband",
+          "size": {
+            "width": 2,
+            "height": 2
+          },
+          "card": {
+            "rarity": "Contraband",
+            "type": "valuable",
+            "factionIcon": "/_app/immutable/assets/icon_faction_sekiguchi.D1SATiWg.png",
+            "implantIcon": null,
+            "typeText": "Valuable",
+            "price": 40000,
+            "image": "/_app/immutable/assets/cd6860be7e43809b.C4XANG90.webp",
+            "name": "Compiler Trace",
+            "description": [
+              {
+                "kind": "text",
+                "text": "Alien fabric worth a great deal to interested buyers.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": null,
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        }
+      ]
+    }
+  ]
+}

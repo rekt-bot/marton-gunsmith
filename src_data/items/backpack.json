@@ -1,0 +1,1151 @@
+{
+  "types": [
+    {
+      "value": "Implant",
+      "slug": "implant",
+      "label": "Implants",
+      "icon": "implant_head"
+    },
+    {
+      "value": "Weapon Mod",
+      "slug": "weapon-mod",
+      "label": "Weapon Mods",
+      "icon": "mod_chip"
+    },
+    {
+      "value": "Runner Core",
+      "slug": "runner-core",
+      "label": "Runner Cores",
+      "icon": "core"
+    },
+    {
+      "value": "Backpack",
+      "slug": "backpack",
+      "label": "Backpacks",
+      "icon": "backpack"
+    },
+    {
+      "value": "Consumable",
+      "slug": "consumable",
+      "label": "Consumables",
+      "icon": "consumable"
+    },
+    {
+      "value": "Equipment",
+      "slug": "equipment",
+      "label": "Equipment",
+      "icon": "equip"
+    },
+    {
+      "value": "Flash Boost",
+      "slug": "flash-boost",
+      "label": "Flash Boosts",
+      "icon": "boosts"
+    },
+    {
+      "value": "Key",
+      "slug": "key",
+      "label": "Keys",
+      "icon": "key"
+    },
+    {
+      "value": "Salvage",
+      "slug": "salvage",
+      "label": "Salvage",
+      "icon": "salvage"
+    },
+    {
+      "value": "Schema",
+      "slug": "schema",
+      "label": "Schemas",
+      "icon": "schema"
+    },
+    {
+      "value": "Trinket",
+      "slug": "trinket",
+      "label": "Trinkets",
+      "icon": "trinket"
+    },
+    {
+      "value": "Valuable",
+      "slug": "valuable",
+      "label": "Valuables",
+      "icon": "valuable"
+    }
+  ],
+  "type": "backpack",
+  "sections": [
+    {
+      "name": "",
+      "items": [
+        {
+          "hash": "4AAA0B20",
+          "name": "8XS Ammo Pack",
+          "slug": "8xs-ammo-pack",
+          "rarity": "Enhanced",
+          "size": {
+            "width": 2,
+            "height": 2
+          },
+          "card": {
+            "rarity": "Enhanced",
+            "type": "backpack",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Backpack",
+            "price": 100,
+            "image": "/_app/immutable/assets/65a91ec5f6eb2eb1.QOBZN9-I.webp",
+            "name": "8XS Ammo Pack",
+            "description": [
+              {
+                "kind": "text",
+                "text": "+8 Slots",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "br"
+              },
+              {
+                "kind": "text",
+                "text": "+",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "text",
+                "text": " Stowed ballistic weapons slowly reload their magazine from your inventory. Stowed volt weapons slowly recharge their current battery.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": [
+              {
+                "id": "4AAA0B20",
+                "rules": [
+                  {
+                    "id": "80AA1931.1",
+                    "passive": false,
+                    "meta": [
+                      "Every 2s"
+                    ],
+                    "effects": [
+                      {
+                        "label": "Reload",
+                        "amount": "5%"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "F17990EF",
+          "name": "8XS Base Pack",
+          "slug": "8xs-base-pack",
+          "rarity": "Enhanced",
+          "size": {
+            "width": 2,
+            "height": 2
+          },
+          "card": {
+            "rarity": "Enhanced",
+            "type": "backpack",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Backpack",
+            "price": 100,
+            "image": "/_app/immutable/assets/8b656e49c09b8701.DCn0jBbP.webp",
+            "name": "8XS Base Pack",
+            "description": [
+              {
+                "kind": "text",
+                "text": "+8 Slots",
+                "color": "#c0fe04"
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": [],
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "7ADCE40B",
+          "name": "8XS Med Pack",
+          "slug": "8xs-med-pack",
+          "rarity": "Enhanced",
+          "size": {
+            "width": 2,
+            "height": 2
+          },
+          "card": {
+            "rarity": "Enhanced",
+            "type": "backpack",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Backpack",
+            "price": 100,
+            "image": "/_app/immutable/assets/788518b7542cc59e.CB1sxnFO.webp",
+            "name": "8XS Med Pack",
+            "description": [
+              {
+                "kind": "text",
+                "text": "+8 Slots",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "br"
+              },
+              {
+                "kind": "text",
+                "text": "+",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "text",
+                "text": " Slightly faster health and shield consumable usage.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": [
+              {
+                "id": "7ADCE40B",
+                "rules": [
+                  {
+                    "id": "80AA1990.1_apply_hopon",
+                    "passive": false,
+                    "meta": [],
+                    "effects": [
+                      {
+                        "label": "Consumable Use Time",
+                        "amount": "-5%",
+                        "polarity": "up"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "8B90A55E",
+          "name": "8XS Sneak Pack",
+          "slug": "8xs-sneak-pack",
+          "rarity": "Enhanced",
+          "size": {
+            "width": 2,
+            "height": 2
+          },
+          "card": {
+            "rarity": "Enhanced",
+            "type": "backpack",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Backpack",
+            "price": 100,
+            "image": "/_app/immutable/assets/f8e568bc558aa88d.COCxgIJR.webp",
+            "name": "8XS Sneak Pack",
+            "description": [
+              {
+                "kind": "text",
+                "text": "+8 Slots",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "br"
+              },
+              {
+                "kind": "text",
+                "text": "+",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "text",
+                "text": " Gain the effects of Signal Jammer after crouching for a long duration.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": [
+              {
+                "id": "8B90A55E",
+                "rules": [
+                  {
+                    "id": "survivability.1",
+                    "passive": false,
+                    "meta": [],
+                    "effects": [
+                      {
+                        "label": "Delay",
+                        "amount": "7s"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "4BAA0C9D",
+          "name": "16XS Ammo Pack",
+          "slug": "16xs-ammo-pack",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 2
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "backpack",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Backpack",
+            "price": 550,
+            "image": "/_app/immutable/assets/78c05a6e920ce7e4.CBZrV8sH.webp",
+            "name": "16XS Ammo Pack",
+            "description": [
+              {
+                "kind": "text",
+                "text": "+16 Slots",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "br"
+              },
+              {
+                "kind": "text",
+                "text": "+",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "text",
+                "text": " Stowed ballistic weapons reload their magazine from your inventory over a moderate time. Stowed volt weapons recharge their current battery at a moderate rate.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": [
+              {
+                "id": "4BAA0C9D",
+                "rules": [
+                  {
+                    "id": "80AA172A.1",
+                    "passive": false,
+                    "meta": [
+                      "Every 1.5s"
+                    ],
+                    "effects": [
+                      {
+                        "label": "Reload",
+                        "amount": "5%"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "F0798F72",
+          "name": "16XS Base Pack",
+          "slug": "16xs-base-pack",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 2
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "backpack",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Backpack",
+            "price": 550,
+            "image": "/_app/immutable/assets/c442e931f01af533.BfaJ0tdJ.webp",
+            "name": "16XS Base Pack",
+            "description": [
+              {
+                "kind": "text",
+                "text": "+16 Slots",
+                "color": "#c0fe04"
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": [],
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "79DCE296",
+          "name": "16XS Med Pack",
+          "slug": "16xs-med-pack",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 2
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "backpack",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Backpack",
+            "price": 550,
+            "image": "/_app/immutable/assets/74b637f445795ef7.CbPAQeJT.webp",
+            "name": "16XS Med Pack",
+            "description": [
+              {
+                "kind": "text",
+                "text": "+16 Slots",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "br"
+              },
+              {
+                "kind": "text",
+                "text": "+",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "text",
+                "text": " Moderately faster health and shield consumable usage.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": [
+              {
+                "id": "79DCE296",
+                "rules": [
+                  {
+                    "id": "80AA1705.1_apply_hopon",
+                    "passive": false,
+                    "meta": [],
+                    "effects": [
+                      {
+                        "label": "Consumable Use Time",
+                        "amount": "-15%",
+                        "polarity": "up"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "8C90A6CF",
+          "name": "16XS Sneak Pack",
+          "slug": "16xs-sneak-pack",
+          "rarity": "Deluxe",
+          "size": {
+            "width": 2,
+            "height": 2
+          },
+          "card": {
+            "rarity": "Deluxe",
+            "type": "backpack",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Backpack",
+            "price": 550,
+            "image": "/_app/immutable/assets/16cf2e439bdd896d.u7-f_bv5.webp",
+            "name": "16XS Sneak Pack",
+            "description": [
+              {
+                "kind": "text",
+                "text": "+16 Slots",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "br"
+              },
+              {
+                "kind": "text",
+                "text": "+",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "text",
+                "text": " Gain the effects of Signal Jammer after crouching for a moderate duration.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": [
+              {
+                "id": "8C90A6CF",
+                "rules": [
+                  {
+                    "id": "survivability.1",
+                    "passive": false,
+                    "meta": [],
+                    "effects": [
+                      {
+                        "label": "Delay",
+                        "amount": "5s"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "4CAA0E0A",
+          "name": "24XS Ammo Pack",
+          "slug": "24xs-ammo-pack",
+          "rarity": "Superior",
+          "size": {
+            "width": 2,
+            "height": 2
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "backpack",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Backpack",
+            "price": 1650,
+            "image": "/_app/immutable/assets/e68b4a7b0f6ee0fa.PWODowbZ.webp",
+            "name": "24XS Ammo Pack",
+            "description": [
+              {
+                "kind": "text",
+                "text": "+24 Slots",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "br"
+              },
+              {
+                "kind": "text",
+                "text": "+",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "text",
+                "text": " Stowed ballistic weapons quickly reload their magazine from your inventory. Stowed volt weapons quickly recharge their current battery.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": [
+              {
+                "id": "4CAA0E0A",
+                "rules": [
+                  {
+                    "id": "80AA1B69.1",
+                    "passive": false,
+                    "meta": [
+                      "Every 1s"
+                    ],
+                    "effects": [
+                      {
+                        "label": "Reload",
+                        "amount": "5%"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "F37993C9",
+          "name": "24XS Base Pack",
+          "slug": "24xs-base-pack",
+          "rarity": "Superior",
+          "size": {
+            "width": 2,
+            "height": 2
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "backpack",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Backpack",
+            "price": 1650,
+            "image": "/_app/immutable/assets/9e4ca4117f5d331f.B8o32d_n.webp",
+            "name": "24XS Base Pack",
+            "description": [
+              {
+                "kind": "text",
+                "text": "+24 Slots",
+                "color": "#c0fe04"
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": [],
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "7CDCE76D",
+          "name": "24XS Med Pack",
+          "slug": "24xs-med-pack",
+          "rarity": "Superior",
+          "size": {
+            "width": 2,
+            "height": 2
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "backpack",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Backpack",
+            "price": 1650,
+            "image": "/_app/immutable/assets/d01c93c8a0648d2a.CW6rP5Rh.webp",
+            "name": "24XS Med Pack",
+            "description": [
+              {
+                "kind": "text",
+                "text": "+24 Slots",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "br"
+              },
+              {
+                "kind": "text",
+                "text": "+",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "text",
+                "text": " Significantly faster health and shield consumable usage.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": [
+              {
+                "id": "7CDCE76D",
+                "rules": [
+                  {
+                    "id": "80AA159E.1_apply_hopon",
+                    "passive": false,
+                    "meta": [],
+                    "effects": [
+                      {
+                        "label": "Consumable Use Time",
+                        "amount": "-25%",
+                        "polarity": "up"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "8990A274",
+          "name": "24XS Sneak Pack",
+          "slug": "24xs-sneak-pack",
+          "rarity": "Superior",
+          "size": {
+            "width": 2,
+            "height": 2
+          },
+          "card": {
+            "rarity": "Superior",
+            "type": "backpack",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Backpack",
+            "price": 1650,
+            "image": "/_app/immutable/assets/51934a70ffed8e1a.CaYa8Vzs.webp",
+            "name": "24XS Sneak Pack",
+            "description": [
+              {
+                "kind": "text",
+                "text": "+24 Slots",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "br"
+              },
+              {
+                "kind": "text",
+                "text": "+",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "text",
+                "text": " Gain the effects of Signal Jammer after crouching for a short duration.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": [
+              {
+                "id": "8990A274",
+                "rules": [
+                  {
+                    "id": "survivability.1",
+                    "passive": false,
+                    "meta": [],
+                    "effects": [
+                      {
+                        "label": "Delay",
+                        "amount": "3s"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "EA74237D",
+          "name": "24XS Ammo Pack+",
+          "slug": "24xs-ammo-pack-plus",
+          "rarity": "Prestige",
+          "size": {
+            "width": 2,
+            "height": 2
+          },
+          "card": {
+            "rarity": "Prestige",
+            "type": "backpack",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Backpack",
+            "price": 5000,
+            "image": "/_app/immutable/assets/ba7dd6c7fd4cb379.08bOlqu-.webp",
+            "name": "24XS Ammo Pack+",
+            "description": [
+              {
+                "kind": "text",
+                "text": "+24 Slots",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "br"
+              },
+              {
+                "kind": "text",
+                "text": "+",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "text",
+                "text": " Stowed weapon automatically reloads 10% of its magazine every second.",
+                "color": null
+              },
+              {
+                "kind": "br"
+              },
+              {
+                "kind": "text",
+                "text": "+",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "text",
+                "text": " Generate ammo after eliminating a target.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": [
+              {
+                "id": "EA74237D",
+                "rules": [
+                  {
+                    "id": "80AA18D0.1",
+                    "passive": false,
+                    "meta": [
+                      "Every 1s"
+                    ],
+                    "effects": [
+                      {
+                        "label": "Reload",
+                        "amount": "5%"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "67CC7158",
+          "name": "24XS Med Pack+",
+          "slug": "24xs-med-pack-plus",
+          "rarity": "Prestige",
+          "size": {
+            "width": 2,
+            "height": 2
+          },
+          "card": {
+            "rarity": "Prestige",
+            "type": "backpack",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Backpack",
+            "price": 5000,
+            "image": "/_app/immutable/assets/d8ad19a1e616964a.CClE4G1Y.webp",
+            "name": "24XS Med Pack+",
+            "description": [
+              {
+                "kind": "text",
+                "text": "+24 Slots",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "br"
+              },
+              {
+                "kind": "text",
+                "text": "+",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "text",
+                "text": " Significantly faster health and shield consumable usage.",
+                "color": null
+              },
+              {
+                "kind": "br"
+              },
+              {
+                "kind": "text",
+                "text": "+",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "text",
+                "text": " Health consumables also recharge portion of shields.",
+                "color": null
+              },
+              {
+                "kind": "br"
+              },
+              {
+                "kind": "text",
+                "text": "+",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "text",
+                "text": " Shield consumables also restore portion of health.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": [
+              {
+                "id": "67CC7158",
+                "rules": [
+                  {
+                    "id": "80AA1759.1_apply_hopon",
+                    "passive": false,
+                    "meta": [],
+                    "effects": [
+                      {
+                        "label": "Consumable Use Time",
+                        "amount": "-25%",
+                        "polarity": "up"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "patch_kit.1",
+                    "passive": false,
+                    "meta": [
+                      "Use Inferior Patch Kit"
+                    ],
+                    "effects": [
+                      {
+                        "label": "Shield Recharge",
+                        "amount": "10"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "patch_kit.2",
+                    "passive": false,
+                    "meta": [
+                      "Use Patch Kit"
+                    ],
+                    "effects": [
+                      {
+                        "label": "Shield Recharge",
+                        "amount": "15"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "patch_kit.3",
+                    "passive": false,
+                    "meta": [
+                      "Use Advanced Patch Kit"
+                    ],
+                    "effects": [
+                      {
+                        "label": "Shield Recharge",
+                        "amount": "20"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "patch_kit.4",
+                    "passive": false,
+                    "meta": [
+                      "Use Inferior Shield Charge"
+                    ],
+                    "effects": [
+                      {
+                        "label": "Heal",
+                        "amount": "15"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "patch_kit.5",
+                    "passive": false,
+                    "meta": [
+                      "Use Shield Charge"
+                    ],
+                    "effects": [
+                      {
+                        "label": "Heal",
+                        "amount": "25"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "patch_kit.6",
+                    "passive": false,
+                    "meta": [
+                      "Use Advanced Shield Charge"
+                    ],
+                    "effects": [
+                      {
+                        "label": "Heal",
+                        "amount": "35"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        },
+        {
+          "hash": "D5464F88",
+          "name": "24XS Sneak Pack+",
+          "slug": "24xs-sneak-pack-plus",
+          "rarity": "Prestige",
+          "size": {
+            "width": 2,
+            "height": 2
+          },
+          "card": {
+            "rarity": "Prestige",
+            "type": "backpack",
+            "factionIcon": null,
+            "implantIcon": null,
+            "typeText": "Backpack",
+            "price": 5000,
+            "image": "/_app/immutable/assets/ef61bf64ea83f3e4.Da-ob1-p.webp",
+            "name": "24XS Sneak Pack+",
+            "description": [
+              {
+                "kind": "text",
+                "text": "+24 Slots",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "br"
+              },
+              {
+                "kind": "text",
+                "text": "+",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "text",
+                "text": " ",
+                "color": null
+              },
+              {
+                "kind": "text",
+                "text": "Invisibility",
+                "color": "#3c85ff"
+              },
+              {
+                "kind": "text",
+                "text": " when opening a container.",
+                "color": null
+              },
+              {
+                "kind": "br"
+              },
+              {
+                "kind": "text",
+                "text": "+",
+                "color": "#c0fe04"
+              },
+              {
+                "kind": "text",
+                "text": " Gain the effects of Signal Jammer after crouching for a short duration.",
+                "color": null
+              }
+            ],
+            "traitName": null,
+            "traitDescription": null,
+            "ratings": null,
+            "compatibleWeapons": [],
+            "stats": null,
+            "perks": [
+              {
+                "id": "D5464F88",
+                "rules": [
+                  {
+                    "id": "survivability.1",
+                    "passive": false,
+                    "meta": [],
+                    "effects": [
+                      {
+                        "label": "Delay",
+                        "amount": "3s"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "weapon": null,
+            "sources": null,
+            "uses": null
+          },
+          "unlocks": null
+        }
+      ]
+    }
+  ]
+}

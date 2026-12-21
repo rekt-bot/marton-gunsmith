@@ -1,0 +1,573 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "5FB0FB5A",
+      "slug": "chaos-theory",
+      "name": "Chaos Theory",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 621,
+        "image": "/_app/immutable/assets/bushwhack.DIe-V3JI.webp",
+        "name": "Chaos Theory",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Dealing a small amount of sustained damage causes hostiles to "
+          },
+          {
+            "kind": "text",
+            "text": "drop random ammo",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": "."
+          }
+        ],
+        "traitName": "Scrapyard",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Eliminating hostiles with this weapon has a chance to drop "
+          },
+          {
+            "kind": "text",
+            "text": "inferior items",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " or "
+          },
+          {
+            "kind": "text",
+            "text": "standard materials",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": "."
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "event",
+              "triggers": [
+                {
+                  "counter": {
+                    "cap": 100,
+                    "events": [
+                      {
+                        "event": "damage_dealt",
+                        "remembered_seconds": 5,
+                        "text": "Hit · remembered for 5 s · 1 point",
+                        "weight": 1
+                      }
+                    ],
+                    "fires_at": 6
+                  },
+                  "event": "counter",
+                  "text": "Count points, fires at 6 (cap 100)"
+                }
+              ]
+            },
+            "id": "live_enemy_targets.object_filters.tft.4",
+            "label": "t4 sequence spawner",
+            "layers": [
+              {
+                "name": "t4_sequence_spawner",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA178F",
+            "perk": "live_enemy_targets.object_filters.tft",
+            "state": "4",
+            "weapon_ids": [
+              "AFE6ED2C",
+              "D96E0003",
+              "36AA52B8",
+              "B29BAD62",
+              "D96E0000",
+              "A08DD0B1",
+              "EA9F475F",
+              "C33FDB60",
+              "6F95AD10",
+              "6F95AD13",
+              "B29BAD61",
+              "895E544F",
+              "09C7930E",
+              "8A399235"
+            ],
+            "weapons": [
+              "ARES RG",
+              "BRRT SMG",
+              "Bully SMG",
+              "Conquest LMG",
+              "Copperhead RF",
+              "Demolition HMG",
+              "Impact H-AR",
+              "KKV-9SD",
+              "M77 Assault Rifle",
+              "Overrun AR",
+              "Retaliator LMG",
+              "V00 ZEUS RG",
+              "V22 Volt Thrower",
+              "V75 SCAR"
+            ]
+          },
+          {
+            "activation": {
+              "kind": "event",
+              "triggers": [
+                {
+                  "chance": 0.1,
+                  "event": "elimination",
+                  "text": "Eliminate any hostile · 10% chance",
+                  "victims": [
+                    "runner",
+                    "uesc_base",
+                    "uesc_elite",
+                    "uesc_miniboss",
+                    "uesc_boss"
+                  ]
+                }
+              ]
+            },
+            "id": "kills_drop_materials.2_reward",
+            "label": "kills drop materials",
+            "layers": [
+              {
+                "name": "kills_drop_materials",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA17E6",
+            "perk": "kills_drop_materials",
+            "state": "2 reward"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Magazine",
+    "mods": [],
+    "locked": {
+      "hash": "6AC27FE5",
+      "slug": "mega-belt-s",
+      "name": "Mega Belt",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_mag",
+        "typeText": "Belt-Fed Magazine Mod",
+        "price": 701,
+        "image": "/_app/immutable/assets/mega-belt-s.B_v5MDP5.webp",
+        "name": "Mega Belt",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Massively increases magazine size."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Magazine",
+            "value": 80
+          }
+        ],
+        "compatibleWeapons": [
+          "Conquest LMG",
+          "Demolition HMG",
+          "Retaliator LMG"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Magazine",
+          "rating_id": 18,
+          "value": 80
+        }
+      ],
+      "changes": [
+        {
+          "name": "Magazine",
+          "before": 20,
+          "after": 80,
+          "delta": 60,
+          "rating": {
+            "base": 10,
+            "modified": 90
+          }
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Optic",
+    "mods": [],
+    "locked": {
+      "hash": "29B6E7A4",
+      "slug": "rangefinder-optic-1-3x-iii-s",
+      "name": "Rangefinder Optic 1.3x III",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_optic",
+        "typeText": "LMG Optic Mod",
+        "price": 621,
+        "image": "/_app/immutable/assets/rangefinder-optic-1-3x-iii-s.DBRDQmb4.webp",
+        "name": "Rangefinder Optic 1.3x III",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Slightly increases zoom and greatly increases ADS accuracy, range, and accuracy while moving."
+          }
+        ],
+        "traitName": "Rangefinder",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Uses laser pulses to measure distance to the target."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Zoom",
+            "value": 15
+          },
+          {
+            "name": "Range",
+            "value": 40
+          },
+          {
+            "name": "Moving Accuracy",
+            "value": 40
+          },
+          {
+            "name": "ADS Spread",
+            "value": 40
+          }
+        ],
+        "compatibleWeapons": [
+          "Conquest LMG",
+          "Demolition HMG",
+          "Retaliator LMG"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Zoom",
+          "rating_id": 13,
+          "value": 15
+        },
+        {
+          "name": "Range",
+          "rating_id": 16,
+          "value": 40
+        },
+        {
+          "name": "ADS Spread",
+          "rating_id": 66,
+          "value": 40
+        },
+        {
+          "name": "Moving Accuracy",
+          "rating_id": 65,
+          "value": 40
+        }
+      ],
+      "changes": [
+        {
+          "name": "Zoom",
+          "before": 1.25,
+          "after": 1.5,
+          "delta": 0.25,
+          "rating": {
+            "base": 0,
+            "modified": 15
+          }
+        },
+        {
+          "name": "ADS Spread",
+          "before": 1.1620857,
+          "after": 1.1010811,
+          "delta": -0.061004599999999964,
+          "rating": {
+            "base": 10,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Range",
+          "before": 65,
+          "after": 105,
+          "delta": 40,
+          "rating": {
+            "base": 10,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Damage Falloff End",
+          "before": 115,
+          "after": 155,
+          "delta": 40,
+          "rating": {
+            "base": 10,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Moving Inaccuracy",
+          "before": 20.454544,
+          "after": 15.000001,
+          "delta": -5.454542999999999,
+          "rating": {
+            "base": 10,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 63.776672,
+          "after": 65.01308,
+          "delta": 1.2364080000000044
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Shield",
+    "mods": [],
+    "locked": {
+      "hash": "9652EBA5",
+      "slug": "control-shield-s",
+      "name": "Control Shield",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_shield",
+        "typeText": "Shield Mod",
+        "price": 621,
+        "image": "/_app/immutable/assets/control-shield-s.C4EeyS50.webp",
+        "name": "Control Shield",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Greatly increases stability."
+          }
+        ],
+        "traitName": "Assault Shield",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "[Key] Press: Activate an "
+          },
+          {
+            "kind": "text",
+            "text": "energy shield",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " that absorbs incoming damage."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Stability",
+            "value": 90
+          }
+        ],
+        "compatibleWeapons": [
+          "Conquest LMG",
+          "Demolition HMG",
+          "Retaliator LMG"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Stability",
+          "rating_id": 15,
+          "value": 90
+        }
+      ],
+      "changes": [
+        {
+          "name": "Recoil",
+          "before": 57.7,
+          "after": 25.8,
+          "delta": -31.900000000000002,
+          "rating": {
+            "base": 10,
+            "modified": 100
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 30.852009,
+          "after": 37.23201,
+          "delta": 6.380001000000004
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "event"
+            },
+            "id": "gun_shield.3",
+            "label": "slot 8",
+            "layers": [
+              {
+                "name": "slot 8",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1583",
+            "perk": "gun_shield",
+            "state": "3"
+          },
+          {
+            "activation": {
+              "kind": "condition",
+              "triggers": [
+                {
+                  "conditions": [
+                    "of_our_ancestors 0.001 to 1"
+                  ],
+                  "event": "while",
+                  "text": "While · if of_our_ancestors 0.001 to 1"
+                }
+              ]
+            },
+            "id": "gun_shield.7",
+            "label": "gun shield player hopon",
+            "layers": [
+              {
+                "name": "gun_shield_player_hopon",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1583",
+            "perk": "gun_shield",
+            "state": "7"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {
+          "gun_shield_ready": 0,
+          "gunshield_warmup": 1
+        }
+      }
+    }
+  },
+  {
+    "name": "Unique",
+    "mods": [],
+    "locked": {
+      "hash": "C66D2FC7",
+      "slug": "unique-mod-3d-printer-std",
+      "name": "Unique Mod (3D Printer)",
+      "rarity": "Standard",
+      "card": {
+        "rarity": "Standard",
+        "type": "mod_unique",
+        "typeText": "Unique Mod",
+        "price": 20,
+        "name": "Unique Mod (3D Printer)",
+        "ratings": [
+          {
+            "name": "Reload",
+            "value": 40
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Reload",
+          "rating_id": 19,
+          "value": 40
+        }
+      ],
+      "changes": [
+        {
+          "name": "Reload Time",
+          "before": 5.458,
+          "after": 4.41,
+          "delta": -1.048,
+          "rating": {
+            "base": 10,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 30.852009,
+          "after": 33.31789,
+          "delta": 2.4658809999999995
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

@@ -1,0 +1,579 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "E1BF79EC",
+      "slug": "stack-overflow",
+      "name": "Stack Overflow",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 621,
+        "image": "/_app/immutable/assets/bushwhack.DIe-V3JI.webp",
+        "name": "Stack Overflow",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Reloading this weapon when the magazine is empty "
+          },
+          {
+            "kind": "text",
+            "text": "overflows the magazine",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " by a massive amount."
+          },
+          {
+            "kind": "br"
+          },
+          {
+            "kind": "br"
+          },
+          {
+            "kind": "text",
+            "text": "Ballistic weapons overflow from reserves. Volt weapons generate a smaller portion of overflow."
+          }
+        ],
+        "traitName": "Universal Chip Mod",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Chip mods can be installed onto any weapon."
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [
+        {
+          "id": "E1BF79EC",
+          "rules": [
+            {
+              "id": "overflow_on_empty_reload.5",
+              "passive": false,
+              "meta": [],
+              "effects": [
+                {
+                  "label": "Ballistic Reload",
+                  "amount": "50%"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "event",
+              "triggers": [
+                {
+                  "event": "reload",
+                  "text": "Reload · shotgun and ammo_mips and #2E6581A6 · not ammo_battery, ammo_fusion",
+                  "with": [
+                    "shotgun and ammo_mips and #2E6581A6",
+                    "not ammo_battery, ammo_fusion"
+                  ]
+                }
+              ]
+            },
+            "id": "overflow_on_empty_reload.5",
+            "label": "reserves",
+            "layers": [
+              {
+                "name": "reserves",
+                "strength": {
+                  "kind": "full"
+                },
+                "stat_effects": [
+                  {
+                    "stat": "Magazine",
+                    "op": "multiply",
+                    "factor": 1.5
+                  }
+                ]
+              }
+            ],
+            "machine": "80AA1874",
+            "perk": "overflow_on_empty_reload",
+            "state": "5",
+            "weapon_ids": [
+              "5012EBFC"
+            ],
+            "weapons": [
+              "WSTR Combat Shotgun"
+            ]
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Grip",
+    "mods": [],
+    "locked": {
+      "hash": "7290744A",
+      "slug": "snapshot-grip-s",
+      "name": "Snapshot Grip",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_grip",
+        "typeText": "Shotgun Grip Mod",
+        "price": 540,
+        "image": "/_app/immutable/assets/snapshot-grip-s.Br_a8kz0.webp",
+        "name": "Snapshot Grip",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Greatly increases accuracy while moving and ADS speed."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "ADS Speed",
+            "value": 70
+          },
+          {
+            "name": "Moving Accuracy",
+            "value": 60
+          }
+        ],
+        "compatibleWeapons": [
+          "Misriah 2442",
+          "V85 Circuit Breaker",
+          "WSTR Combat Shotgun"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": 70
+        },
+        {
+          "name": "Moving Accuracy",
+          "rating_id": 65,
+          "value": 60
+        }
+      ],
+      "changes": [
+        {
+          "name": "ADS Time",
+          "before": 0.42499998,
+          "after": 0.25,
+          "delta": -0.17499998,
+          "rating": {
+            "base": 10,
+            "modified": 80
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 49.4902,
+          "after": 51.156868,
+          "delta": 1.6666680000000014
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Barrel",
+    "mods": [],
+    "locked": {
+      "hash": "E2EEB2CC",
+      "slug": "mips-slug-converter-p",
+      "name": "MIPS Slug Converter",
+      "rarity": "Prestige",
+      "card": {
+        "rarity": "Prestige",
+        "type": "mod_barrel",
+        "typeText": "Underbarrel Mod",
+        "price": 1620,
+        "image": "/_app/immutable/assets/mips-slug-converter-p.BHOuznim.webp",
+        "name": "MIPS Slug Converter",
+        "description": [
+          {
+            "kind": "text",
+            "text": "A custom-made mod for the WSTR Combat Shotgun. Increases rate of fire, stability, aim assist, range, and reduces pellet spread."
+          }
+        ],
+        "traitName": "MIPS Slug Converter",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "[Key] Press: Convert shells to a high-powered "
+          },
+          {
+            "kind": "text",
+            "text": "slug projectile",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": "."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Rate of Fire",
+            "value": 40
+          },
+          {
+            "name": "Stability",
+            "value": 20
+          },
+          {
+            "name": "Range",
+            "value": 30
+          },
+          {
+            "name": "Accuracy",
+            "value": 30
+          },
+          {
+            "name": "Aim Assist",
+            "value": 30
+          }
+        ],
+        "compatibleWeapons": [
+          "WSTR Combat Shotgun"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Rate of Fire",
+          "rating_id": 11,
+          "value": 40
+        },
+        {
+          "name": "Stability",
+          "rating_id": 15,
+          "value": 20
+        },
+        {
+          "name": "Range",
+          "rating_id": 16,
+          "value": 30
+        },
+        {
+          "name": "Accuracy",
+          "rating_id": 17,
+          "value": 30
+        },
+        {
+          "name": "Aim Assist",
+          "rating_id": 25,
+          "value": 30
+        }
+      ],
+      "changes": [
+        {
+          "name": "Rate of Fire",
+          "before": 193.62,
+          "after": 250.26,
+          "delta": 56.639999999999986,
+          "rating": {
+            "base": 20,
+            "modified": 60
+          }
+        },
+        {
+          "name": "Spread Angle",
+          "before": 6.3125997,
+          "after": 5.1684,
+          "delta": -1.1441996999999997,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Recoil",
+          "before": 50.5,
+          "after": 41.500004,
+          "delta": -8.999996000000003,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Range",
+          "before": 3.4,
+          "after": 4.2,
+          "delta": 0.8000000000000003,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Damage Falloff End",
+          "before": 8.6,
+          "after": 10.4,
+          "delta": 1.8000000000000007,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Aim Assist",
+          "before": 2.700199,
+          "after": 5.8004274,
+          "delta": 3.1002284,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 49.4902,
+          "after": 51.290195,
+          "delta": 1.7999949999999956
+        }
+      ],
+      "perks": [
+        {
+          "id": "E2EEB2CC",
+          "rules": [
+            {
+              "id": "slug_round.pattern.tft.1_active",
+              "passive": false,
+              "meta": [],
+              "effects": [
+                {
+                  "label": "Precision",
+                  "amount": "+30",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Muzzle Velocity",
+                  "amount": "+80",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Aim Assist",
+                  "amount": "-40",
+                  "polarity": "down"
+                },
+                {
+                  "label": "Range",
+                  "amount": "+80",
+                  "polarity": "up"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "toggle",
+              "triggers": [
+                {
+                  "event": "reload",
+                  "text": "Reload"
+                }
+              ]
+            },
+            "fires_round": "80AA306E",
+            "id": "slug_round.pattern.tft.1_active",
+            "label": "brksg gold slug hopon",
+            "layers": [
+              {
+                "name": "brksg_gold_slug_hopon",
+                "ratings": {
+                  "14": 30,
+                  "16": 80,
+                  "25": -40,
+                  "27": 80
+                },
+                "strength": {
+                  "kind": "full"
+                }
+              },
+              {
+                "strength": {
+                  "kind": "full"
+                }
+              },
+              {
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA17B2",
+            "perk": "slug_round.pattern.tft",
+            "state": "1 active"
+          }
+        ],
+        "controls": [
+          {
+            "id": "E2EEB2CC:slug_round.pattern.tft.1_active",
+            "kind": "condition",
+            "label": "MIPS Slug Converter",
+            "state_id": "slug_round.pattern.tft.1_active"
+          }
+        ],
+        "rounds": [
+          {
+            "damage_scale": [
+              0,
+              10
+            ],
+            "direct": [
+              {
+                "labels": [],
+                "max": 200,
+                "min": 200
+              }
+            ],
+            "id": "80AA306E",
+            "name": "slug_round"
+          }
+        ],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Unique",
+    "mods": [],
+    "locked": {
+      "hash": "BB04E0F6",
+      "slug": "unique-mod-magic-bullet-p",
+      "name": "Unique Mod (Magic Bullet)",
+      "rarity": "Prestige",
+      "card": {
+        "rarity": "Prestige",
+        "type": "mod_unique",
+        "typeText": "Unique Mod",
+        "price": 1620,
+        "name": "Unique Mod (Magic Bullet)",
+        "ratings": [
+          {
+            "name": "Reload",
+            "value": 10
+          },
+          {
+            "name": "Weight Reduction",
+            "value": 10
+          },
+          {
+            "name": "ADS Speed",
+            "value": 20
+          },
+          {
+            "name": "Handling",
+            "value": 30
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Reload",
+          "rating_id": 19,
+          "value": 10
+        },
+        {
+          "name": "Weight Reduction",
+          "rating_id": 21,
+          "value": 10
+        },
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": 20
+        },
+        {
+          "name": "Handling",
+          "rating_id": 23,
+          "value": 30
+        }
+      ],
+      "changes": [
+        {
+          "name": "Reload Time",
+          "before": 2.645,
+          "after": 2.517,
+          "delta": -0.1280000000000001,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Equip Time",
+          "before": 0.9,
+          "after": 0.76,
+          "delta": -0.14,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "ADS Time",
+          "before": 0.42499998,
+          "after": 0.375,
+          "delta": -0.04999998,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Weight",
+          "before": 36,
+          "after": 34,
+          "delta": -2,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 49.4902,
+          "after": 52.323116,
+          "delta": 2.8329159999999973
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

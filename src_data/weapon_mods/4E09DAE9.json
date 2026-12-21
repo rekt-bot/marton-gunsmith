@@ -1,0 +1,727 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "E69BD81A",
+      "slug": "trigger-discipline",
+      "name": "Trigger Discipline",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 207,
+        "image": "/_app/immutable/assets/hurricane.B5Vj4x3Q.webp",
+        "name": "Trigger Discipline",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Grants a significant amount of "
+          },
+          {
+            "kind": "text",
+            "text": "increased accuracy",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " for the first few rounds of a trigger pull."
+          }
+        ],
+        "traitName": "Universal Chip Mod",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Chip mods can be installed onto any weapon."
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [
+        {
+          "id": "E69BD81A",
+          "rules": [
+            {
+              "id": "tap_fire.0+tap_fire.2",
+              "passive": false,
+              "meta": [],
+              "effects": [
+                {
+                  "label": "Accuracy",
+                  "amount": "+40",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Hipfire Spread",
+                  "amount": "-50%",
+                  "polarity": "up"
+                },
+                {
+                  "label": "ADS Spread",
+                  "amount": "+40",
+                  "polarity": "up"
+                },
+                {
+                  "label": "ADS Spread",
+                  "amount": "-50%",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Moving Accuracy",
+                  "amount": "+40",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Spread Angle",
+                  "amount": "-10%",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Aim Assist",
+                  "amount": "+20",
+                  "polarity": "up"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "default",
+              "until": [
+                {
+                  "event": "unequip",
+                  "text": "Unequip"
+                },
+                {
+                  "conditions": [
+                    "weapon_firing 1 to 1"
+                  ],
+                  "event": "while",
+                  "text": "While · if weapon_firing 1 to 1"
+                }
+              ]
+            },
+            "id": "tap_fire.0",
+            "label": "trigger servo t4",
+            "layers": [
+              {
+                "name": "trigger_servo_t4",
+                "ratings": {
+                  "17": 40,
+                  "25": 20,
+                  "65": 40,
+                  "66": 40
+                },
+                "stat_effects": [
+                  {
+                    "applies_to_card": true,
+                    "factor": 0.9,
+                    "op": "multiply",
+                    "stat": "Spread Angle"
+                  },
+                  {
+                    "applies_to_card": true,
+                    "factor": 0.5,
+                    "op": "multiply",
+                    "share": 0.5,
+                    "stat": "Hipfire Spread"
+                  },
+                  {
+                    "applies_to_card": true,
+                    "factor": 0.5,
+                    "op": "multiply",
+                    "share": 0.5,
+                    "stat": "ADS Spread"
+                  }
+                ],
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA179A",
+            "perk": "tap_fire",
+            "state": "0"
+          },
+          {
+            "activation": {
+              "kind": "condition",
+              "triggers": [
+                {
+                  "conditions": [
+                    "weapon_firing 1 to 1"
+                  ],
+                  "event": "while",
+                  "text": "While · if weapon_firing 1 to 1"
+                }
+              ]
+            },
+            "id": "tap_fire.2",
+            "label": "trigger servo t4",
+            "layers": [
+              {
+                "name": "trigger_servo_t4",
+                "ratings": {
+                  "17": 40,
+                  "25": 20,
+                  "65": 40,
+                  "66": 40
+                },
+                "stat_effects": [
+                  {
+                    "applies_to_card": true,
+                    "factor": 0.9,
+                    "op": "multiply",
+                    "stat": "Spread Angle"
+                  },
+                  {
+                    "applies_to_card": true,
+                    "factor": 0.5,
+                    "op": "multiply",
+                    "share": 0.5,
+                    "stat": "Hipfire Spread"
+                  },
+                  {
+                    "applies_to_card": true,
+                    "factor": 0.5,
+                    "op": "multiply",
+                    "share": 0.5,
+                    "stat": "ADS Spread"
+                  }
+                ],
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA179A",
+            "perk": "tap_fire",
+            "state": "2"
+          }
+        ],
+        "controls": [
+          {
+            "id": "E69BD81A:tap_fire.0",
+            "kind": "condition",
+            "label": "Trigger Discipline",
+            "state_id": "tap_fire.0"
+          }
+        ],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Magazine",
+    "mods": [],
+    "locked": {
+      "hash": "79A4D3FB",
+      "slug": "reloader-mag-d",
+      "name": "Reloader Mag",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_mag",
+        "typeText": "Assault Magazine Mod",
+        "price": 207,
+        "image": "/_app/immutable/assets/reloader-mag-d.CzO1erAM.webp",
+        "name": "Reloader Mag",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Increases reload speed and magazine size."
+          }
+        ],
+        "traitName": "Vector Rounds",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "After aiming down sights for a short duration, this weapon's next shot "
+          },
+          {
+            "kind": "text",
+            "text": "reveals",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " nearby structures and hostiles."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Magazine",
+            "value": 30
+          },
+          {
+            "name": "Reload",
+            "value": 50
+          }
+        ],
+        "compatibleWeapons": [
+          "Bully SMG",
+          "Copperhead RF",
+          "Impact H-AR",
+          "M77 Assault Rifle",
+          "Overrun AR"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Magazine",
+          "rating_id": 18,
+          "value": 30
+        },
+        {
+          "name": "Reload",
+          "rating_id": 19,
+          "value": 50
+        }
+      ],
+      "changes": [
+        {
+          "name": "Magazine",
+          "before": 28,
+          "after": 49,
+          "delta": 21,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Reload Time",
+          "before": 2.366,
+          "after": 1.972,
+          "delta": -0.39400000000000013,
+          "rating": {
+            "base": 10,
+            "modified": 60
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 48.484444,
+          "after": 49.411507,
+          "delta": 0.9270629999999969
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "event",
+              "threshold": {
+                "input": {
+                  "name": "#091D1D44"
+                },
+                "op": "<",
+                "value": 1
+              },
+              "triggers": [
+                {
+                  "conditions": [
+                    "#091D1D44 < 1"
+                  ],
+                  "event": "trigger 0x1c",
+                  "text": "trigger 0x1c · if #091D1D44 < 1"
+                }
+              ]
+            },
+            "id": "glow_rounds.3_active",
+            "label": "glow round projectile",
+            "layers": [
+              {
+                "area_radius": 4,
+                "name": "glow_round_projectile",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1726",
+            "perk": "glow_rounds",
+            "state": "3 active"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Grip",
+    "mods": [],
+    "locked": {
+      "hash": "0BD99693",
+      "slug": "combat-grip-d",
+      "name": "Combat Grip",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_grip",
+        "typeText": "Rifle Grip Mod",
+        "price": 180,
+        "image": "/_app/immutable/assets/combat-grip-d.Cgta-UDr.webp",
+        "name": "Combat Grip",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Increases ADS speed and ready speed."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "ADS Speed",
+            "value": 40
+          },
+          {
+            "name": "Handling",
+            "value": 30
+          }
+        ],
+        "compatibleWeapons": [
+          "Impact H-AR",
+          "M77 Assault Rifle",
+          "Overrun AR"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": 40
+        },
+        {
+          "name": "Handling",
+          "rating_id": 23,
+          "value": 30
+        }
+      ],
+      "changes": [
+        {
+          "name": "Equip Time",
+          "before": 0.94,
+          "after": 0.8,
+          "delta": -0.1399999999999999,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "ADS Time",
+          "before": 0.432,
+          "after": 0.281,
+          "delta": -0.15099999999999997,
+          "rating": {
+            "base": 10,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 48.484444,
+          "after": 51.08921,
+          "delta": 2.604765999999998
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Optic",
+    "mods": [],
+    "locked": {
+      "hash": "C3236299",
+      "slug": "twinscope-optic-d",
+      "name": "TwinScope Optic",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_optic",
+        "typeText": "Assault Optic Mod",
+        "price": 207,
+        "image": "/_app/immutable/assets/twinscope-optic-d.j545o1Fq.webp",
+        "name": "TwinScope Optic",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Slightly increases zoom and increases ADS speed and ADS accuracy."
+          }
+        ],
+        "traitName": "Toggle Zoom",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "[Key] Press: "
+          },
+          {
+            "kind": "text",
+            "text": "Toggle zoom",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " level while aimed down sights."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Zoom",
+            "value": 14
+          },
+          {
+            "name": "ADS Speed",
+            "value": 20
+          },
+          {
+            "name": "ADS Spread",
+            "value": 40
+          }
+        ],
+        "compatibleWeapons": [
+          "BRRT SMG",
+          "Bully SMG",
+          "Copperhead RF",
+          "Impact H-AR",
+          "Overrun AR",
+          "V75 SCAR"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Zoom",
+          "rating_id": 13,
+          "value": 14
+        },
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": 20
+        },
+        {
+          "name": "ADS Spread",
+          "rating_id": 66,
+          "value": 40
+        }
+      ],
+      "changes": [
+        {
+          "name": "Zoom",
+          "before": 1.25,
+          "after": 1.4,
+          "delta": 0.1499999999999999,
+          "rating": {
+            "base": 0,
+            "modified": 14
+          }
+        },
+        {
+          "name": "ADS Spread",
+          "before": 0.9420694,
+          "after": 0.8610634,
+          "delta": -0.08100599999999991,
+          "rating": {
+            "base": 10,
+            "modified": 50
+          }
+        },
+        {
+          "name": "ADS Time",
+          "before": 0.432,
+          "after": 0.35,
+          "delta": -0.08200000000000002,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 50.26779,
+          "after": 51.004208,
+          "delta": 0.7364180000000005
+        },
+        {
+          "name": "Handling",
+          "before": 48.484444,
+          "after": 49.2654,
+          "delta": 0.7809559999999962
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "always"
+            },
+            "id": "80AA192A.0_default_state",
+            "label": "0 default state",
+            "layers": [
+              {
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA192A",
+            "perk": "80AA192A",
+            "state": "0 default_state"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Unique",
+    "mods": [],
+    "locked": {
+      "hash": "E4D228D4",
+      "slug": "unique-mod-full-throttle-ar-std",
+      "name": "Unique Mod (Full Throttle AR)",
+      "rarity": "Standard",
+      "card": {
+        "rarity": "Standard",
+        "type": "mod_unique",
+        "typeText": "Unique Mod",
+        "price": 20,
+        "name": "Unique Mod (Full Throttle AR)",
+        "ratings": [
+          {
+            "name": "Stability",
+            "value": 10
+          },
+          {
+            "name": "Accuracy",
+            "value": 10
+          },
+          {
+            "name": "Magazine",
+            "value": 6
+          },
+          {
+            "name": "ADS Speed",
+            "value": 20
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Stability",
+          "rating_id": 15,
+          "value": 10
+        },
+        {
+          "name": "Accuracy",
+          "rating_id": 17,
+          "value": 10
+        },
+        {
+          "name": "Magazine",
+          "rating_id": 18,
+          "value": 6
+        },
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": 20
+        }
+      ],
+      "changes": [
+        {
+          "name": "Magazine",
+          "before": 28,
+          "after": 32.2,
+          "delta": 4.200000000000003,
+          "rating": {
+            "base": 10,
+            "modified": 16
+          }
+        },
+        {
+          "name": "Hipfire Spread",
+          "before": 2.323171,
+          "after": 2.2006621,
+          "delta": -0.1225088999999997,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Recoil",
+          "before": 65.7,
+          "after": 61.4,
+          "delta": -4.300000000000004,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "ADS Time",
+          "before": 0.432,
+          "after": 0.35,
+          "delta": -0.08200000000000002,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 50.26779,
+          "after": 51.142853,
+          "delta": 0.8750630000000044
+        },
+        {
+          "name": "Handling",
+          "before": 48.484444,
+          "after": 50.125397,
+          "delta": 1.640952999999996
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

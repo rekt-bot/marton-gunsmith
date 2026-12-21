@@ -1,0 +1,325 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Bounded";
+  src: url("/_app/immutable/assets/Bounded-500.CW0ZZh_k.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Belgiano Serif";
+  src: url("/_app/immutable/assets/Belgiano%20Serif%202.BTdIhofT.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Iosevka";
+  src: url("/_app/immutable/assets/Iosevka-Extended.DMzbKY6R.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 400;
+  size-adjust: 88%;
+}
+
+@font-face {
+  font-family: "UAV OSD Sans Mono";
+  src: url(data:font/woff2;base64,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)
+    format("woff2");
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: "Iosevka", "Wanted Sans Variable", "Wanted Sans", -apple-system, BlinkMacSystemFont,
+    system-ui, "Segoe UI", sans-serif;
+  --font-serif: "Belgiano Serif", serif;
+  --font-display: "Bounded", "Wanted Sans Variable", "Wanted Sans", sans-serif;
+  --font-uav: "UAV OSD Sans Mono", "Wanted Sans Variable", "Wanted Sans", monospace;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New",
+    monospace;
+
+  --color-bg: #100f14;
+  --color-surface: #1c1b20;
+  --color-surface-dark: #08080a;
+  --color-divider: #3f3f47;
+  --color-fg: #e3e5e4;
+  --color-fg-soft: #c3c6ca;
+  --color-fg-muted: #a3a6af;
+  --color-fg-subtle: #8a8e9b;
+  --color-stat-up: #00e3b9;
+  --color-stat-down: #e00254;
+  --color-track: #33323b;
+  --color-media: #0c0c0e;
+  --color-media-border: #2a2a30;
+
+  --color-rarity-standard: #c5c5cb;
+  --color-rarity-enhanced: #01df83;
+  --color-rarity-deluxe: #479ce8;
+  --color-rarity-superior: #ae2aea;
+  --color-rarity-prestige: #efd806;
+  --color-rarity-contraband: #fc2d2a;
+  --color-rarity-priority: #d0ff0b;
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+@layer base {
+  :root {
+    background-color: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    font-weight: 400;
+    word-break: keep-all;
+    color-scheme: dark;
+  }
+
+  html,
+  body {
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button,
+  input,
+  select,
+  optgroup,
+  textarea {
+    border-radius: 0;
+  }
+
+  a {
+    text-decoration-line: underline;
+    text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+    text-underline-offset: 0.25em;
+    text-decoration-thickness: 1.25px;
+  }
+
+  ::-webkit-scrollbar {
+    height: 0.9375rem;
+    width: 0.8125rem;
+    appearance: none;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background-color: oklch(92.8% 0.006 264.531);
+    background-clip: padding-box;
+    border: 4px solid transparent;
+    border-radius: 2147483647px;
+  }
+
+  @media (hover: hover) {
+    ::-webkit-scrollbar-thumb:hover {
+      background-color: oklch(70.7% 0.22 261.325);
+    }
+  }
+}
+
+/* Modern Web Guidance: modal scroll containment & popover polyfill rules */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+@supports not selector(:popover-open) {
+  [popover]:not(.\:popover-open) {
+    display: none;
+  }
+}
+
+/* Global Navbar & Mobile Popover Menu */
+.rhea-nav {
+  anchor-name: --nav;
+}
+
+.rhea-nav .icon-open {
+  display: none;
+}
+
+.rhea-nav:has(.rhea-menu:is(:popover-open, .\:popover-open)) .icon-closed {
+  display: none;
+}
+
+.rhea-nav:has(.rhea-menu:is(:popover-open, .\:popover-open)) .icon-open {
+  display: block;
+}
+
+.rhea-menu {
+  inset: calc(5.52933rem + 1px) 0 auto;
+  top: anchor(--nav bottom);
+  border: 0;
+  border-bottom: 1px solid var(--color-divider);
+  background: var(--color-bg);
+  width: auto;
+  color: inherit;
+  opacity: 0;
+  transition: opacity 0.12s ease, translate 0.12s var(--ease-out), display 0.12s allow-discrete,
+    overlay 0.12s allow-discrete;
+  margin: 0;
+  padding: 0.5rem 1rem 1rem;
+  list-style: none;
+  position: absolute;
+  translate: 0 -0.5rem;
+  box-shadow: 0 1.5rem 2rem -1rem #0009;
+}
+
+.rhea-menu:is(:popover-open, .\:popover-open) {
+  opacity: 1;
+  transition-duration: 0.2s;
+  translate: 0;
+}
+
+@starting-style {
+  .rhea-menu:is(:popover-open, .\:popover-open) {
+    opacity: 0;
+    translate: 0 -0.5rem;
+  }
+}
+
+@media (width >= 40rem) {
+  .rhea-menu,
+  .rhea-menu:is(:popover-open, .\:popover-open) {
+    height: auto;
+    box-shadow: none;
+    opacity: 1;
+    background: transparent;
+    border: 0;
+    align-self: stretch;
+    align-items: flex-end;
+    gap: 1.5rem;
+    padding: 0;
+    transition: none;
+    display: flex;
+    position: static;
+    overflow: visible;
+    translate: none;
+  }
+}
+
+/* Situational stack slider */
+.stacks {
+  --done: var(--color-fg-muted);
+  --rest: var(--color-track);
+  appearance: none;
+  cursor: pointer;
+  background: transparent;
+  height: 0.75rem;
+}
+
+.stacks.on {
+  --done: var(--color-bg);
+  --rest: color-mix(in srgb, var(--color-bg) 20%, var(--color-fg));
+}
+
+.stacks::-webkit-slider-runnable-track {
+  background: linear-gradient(to right, var(--done) var(--fill), var(--rest) var(--fill));
+  height: 0.25rem;
+}
+
+.stacks::-webkit-slider-thumb {
+  appearance: none;
+  background: var(--done);
+  border: 0;
+  border-radius: 0;
+  width: 0.25rem;
+  height: 0.75rem;
+  margin-top: -0.25rem;
+}
+
+.stacks::-moz-range-track {
+  background: var(--rest);
+  height: 0.25rem;
+}
+
+.stacks::-moz-range-progress {
+  background: var(--done);
+  height: 0.25rem;
+}
+
+.stacks::-moz-range-thumb {
+  background: var(--done);
+  border: 0;
+  border-radius: 0;
+  width: 0.25rem;
+  height: 0.75rem;
+}
+
+/* Weapons Builder 2-column Grid */
+.builder {
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas:
+    "image"
+    "detail"
+    "mods"
+    "ttk";
+}
+
+@media (width >= 64rem) {
+  .builder {
+    grid-template:
+      "image mods"
+      "detail mods"
+      "ttk ttk" 1fr / minmax(0, 32rem) 1fr;
+  }
+
+  .builder.expanded {
+    grid-template-areas:
+      "image image"
+      "detail mods"
+      "ttk ttk";
+  }
+}
+
+.vt-image {
+  view-transition-name: weapon-image;
+}
+.vt-detail {
+  view-transition-name: weapon-detail;
+}
+.vt-mods {
+  view-transition-name: weapon-mods;
+}
+
+/* Items Inventory Grid */
+.inventory {
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas:
+    "grid"
+    "detail";
+}
+
+@media (width >= 64rem) {
+  .inventory {
+    grid-template-columns: 22.5rem minmax(0, 1fr);
+    grid-template-areas: "detail grid";
+  }
+}
+
+.cells {
+  --cell: 3.75rem;
+  grid-template-columns: repeat(auto-fill, var(--cell));
+  grid-auto-rows: var(--cell);
+  max-width: calc(8 * (var(--cell) + 0.625rem));
+  grid-auto-flow: dense;
+}
+
+@media (width >= 64rem) {
+  .cells {
+    --cell: 4.25rem;
+  }
+}
+
+.unlock {
+  --cell: 3.75rem;
+  grid-template-columns: repeat(var(--columns), var(--cell));
+  grid-auto-rows: var(--cell);
+}
+
+@media (width >= 64rem) {
+  .unlock {
+    --cell: 4.25rem;
+  }
+}

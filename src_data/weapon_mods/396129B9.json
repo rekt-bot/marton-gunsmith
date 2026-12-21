@@ -1,0 +1,702 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "536EA8CD",
+      "slug": "afterburner",
+      "name": "Afterburner",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 207,
+        "image": "/_app/immutable/assets/hurricane.B5Vj4x3Q.webp",
+        "name": "Afterburner",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Sliding with this weapon "
+          },
+          {
+            "kind": "text",
+            "text": "reloads",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " a portion of your magazine and "
+          },
+          {
+            "kind": "text",
+            "text": "increases stability and accuracy",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " by a massive amount."
+          },
+          {
+            "kind": "br"
+          },
+          {
+            "kind": "br"
+          },
+          {
+            "kind": "text",
+            "text": "Ballistic weapons reload from reserves. Volt weapons reload a smaller portion."
+          }
+        ],
+        "traitName": "Universal Chip Mod",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Chip mods can be installed onto any weapon."
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [
+        {
+          "id": "536EA8CD",
+          "rules": [
+            {
+              "id": "slide_reloads_grants_stats.4_active",
+              "passive": false,
+              "meta": [],
+              "effects": [
+                {
+                  "label": "Accuracy",
+                  "amount": "+40",
+                  "polarity": "up"
+                },
+                {
+                  "label": "ADS Spread",
+                  "amount": "+40",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Crouch Accuracy",
+                  "amount": "+40",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Moving Accuracy",
+                  "amount": "+40",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Stability",
+                  "amount": "+40",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Ballistic Reload",
+                  "amount": "20%"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "event",
+              "triggers": [
+                {
+                  "event": "slide",
+                  "text": "Slide"
+                }
+              ]
+            },
+            "id": "slide_reloads_grants_stats.4_active",
+            "label": "slide reloads grants stats t4",
+            "layers": [
+              {
+                "name": "slide_reloads_grants_stats_t4",
+                "ratings": {
+                  "15": 40,
+                  "17": 40,
+                  "64": 40,
+                  "65": 40,
+                  "66": 40
+                },
+                "strength": {
+                  "kind": "full"
+                },
+                "stat_effects": [
+                  {
+                    "stat": "Magazine",
+                    "op": "multiply",
+                    "factor": 1.2
+                  }
+                ]
+              },
+              {
+                "name": "reserves",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1545",
+            "perk": "slide_reloads_grants_stats",
+            "state": "4 active",
+            "weapon_ids": [
+              "AFE6ED2C",
+              "ED7C6490",
+              "D96E0003",
+              "36AA52B8",
+              "C66EFC47",
+              "B29BAD62",
+              "D96E0000",
+              "F3D66647",
+              "A08DD0B1",
+              "6B3F177E",
+              "EA9F475F",
+              "C33FDB60",
+              "202E5843",
+              "6F95AD10",
+              "88510E14",
+              "F0F8B532",
+              "3A28FADD",
+              "5012EBFF",
+              "202E5840",
+              "6F95AD13",
+              "B9B6EE5B",
+              "6B3F177D",
+              "B29BAD61",
+              "95579489",
+              "BA191C63",
+              "6885FEDF",
+              "5012EBFC"
+            ],
+            "weapons": [
+              "ARES RG",
+              "BR33 Volley Rifle",
+              "BRRT SMG",
+              "Bully SMG",
+              "CE Tactical Sidearm",
+              "Conquest LMG",
+              "Copperhead RF",
+              "D54 Battle Pistol",
+              "Demolition HMG",
+              "Hardline PR",
+              "Impact H-AR",
+              "KKV-9SD",
+              "Longshot",
+              "M77 Assault Rifle",
+              "Magnum MC",
+              "Maverick",
+              "Misery Disciple",
+              "Misriah 2442",
+              "Outland",
+              "Overrun AR",
+              "Pfhorrunner",
+              "Repeater HPR",
+              "Retaliator LMG",
+              "Stryder M1T",
+              "Tilt-Shift LS",
+              "Twin Tap HBR",
+              "WSTR Combat Shotgun"
+            ]
+          }
+        ],
+        "controls": [
+          {
+            "id": "536EA8CD:slide_reloads_grants_stats.4_active",
+            "kind": "condition",
+            "label": "Afterburner",
+            "state_id": "slide_reloads_grants_stats.4_active"
+          }
+        ],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Magazine",
+    "mods": [],
+    "locked": {
+      "hash": "66C94B56",
+      "slug": "feather-mag-d",
+      "name": "Feather Mag",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_mag",
+        "typeText": "Precision Magazine Mod",
+        "price": 207,
+        "image": "/_app/immutable/assets/feather-mag-d.CDLDmAFM.webp",
+        "name": "Feather Mag",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Increases magazine size, reload speed, and range."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Range",
+            "value": 20
+          },
+          {
+            "name": "Magazine",
+            "value": 20
+          },
+          {
+            "name": "Reload",
+            "value": 20
+          }
+        ],
+        "compatibleWeapons": [
+          "BR33 Volley Rifle",
+          "Hardline PR",
+          "Longshot",
+          "Stryder M1T",
+          "Twin Tap HBR"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Range",
+          "rating_id": 16,
+          "value": 20
+        },
+        {
+          "name": "Magazine",
+          "rating_id": 18,
+          "value": 20
+        },
+        {
+          "name": "Reload",
+          "rating_id": 19,
+          "value": 20
+        }
+      ],
+      "changes": [
+        {
+          "name": "Magazine",
+          "before": 4,
+          "after": 6,
+          "delta": 2,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Range",
+          "before": 175,
+          "after": 185,
+          "delta": 10,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Damage Falloff End",
+          "before": 225,
+          "after": 235,
+          "delta": 10,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Reload Time",
+          "before": 3.348,
+          "after": 3.024,
+          "delta": -0.32399999999999984,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 42.809097,
+          "after": 43.57144,
+          "delta": 0.7623430000000013
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Optic",
+    "mods": [],
+    "locked": {
+      "hash": "8254A2B8",
+      "slug": "neuro-optic-lens-d",
+      "name": "Neuro-Optic Lens",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_optic",
+        "typeText": "Sniper Optic Mod",
+        "price": 207,
+        "image": "/_app/immutable/assets/neuro-optic-lens-d.O7XtVS6L.webp",
+        "name": "Neuro-Optic Lens",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Slightly increases zoom and increases ADS speed and ADS accuracy."
+          }
+        ],
+        "traitName": "Toggle Zoom",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "[Key] Press: "
+          },
+          {
+            "kind": "text",
+            "text": "Toggle zoom",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " level while aimed down sights."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Zoom",
+            "value": 35
+          },
+          {
+            "name": "ADS Speed",
+            "value": 30
+          },
+          {
+            "name": "ADS Spread",
+            "value": 30
+          }
+        ],
+        "compatibleWeapons": [
+          "Longshot",
+          "Outland",
+          "V99 Channel Rifle"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Zoom",
+          "rating_id": 13,
+          "value": 35
+        },
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": 30
+        },
+        {
+          "name": "ADS Spread",
+          "rating_id": 66,
+          "value": 30
+        }
+      ],
+      "changes": [
+        {
+          "name": "Zoom",
+          "before": 4,
+          "after": 3.5,
+          "delta": -0.5,
+          "rating": {
+            "base": 0,
+            "modified": 35
+          }
+        },
+        {
+          "name": "ADS Spread",
+          "before": 0.10000736,
+          "after": 0.08000589,
+          "delta": -0.020001470000000007,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "ADS Time",
+          "before": 0.66,
+          "after": 0.54,
+          "delta": -0.12,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 80.3535,
+          "after": 80.46462,
+          "delta": 0.11111999999999966
+        },
+        {
+          "name": "Handling",
+          "before": 42.809097,
+          "after": 43.951954,
+          "delta": 1.1428569999999993
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "always"
+            },
+            "id": "80AA192A.0_default_state",
+            "label": "0 default state",
+            "layers": [
+              {
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA192A",
+            "perk": "80AA192A",
+            "state": "0 default_state"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Barrel",
+    "mods": [],
+    "locked": {
+      "hash": "34510FAF",
+      "slug": "steady-barrel-d",
+      "name": "Steady Barrel",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_barrel",
+        "typeText": "Precision Barrel Mod",
+        "price": 180,
+        "image": "/_app/immutable/assets/steady-barrel-d.2cCgE8Eo.webp",
+        "name": "Steady Barrel",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Increases stability and ready speed."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Stability",
+            "value": 50
+          },
+          {
+            "name": "Handling",
+            "value": 20
+          }
+        ],
+        "compatibleWeapons": [
+          "BR33 Volley Rifle",
+          "Hardline PR",
+          "Longshot",
+          "Outland",
+          "Repeater HPR",
+          "Stryder M1T",
+          "Twin Tap HBR"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Stability",
+          "rating_id": 15,
+          "value": 50
+        },
+        {
+          "name": "Handling",
+          "rating_id": 23,
+          "value": 20
+        }
+      ],
+      "changes": [
+        {
+          "name": "Recoil",
+          "before": 60.000004,
+          "after": 35,
+          "delta": -25.000003999999997,
+          "rating": {
+            "base": 10,
+            "modified": 60
+          }
+        },
+        {
+          "name": "Equip Time",
+          "before": 0.9,
+          "after": 0.8,
+          "delta": -0.09999999999999998,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 42.809097,
+          "after": 48.642426,
+          "delta": 5.833328999999999
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Unique",
+    "mods": [],
+    "locked": {
+      "hash": "632E130A",
+      "slug": "short-throw-projector-std",
+      "name": "Short-Throw Projector",
+      "rarity": "Standard",
+      "card": {
+        "rarity": "Standard",
+        "type": "mod_unique",
+        "typeText": "Unique Mod",
+        "price": 20,
+        "name": "Short-Throw Projector",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Specialized mod for the Macro LS sniper rifle."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Zoom",
+            "value": -10
+          },
+          {
+            "name": "Weight Reduction",
+            "value": 40
+          },
+          {
+            "name": "ADS Speed",
+            "value": 10
+          },
+          {
+            "name": "Moving Accuracy",
+            "value": 30
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Zoom",
+          "rating_id": 13,
+          "value": -10
+        },
+        {
+          "name": "Weight Reduction",
+          "rating_id": 21,
+          "value": 40
+        },
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": 10
+        },
+        {
+          "name": "Moving Accuracy",
+          "rating_id": 65,
+          "value": 30
+        }
+      ],
+      "changes": [
+        {
+          "name": "ADS Time",
+          "before": 0.66,
+          "after": 0.62,
+          "delta": -0.040000000000000036,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Weight",
+          "before": 38,
+          "after": 32.5,
+          "delta": -5.5,
+          "rating": {
+            "base": 10,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Moving Inaccuracy",
+          "before": 54.545456,
+          "after": 40.90909,
+          "delta": -13.636366000000002,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 80.3535,
+          "after": 82.62622,
+          "delta": 2.2727200000000067
+        },
+        {
+          "name": "Handling",
+          "before": 42.809097,
+          "after": 45.63449,
+          "delta": 2.8253929999999983
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

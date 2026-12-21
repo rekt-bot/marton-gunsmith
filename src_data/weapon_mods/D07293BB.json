@@ -1,0 +1,492 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "B4E96659",
+      "slug": "blue-blood",
+      "name": "Blue Blood",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 621,
+        "image": "/_app/immutable/assets/heat-sink.B79_C2xt.webp",
+        "name": "Blue Blood",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Downing a hostile Runner "
+          },
+          {
+            "kind": "text",
+            "text": "restores health",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": "."
+          }
+        ],
+        "traitName": "Universal Chip Mod",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Chip mods can be installed onto any weapon."
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "event",
+              "triggers": [
+                {
+                  "event": "runner_downed",
+                  "text": "Down a Runner"
+                }
+              ]
+            },
+            "id": "restore_on_down.1_active_state",
+            "label": "restore health hopon",
+            "layers": [
+              {
+                "name": "restore_health_hopon",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1801",
+            "perk": "restore_on_down",
+            "state": "1 active_state"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Magazine",
+    "mods": [],
+    "locked": {
+      "hash": "357BB34B",
+      "slug": "overclocked-delimiter-p",
+      "name": "Overclocked Delimiter",
+      "rarity": "Prestige",
+      "card": {
+        "rarity": "Prestige",
+        "type": "mod_mag",
+        "typeText": "Volt Cell Mod",
+        "price": 1620,
+        "image": "/_app/immutable/assets/overclocked-delimiter-p.DNoUweBF.webp",
+        "name": "Overclocked Delimiter",
+        "description": [
+          {
+            "kind": "text",
+            "text": "A custom-made mod for the V85 Circuit Breaker. Increases magazine size and reload speed."
+          }
+        ],
+        "traitName": "Delimited Charge",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Adds a "
+          },
+          {
+            "kind": "text",
+            "text": "third level of charge",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": ". When fully charged, this weapon has greatly reduced spread, increased damage, and its projectiles ricochet and pierce hostiles."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Magazine",
+            "value": 50
+          },
+          {
+            "name": "Reload",
+            "value": 30
+          }
+        ],
+        "compatibleWeapons": [
+          "V85 Circuit Breaker"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Magazine",
+          "rating_id": 18,
+          "value": 50
+        },
+        {
+          "name": "Reload",
+          "rating_id": 19,
+          "value": 30
+        }
+      ],
+      "changes": [
+        {
+          "name": "Volt Drain",
+          "before": 9.4,
+          "after": 6.4,
+          "delta": -3,
+          "rating": {
+            "base": 30,
+            "modified": 80
+          }
+        },
+        {
+          "name": "Reload Time",
+          "before": 4.1,
+          "after": 3.362,
+          "delta": -0.7379999999999995,
+          "rating": {
+            "base": 50,
+            "modified": 80
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 41.811115,
+          "after": 43.547585,
+          "delta": 1.736469999999997
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {
+          "gold_mod_enabled": 1
+        }
+      }
+    }
+  },
+  {
+    "name": "Grip",
+    "mods": [],
+    "locked": {
+      "hash": "64EF1C02",
+      "slug": "quickdraw-grip-s",
+      "name": "Quickdraw Grip",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_grip",
+        "typeText": "Shotgun Grip Mod",
+        "price": 540,
+        "image": "/_app/immutable/assets/quickdraw-grip-s.BwQoJisJ.webp",
+        "name": "Quickdraw Grip",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Greatly increases movement and ready speeds with this weapon."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Weight Reduction",
+            "value": 80
+          },
+          {
+            "name": "Handling",
+            "value": 80
+          }
+        ],
+        "compatibleWeapons": [
+          "Misriah 2442",
+          "V85 Circuit Breaker",
+          "WSTR Combat Shotgun"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Weight Reduction",
+          "rating_id": 21,
+          "value": 80
+        },
+        {
+          "name": "Handling",
+          "rating_id": 23,
+          "value": 80
+        }
+      ],
+      "changes": [
+        {
+          "name": "Equip Time",
+          "before": 0.76,
+          "after": 0.45,
+          "delta": -0.31,
+          "rating": {
+            "base": 40,
+            "modified": 100
+          }
+        },
+        {
+          "name": "Weight",
+          "before": 32,
+          "after": 18,
+          "delta": -14,
+          "rating": {
+            "base": 30,
+            "modified": 100
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 41.811115,
+          "after": 50.61667,
+          "delta": 8.805554999999998
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Unique",
+    "mods": [],
+    "locked": {
+      "hash": "972694E1",
+      "slug": "plus-charger-p",
+      "name": "Plus Charger",
+      "rarity": "Prestige",
+      "card": {
+        "rarity": "Prestige",
+        "type": "mod_unique",
+        "typeText": "Unique Mod",
+        "price": 1620,
+        "name": "Plus Charger",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Special Mod for Unique Weapon"
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Rate of Fire",
+            "value": 20
+          },
+          {
+            "name": "Stability",
+            "value": 10
+          },
+          {
+            "name": "Range",
+            "value": 10
+          },
+          {
+            "name": "Accuracy",
+            "value": 10
+          },
+          {
+            "name": "Reload",
+            "value": 10
+          },
+          {
+            "name": "Weapon Reserves",
+            "value": 10
+          },
+          {
+            "name": "ADS Speed",
+            "value": 10
+          },
+          {
+            "name": "Handling",
+            "value": 10
+          },
+          {
+            "name": "Recoil Direction",
+            "value": 10
+          },
+          {
+            "name": "Aim Assist",
+            "value": 10
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Rate of Fire",
+          "rating_id": 11,
+          "value": 20
+        },
+        {
+          "name": "Stability",
+          "rating_id": 15,
+          "value": 10
+        },
+        {
+          "name": "Range",
+          "rating_id": 16,
+          "value": 10
+        },
+        {
+          "name": "Accuracy",
+          "rating_id": 17,
+          "value": 10
+        },
+        {
+          "name": "Reload",
+          "rating_id": 19,
+          "value": 10
+        },
+        {
+          "name": "Weapon Reserves",
+          "rating_id": 20,
+          "value": 10
+        },
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": 10
+        },
+        {
+          "name": "Handling",
+          "rating_id": 23,
+          "value": 10
+        },
+        {
+          "name": "Recoil Direction",
+          "rating_id": 24,
+          "value": 10
+        },
+        {
+          "name": "Aim Assist",
+          "rating_id": 25,
+          "value": 10
+        }
+      ],
+      "changes": [
+        {
+          "name": "Rate of Fire",
+          "before": 84.899994,
+          "after": 108.9,
+          "delta": 24.000006,
+          "rating": {
+            "base": 30,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Spread Angle",
+          "before": 1.68,
+          "after": 1.55,
+          "delta": -0.1299999999999999,
+          "rating": {
+            "base": 40,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Recoil",
+          "before": 86.5,
+          "after": 81.5,
+          "delta": -5,
+          "rating": {
+            "base": 27,
+            "modified": 37
+          }
+        },
+        {
+          "name": "Range",
+          "before": 14,
+          "after": 15,
+          "delta": 1,
+          "rating": {
+            "base": 20,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Damage Falloff End",
+          "before": 29,
+          "after": 30,
+          "delta": 1,
+          "rating": {
+            "base": 20,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Reload Time",
+          "before": 4.1,
+          "after": 3.854,
+          "delta": -0.24599999999999955,
+          "rating": {
+            "base": 50,
+            "modified": 60
+          }
+        },
+        {
+          "name": "Equip Time",
+          "before": 0.76,
+          "after": 0.7,
+          "delta": -0.06000000000000005,
+          "rating": {
+            "base": 40,
+            "modified": 50
+          }
+        },
+        {
+          "name": "ADS Time",
+          "before": 0.42499998,
+          "after": 0.39999998,
+          "delta": -0.025000000000000022,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Aim Assist",
+          "before": 2.9502175,
+          "after": 3.0502245,
+          "delta": 0.10000700000000018,
+          "rating": {
+            "base": 40,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 41.811115,
+          "after": 44.12803,
+          "delta": 2.3169150000000016
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

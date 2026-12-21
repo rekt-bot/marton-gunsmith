@@ -1,0 +1,682 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "B2476EC6",
+      "slug": "self-sharpening",
+      "name": "Self-Sharpening",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 207,
+        "image": "/_app/immutable/assets/bushwhack.DIe-V3JI.webp",
+        "name": "Self-Sharpening",
+        "description": [
+          {
+            "kind": "text",
+            "text": "This weapon gains "
+          },
+          {
+            "kind": "text",
+            "text": "increased stability",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " as you deal damage."
+          }
+        ],
+        "traitName": "Universal Chip Mod",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Chip mods can be installed onto any weapon."
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [
+        {
+          "id": "B2476EC6",
+          "rules": [
+            {
+              "id": "zen_moment.0_active",
+              "passive": false,
+              "meta": [
+                "For 8s"
+              ],
+              "effects": [
+                {
+                  "label": "Stability",
+                  "amount": "+0.96 – +24.3",
+                  "polarity": "up"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "default",
+              "until": [
+                {
+                  "counter": {
+                    "cap": 20,
+                    "events": [
+                      {
+                        "event": "damage_dealt",
+                        "remembered_seconds": 8,
+                        "text": "Hit · remembered for 8 s · 1 point",
+                        "weight": 1
+                      }
+                    ],
+                    "fires_at": 100
+                  },
+                  "event": "counter",
+                  "text": "Count points, fires at 100 (cap 20)"
+                }
+              ]
+            },
+            "id": "zen_moment.0_active",
+            "label": "zen moment",
+            "layers": [
+              {
+                "name": "zen_moment",
+                "ratings": {
+                  "15": 45
+                },
+                "strength": {
+                  "input": {
+                    "name": "input"
+                  },
+                  "kind": "scaled",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.25,
+                      0.0054
+                    ],
+                    [
+                      0.5,
+                      0.0107
+                    ],
+                    [
+                      0.75,
+                      0.0161
+                    ],
+                    [
+                      1,
+                      0.0214
+                    ],
+                    [
+                      2,
+                      0.0429
+                    ],
+                    [
+                      3,
+                      0.0643
+                    ],
+                    [
+                      4,
+                      0.0913
+                    ],
+                    [
+                      5,
+                      0.1913
+                    ],
+                    [
+                      6,
+                      0.2913
+                    ],
+                    [
+                      8,
+                      0.4847
+                    ],
+                    [
+                      10,
+                      0.5401
+                    ]
+                  ]
+                }
+              }
+            ],
+            "machine": "80AA1595",
+            "perk": "zen_moment",
+            "state": "0 active"
+          }
+        ],
+        "controls": [
+          {
+            "id": "B2476EC6:zen_moment.0_active",
+            "kind": "condition",
+            "label": "Self-Sharpening",
+            "state_id": "zen_moment.0_active"
+          }
+        ],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Magazine",
+    "mods": [],
+    "locked": {
+      "hash": "4FF2D095",
+      "slug": "drum-mag-s",
+      "name": "Drum Mag",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_mag",
+        "typeText": "Assault Magazine Mod",
+        "price": 701,
+        "image": "/_app/immutable/assets/drum-mag-s.VS-A4zYB.webp",
+        "name": "Drum Mag",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Massively increases magazine size."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Magazine",
+            "value": 80
+          }
+        ],
+        "compatibleWeapons": [
+          "Bully SMG",
+          "Copperhead RF",
+          "Impact H-AR",
+          "M77 Assault Rifle",
+          "Overrun AR"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Magazine",
+          "rating_id": 18,
+          "value": 80
+        }
+      ],
+      "changes": [
+        {
+          "name": "Magazine",
+          "before": 28,
+          "after": 70,
+          "delta": 42,
+          "rating": {
+            "base": 10,
+            "modified": 90
+          }
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Grip",
+    "mods": [],
+    "locked": {
+      "hash": "02C8A91C",
+      "slug": "vigilant-grip-s",
+      "name": "Vigilant Grip",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_grip",
+        "typeText": "Rifle Grip Mod",
+        "price": 540,
+        "image": "/_app/immutable/assets/vigilant-grip-s.ANHlDgWF.webp",
+        "name": "Vigilant Grip",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Greatly increases ready speed and stability."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Stability",
+            "value": 50
+          },
+          {
+            "name": "Handling",
+            "value": 80
+          }
+        ],
+        "compatibleWeapons": [
+          "Impact H-AR",
+          "M77 Assault Rifle",
+          "Overrun AR"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Stability",
+          "rating_id": 15,
+          "value": 50
+        },
+        {
+          "name": "Handling",
+          "rating_id": 23,
+          "value": 80
+        }
+      ],
+      "changes": [
+        {
+          "name": "Recoil",
+          "before": 65.7,
+          "after": 44.2,
+          "delta": -21.5,
+          "rating": {
+            "base": 10,
+            "modified": 60
+          }
+        },
+        {
+          "name": "Equip Time",
+          "before": 0.94,
+          "after": 0.55,
+          "delta": -0.3899999999999999,
+          "rating": {
+            "base": 10,
+            "modified": 90
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 48.484444,
+          "after": 56.03445,
+          "delta": 7.550005999999996
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Optic",
+    "mods": [],
+    "locked": {
+      "hash": "31313388",
+      "slug": "far-reach-optic-s",
+      "name": "Far Reach Optic",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_optic",
+        "typeText": "Assault Optic Mod",
+        "price": 621,
+        "image": "/_app/immutable/assets/far-reach-optic-s.B1IgHIwc.webp",
+        "name": "Far Reach Optic",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Greatly increases zoom, range, ADS speed, and ADS accuracy."
+          }
+        ],
+        "traitName": "Rangefinder",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Uses laser pulses to measure distance to the target."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Zoom",
+            "value": 18
+          },
+          {
+            "name": "Range",
+            "value": 60
+          },
+          {
+            "name": "ADS Speed",
+            "value": 30
+          },
+          {
+            "name": "ADS Spread",
+            "value": 30
+          }
+        ],
+        "compatibleWeapons": [
+          "BRRT SMG",
+          "Bully SMG",
+          "Copperhead RF",
+          "Impact H-AR",
+          "Overrun AR",
+          "V75 SCAR"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Zoom",
+          "rating_id": 13,
+          "value": 18
+        },
+        {
+          "name": "Range",
+          "rating_id": 16,
+          "value": 60
+        },
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": 30
+        },
+        {
+          "name": "ADS Spread",
+          "rating_id": 66,
+          "value": 30
+        }
+      ],
+      "changes": [
+        {
+          "name": "Zoom",
+          "before": 1.25,
+          "after": 1.8000001,
+          "delta": 0.5500001000000001,
+          "rating": {
+            "base": 0,
+            "modified": 18
+          }
+        },
+        {
+          "name": "ADS Spread",
+          "before": 0.9420694,
+          "after": 0.88156486,
+          "delta": -0.06050453999999994,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Range",
+          "before": 40.154,
+          "after": 51.033,
+          "delta": 10.878999999999998,
+          "rating": {
+            "base": 10,
+            "modified": 70
+          }
+        },
+        {
+          "name": "Damage Falloff End",
+          "before": 65.897,
+          "after": 78.848,
+          "delta": 12.950999999999993,
+          "rating": {
+            "base": 10,
+            "modified": 70
+          }
+        },
+        {
+          "name": "ADS Time",
+          "before": 0.432,
+          "after": 0.313,
+          "delta": -0.119,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 50.26779,
+          "after": 50.817837,
+          "delta": 0.5500469999999993
+        },
+        {
+          "name": "Handling",
+          "before": 48.484444,
+          "after": 49.617775,
+          "delta": 1.1333309999999983
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Unique",
+    "mods": [],
+    "locked": {
+      "hash": "C05FE472",
+      "slug": "unique-mod-exitus-std",
+      "name": "Unique Mod (Exitus)",
+      "rarity": "Standard",
+      "card": {
+        "rarity": "Standard",
+        "type": "mod_unique",
+        "typeText": "Unique Mod",
+        "price": 20,
+        "name": "Unique Mod (Exitus)",
+        "ratings": [
+          {
+            "name": "Range",
+            "value": 30
+          },
+          {
+            "name": "Reload",
+            "value": 60
+          },
+          {
+            "name": "ADS Speed",
+            "value": 60
+          },
+          {
+            "name": "Moving Accuracy",
+            "value": 80
+          },
+          {
+            "name": "ADS Spread",
+            "value": 80
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Range",
+          "rating_id": 16,
+          "value": 30
+        },
+        {
+          "name": "Reload",
+          "rating_id": 19,
+          "value": 60
+        },
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": 60
+        },
+        {
+          "name": "Moving Accuracy",
+          "rating_id": 65,
+          "value": 80
+        },
+        {
+          "name": "ADS Spread",
+          "rating_id": 66,
+          "value": 80
+        }
+      ],
+      "changes": [
+        {
+          "name": "ADS Spread",
+          "before": 0.9420694,
+          "after": 0.7795574,
+          "delta": -0.162512,
+          "rating": {
+            "base": 10,
+            "modified": 90
+          }
+        },
+        {
+          "name": "Range",
+          "before": 40.154,
+          "after": 47.8,
+          "delta": 7.645999999999994,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Damage Falloff End",
+          "before": 65.897,
+          "after": 75,
+          "delta": 9.102999999999994,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Reload Time",
+          "before": 2.366,
+          "after": 1.893,
+          "delta": -0.4730000000000001,
+          "rating": {
+            "base": 10,
+            "modified": 70
+          }
+        },
+        {
+          "name": "ADS Time",
+          "before": 0.432,
+          "after": 0.23,
+          "delta": -0.20199999999999999,
+          "rating": {
+            "base": 10,
+            "modified": 70
+          }
+        },
+        {
+          "name": "Moving Inaccuracy",
+          "before": 90.90909,
+          "after": 18.181818,
+          "delta": -72.727272,
+          "rating": {
+            "base": 10,
+            "modified": 90
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 50.26779,
+          "after": 60.836075,
+          "delta": 10.568285000000003
+        },
+        {
+          "name": "Handling",
+          "before": 48.484444,
+          "after": 51.521194,
+          "delta": 3.036749999999998
+        }
+      ],
+      "perks": [
+        {
+          "id": "C05FE472",
+          "rules": [
+            {
+              "id": "auto_light_02.1_active",
+              "passive": true,
+              "meta": [],
+              "effects": [
+                {
+                  "label": "Zoom",
+                  "amount": "+20%",
+                  "polarity": "up"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "always",
+              "triggers": [
+                {
+                  "event": "equip",
+                  "text": "Ready a weapon"
+                }
+              ]
+            },
+            "id": "auto_light_02.1_active",
+            "label": "increase zoom",
+            "layers": [
+              {
+                "name": "increase_zoom",
+                "stat_effects": [
+                  {
+                    "applies_to_card": false,
+                    "factor": 1.2,
+                    "op": "multiply",
+                    "stat": "Zoom"
+                  }
+                ],
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA185E",
+            "perk": "auto_light_02",
+            "state": "1 active"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

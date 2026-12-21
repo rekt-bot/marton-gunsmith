@@ -1,0 +1,1 @@
+import{A as e,C as t,X as n,k as r}from"../chunks/CheySg46.js";function i(i,a){var o=e(),s=n(o);t(s,()=>a.children),r(i,o)}export{i as component};

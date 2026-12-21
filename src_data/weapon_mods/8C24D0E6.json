@@ -1,0 +1,696 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "D5B6AFC3",
+      "slug": "keyboard-warrior",
+      "name": "Keyboard Warrior",
+      "rarity": "Enhanced",
+      "card": {
+        "rarity": "Enhanced",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 69,
+        "image": "/_app/immutable/assets/see-ya.KLA_vxyW.webp",
+        "name": "Keyboard Warrior",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Eliminations grant "
+          },
+          {
+            "kind": "text",
+            "text": "stacks of bonus accuracy and range",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " for an extended duration."
+          }
+        ],
+        "traitName": "Universal Chip Mod",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Chip mods can be installed onto any weapon."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Reload",
+            "value": 25
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Reload",
+          "rating_id": 19,
+          "value": 25
+        }
+      ],
+      "changes": [
+        {
+          "name": "Reload Time",
+          "before": 3.596,
+          "after": 3.1609998,
+          "delta": -0.43500020000000017,
+          "rating": {
+            "base": 10,
+            "modified": 35
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 43.969208,
+          "after": 44.99274,
+          "delta": 1.023531999999996
+        }
+      ],
+      "perks": [
+        {
+          "id": "D5B6AFC3",
+          "rules": [
+            {
+              "id": "kills_grant_stats.0_active",
+              "passive": false,
+              "meta": [
+                "For 18s",
+                "Up to 5 Stacks"
+              ],
+              "effects": [
+                {
+                  "label": "Accuracy",
+                  "amount": "+4.57 – +50",
+                  "polarity": "up"
+                },
+                {
+                  "label": "ADS Spread",
+                  "amount": "+4.57 – +50",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Crouch Accuracy",
+                  "amount": "+4.57 – +50",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Moving Accuracy",
+                  "amount": "+4.57 – +50",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Muzzle Velocity",
+                  "amount": "+4.57 – +50",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Range",
+                  "amount": "+4.57 – +50",
+                  "polarity": "up"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "default",
+              "until": [
+                {
+                  "counter": {
+                    "cap": 5,
+                    "events": [
+                      {
+                        "event": "elimination",
+                        "remembered_seconds": 18,
+                        "text": "Eliminate any hostile · remembered for 18 s · 1 point",
+                        "victims": [
+                          "runner",
+                          "uesc_base",
+                          "uesc_elite",
+                          "uesc_miniboss",
+                          "uesc_boss"
+                        ],
+                        "weight": 1
+                      }
+                    ],
+                    "fires_at": 1000
+                  },
+                  "event": "counter",
+                  "text": "Count points (banked, never fires) (cap 5)"
+                }
+              ]
+            },
+            "id": "kills_grant_stats.0_active",
+            "label": "kills grant stats",
+            "layers": [
+              {
+                "name": "kills_grant_stats",
+                "ratings": {
+                  "16": 50,
+                  "17": 50,
+                  "27": 50,
+                  "64": 50,
+                  "65": 50,
+                  "66": 50
+                },
+                "strength": {
+                  "input": {
+                    "name": "input"
+                  },
+                  "kind": "scaled",
+                  "points": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.25,
+                      0.0214
+                    ],
+                    [
+                      0.5,
+                      0.0429
+                    ],
+                    [
+                      0.75,
+                      0.0643
+                    ],
+                    [
+                      1,
+                      0.0913
+                    ],
+                    [
+                      2,
+                      0.4847
+                    ],
+                    [
+                      3,
+                      0.5955
+                    ],
+                    [
+                      4,
+                      0.7061
+                    ],
+                    [
+                      5,
+                      1
+                    ],
+                    [
+                      6,
+                      1
+                    ]
+                  ]
+                }
+              }
+            ],
+            "machine": "80AA159C",
+            "perk": "kills_grant_stats",
+            "state": "0 active"
+          }
+        ],
+        "controls": [
+          {
+            "id": "D5B6AFC3:kills_grant_stats.0_active",
+            "kind": "condition",
+            "label": "Keyboard Warrior",
+            "state_id": "kills_grant_stats.0_active"
+          }
+        ],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Magazine",
+    "mods": [],
+    "locked": {
+      "hash": "46133CAF",
+      "slug": "stabilizing-mag-d",
+      "name": "Stabilizing Mag",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_mag",
+        "typeText": "Precision Magazine Mod",
+        "price": 207,
+        "image": "/_app/immutable/assets/stabilizing-mag-d.DaMRxAy0.webp",
+        "name": "Stabilizing Mag",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Increases magazine size and stability."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Stability",
+            "value": 40
+          },
+          {
+            "name": "Magazine",
+            "value": 30
+          }
+        ],
+        "compatibleWeapons": [
+          "BR33 Volley Rifle",
+          "Hardline PR",
+          "Longshot",
+          "Stryder M1T",
+          "Twin Tap HBR"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Stability",
+          "rating_id": 15,
+          "value": 40
+        },
+        {
+          "name": "Magazine",
+          "rating_id": 18,
+          "value": 30
+        }
+      ],
+      "changes": [
+        {
+          "name": "Magazine",
+          "before": 14,
+          "after": 18,
+          "delta": 4,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Recoil",
+          "before": 102.504005,
+          "after": 82.696,
+          "delta": -19.80800500000001,
+          "rating": {
+            "base": 13,
+            "modified": 53
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 43.969208,
+          "after": 47.930805,
+          "delta": 3.9615969999999976
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Optic",
+    "mods": [],
+    "locked": {
+      "hash": "44309C20",
+      "slug": "cold-vigilance-scope-d",
+      "name": "Cold Vigilance Scope",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_optic",
+        "typeText": "Precision Optic Mod",
+        "price": 207,
+        "image": "/_app/immutable/assets/cold-vigilance-scope-d.OyyqEkVH.webp",
+        "name": "Cold Vigilance Scope",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Slightly increases zoom and increases ADS speed, ADS accuracy, and accuracy while moving."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Zoom",
+            "value": 16
+          },
+          {
+            "name": "ADS Speed",
+            "value": 30
+          },
+          {
+            "name": "Moving Accuracy",
+            "value": 20
+          },
+          {
+            "name": "ADS Spread",
+            "value": 20
+          }
+        ],
+        "compatibleWeapons": [
+          "BR33 Volley Rifle",
+          "Hardline PR",
+          "Repeater HPR",
+          "Stryder M1T",
+          "Twin Tap HBR",
+          "V66 Lookout"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Zoom",
+          "rating_id": 13,
+          "value": 16
+        },
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": 30
+        },
+        {
+          "name": "ADS Spread",
+          "rating_id": 66,
+          "value": 20
+        },
+        {
+          "name": "Moving Accuracy",
+          "rating_id": 65,
+          "value": 20
+        }
+      ],
+      "changes": [
+        {
+          "name": "Zoom",
+          "before": 1.2,
+          "after": 1.5999999,
+          "delta": 0.3999999000000001,
+          "rating": {
+            "base": 0,
+            "modified": 16
+          }
+        },
+        {
+          "name": "ADS Spread",
+          "before": 1.3560998,
+          "after": 1.2155895,
+          "delta": -0.14051029999999987,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "ADS Time",
+          "before": 0.45,
+          "after": 0.383,
+          "delta": -0.067,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Moving Inaccuracy",
+          "before": 20.454544,
+          "after": 17.727272,
+          "delta": -2.7272719999999993,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 67.91137,
+          "after": 69.52965,
+          "delta": 1.6182799999999986
+        },
+        {
+          "name": "Handling",
+          "before": 43.969208,
+          "after": 44.607307,
+          "delta": 0.6380989999999969
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Barrel",
+    "mods": [],
+    "locked": {
+      "hash": "34510FAF",
+      "slug": "steady-barrel-d",
+      "name": "Steady Barrel",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_barrel",
+        "typeText": "Precision Barrel Mod",
+        "price": 180,
+        "image": "/_app/immutable/assets/steady-barrel-d.2cCgE8Eo.webp",
+        "name": "Steady Barrel",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Increases stability and ready speed."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Stability",
+            "value": 50
+          },
+          {
+            "name": "Handling",
+            "value": 20
+          }
+        ],
+        "compatibleWeapons": [
+          "BR33 Volley Rifle",
+          "Hardline PR",
+          "Longshot",
+          "Outland",
+          "Repeater HPR",
+          "Stryder M1T",
+          "Twin Tap HBR"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Stability",
+          "rating_id": 15,
+          "value": 50
+        },
+        {
+          "name": "Handling",
+          "rating_id": 23,
+          "value": 20
+        }
+      ],
+      "changes": [
+        {
+          "name": "Recoil",
+          "before": 102.504005,
+          "after": 74.232,
+          "delta": -28.272005000000007,
+          "rating": {
+            "base": 13,
+            "modified": 63
+          }
+        },
+        {
+          "name": "Equip Time",
+          "before": 0.94,
+          "after": 0.85,
+          "delta": -0.08999999999999997,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 43.969208,
+          "after": 50.373608,
+          "delta": 6.404399999999995
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Unique",
+    "mods": [],
+    "locked": {
+      "hash": "1B745492",
+      "slug": "unique-mod-flexline-hpr-std",
+      "name": "Unique Mod (Flexline HPR)",
+      "rarity": "Standard",
+      "card": {
+        "rarity": "Standard",
+        "type": "mod_unique",
+        "typeText": "Unique Mod",
+        "price": 20,
+        "name": "Unique Mod (Flexline HPR)",
+        "ratings": [
+          {
+            "name": "Stability",
+            "value": 10
+          },
+          {
+            "name": "Range",
+            "value": 10
+          },
+          {
+            "name": "Weight Reduction",
+            "value": 20
+          },
+          {
+            "name": "ADS Speed",
+            "value": 40
+          },
+          {
+            "name": "Handling",
+            "value": 40
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Stability",
+          "rating_id": 15,
+          "value": 10
+        },
+        {
+          "name": "Range",
+          "rating_id": 16,
+          "value": 10
+        },
+        {
+          "name": "Weight Reduction",
+          "rating_id": 21,
+          "value": 20
+        },
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": 40
+        },
+        {
+          "name": "Handling",
+          "rating_id": 23,
+          "value": 40
+        }
+      ],
+      "changes": [
+        {
+          "name": "Recoil",
+          "before": 102.504005,
+          "after": 99.728004,
+          "delta": -2.776001000000008,
+          "rating": {
+            "base": 13,
+            "modified": 23
+          }
+        },
+        {
+          "name": "Range",
+          "before": 39,
+          "after": 43,
+          "delta": 4,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Damage Falloff End",
+          "before": 62.4,
+          "after": 68.8,
+          "delta": 6.399999999999999,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Equip Time",
+          "before": 0.94,
+          "after": 0.75,
+          "delta": -0.18999999999999995,
+          "rating": {
+            "base": 10,
+            "modified": 50
+          }
+        },
+        {
+          "name": "ADS Time",
+          "before": 0.45,
+          "after": 0.367,
+          "delta": -0.08300000000000002,
+          "rating": {
+            "base": 10,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Weight",
+          "before": 18.7,
+          "after": 17.3,
+          "delta": -1.3999999999999986,
+          "rating": {
+            "base": 90,
+            "modified": 100
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 43.969208,
+          "after": 47.52044,
+          "delta": 3.551231999999999
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

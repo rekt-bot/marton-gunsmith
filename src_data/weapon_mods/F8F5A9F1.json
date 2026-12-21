@@ -1,0 +1,887 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "536EA8CD",
+      "slug": "afterburner",
+      "name": "Afterburner",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 207,
+        "image": "/_app/immutable/assets/hurricane.B5Vj4x3Q.webp",
+        "name": "Afterburner",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Sliding with this weapon "
+          },
+          {
+            "kind": "text",
+            "text": "reloads",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " a portion of your magazine and "
+          },
+          {
+            "kind": "text",
+            "text": "increases stability and accuracy",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " by a massive amount."
+          },
+          {
+            "kind": "br"
+          },
+          {
+            "kind": "br"
+          },
+          {
+            "kind": "text",
+            "text": "Ballistic weapons reload from reserves. Volt weapons reload a smaller portion."
+          }
+        ],
+        "traitName": "Universal Chip Mod",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Chip mods can be installed onto any weapon."
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [
+        {
+          "id": "536EA8CD",
+          "rules": [
+            {
+              "id": "slide_reloads_grants_stats.4_active",
+              "passive": false,
+              "meta": [],
+              "effects": [
+                {
+                  "label": "Accuracy",
+                  "amount": "+40",
+                  "polarity": "up"
+                },
+                {
+                  "label": "ADS Spread",
+                  "amount": "+40",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Crouch Accuracy",
+                  "amount": "+40",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Moving Accuracy",
+                  "amount": "+40",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Stability",
+                  "amount": "+40",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Ballistic Reload",
+                  "amount": "20%"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "event",
+              "triggers": [
+                {
+                  "event": "slide",
+                  "text": "Slide"
+                }
+              ]
+            },
+            "id": "slide_reloads_grants_stats.4_active",
+            "label": "slide reloads grants stats t4",
+            "layers": [
+              {
+                "name": "slide_reloads_grants_stats_t4",
+                "ratings": {
+                  "15": 40,
+                  "17": 40,
+                  "64": 40,
+                  "65": 40,
+                  "66": 40
+                },
+                "strength": {
+                  "kind": "full"
+                },
+                "stat_effects": [
+                  {
+                    "stat": "Magazine",
+                    "op": "multiply",
+                    "factor": 1.2
+                  }
+                ]
+              },
+              {
+                "name": "reserves",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1545",
+            "perk": "slide_reloads_grants_stats",
+            "state": "4 active",
+            "weapon_ids": [
+              "AFE6ED2C",
+              "ED7C6490",
+              "D96E0003",
+              "36AA52B8",
+              "C66EFC47",
+              "B29BAD62",
+              "D96E0000",
+              "F3D66647",
+              "A08DD0B1",
+              "6B3F177E",
+              "EA9F475F",
+              "C33FDB60",
+              "202E5843",
+              "6F95AD10",
+              "88510E14",
+              "F0F8B532",
+              "3A28FADD",
+              "5012EBFF",
+              "202E5840",
+              "6F95AD13",
+              "B9B6EE5B",
+              "6B3F177D",
+              "B29BAD61",
+              "95579489",
+              "BA191C63",
+              "6885FEDF",
+              "5012EBFC"
+            ],
+            "weapons": [
+              "ARES RG",
+              "BR33 Volley Rifle",
+              "BRRT SMG",
+              "Bully SMG",
+              "CE Tactical Sidearm",
+              "Conquest LMG",
+              "Copperhead RF",
+              "D54 Battle Pistol",
+              "Demolition HMG",
+              "Hardline PR",
+              "Impact H-AR",
+              "KKV-9SD",
+              "Longshot",
+              "M77 Assault Rifle",
+              "Magnum MC",
+              "Maverick",
+              "Misery Disciple",
+              "Misriah 2442",
+              "Outland",
+              "Overrun AR",
+              "Pfhorrunner",
+              "Repeater HPR",
+              "Retaliator LMG",
+              "Stryder M1T",
+              "Tilt-Shift LS",
+              "Twin Tap HBR",
+              "WSTR Combat Shotgun"
+            ]
+          }
+        ],
+        "controls": [
+          {
+            "id": "536EA8CD:slide_reloads_grants_stats.4_active",
+            "kind": "condition",
+            "label": "Afterburner",
+            "state_id": "slide_reloads_grants_stats.4_active"
+          }
+        ],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Magazine",
+    "mods": [],
+    "locked": {
+      "hash": "55EBABCB",
+      "slug": "hi-cap-mag-s",
+      "name": "Hi-Cap Mag",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_mag",
+        "typeText": "Precision Magazine Mod",
+        "price": 701,
+        "image": "/_app/immutable/assets/hi-cap-mag-s.Bo7ipdAd.webp",
+        "name": "Hi-Cap Mag",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Massively increases magazine size."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Magazine",
+            "value": 80
+          }
+        ],
+        "compatibleWeapons": [
+          "BR33 Volley Rifle",
+          "Hardline PR",
+          "Longshot",
+          "Stryder M1T",
+          "Twin Tap HBR"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Magazine",
+          "rating_id": 18,
+          "value": 80
+        }
+      ],
+      "changes": [
+        {
+          "name": "Magazine",
+          "before": 12,
+          "after": 28,
+          "delta": 16,
+          "rating": {
+            "base": 10,
+            "modified": 90
+          }
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Optic",
+    "mods": [],
+    "locked": {
+      "hash": "017C10B6",
+      "slug": "vital-intel-p",
+      "name": "Vital Intel",
+      "rarity": "Prestige",
+      "card": {
+        "rarity": "Prestige",
+        "type": "mod_optic",
+        "typeText": "Precision Optic Mod",
+        "price": 1620,
+        "image": "/_app/immutable/assets/vital-intel-p.ChRTxVZ8.webp",
+        "name": "Vital Intel",
+        "description": [
+          {
+            "kind": "text",
+            "text": "A custom-made mod for the Stryder M1T. Greatly increases handling and ADS speed."
+          }
+        ],
+        "traitName": "Threat Detector",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Enables "
+          },
+          {
+            "kind": "text",
+            "text": "Proximity Sensor",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " on "
+          },
+          {
+            "kind": "text",
+            "text": "radar",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": "."
+          },
+          {
+            "kind": "br"
+          },
+          {
+            "kind": "br"
+          },
+          {
+            "kind": "text",
+            "text": "When hostiles are nearby, this weapon has "
+          },
+          {
+            "kind": "text",
+            "text": "increased handling",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": ", "
+          },
+          {
+            "kind": "text",
+            "text": "aim assist",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": ", and "
+          },
+          {
+            "kind": "text",
+            "text": "equip speed",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": "."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "ADS Speed",
+            "value": 30
+          },
+          {
+            "name": "Handling",
+            "value": 30
+          }
+        ],
+        "compatibleWeapons": [
+          "Stryder M1T"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": 30
+        },
+        {
+          "name": "Handling",
+          "rating_id": 23,
+          "value": 30
+        }
+      ],
+      "changes": [
+        {
+          "name": "Equip Time",
+          "before": 0.94,
+          "after": 0.8,
+          "delta": -0.1399999999999999,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "ADS Time",
+          "before": 0.35,
+          "after": 0.283,
+          "delta": -0.067,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 39.473896,
+          "after": 41.278656,
+          "delta": 1.8047599999999946
+        }
+      ],
+      "perks": [
+        {
+          "id": "017C10B6",
+          "rules": [
+            {
+              "id": "mida_gold_vital_intel.4_active",
+              "passive": false,
+              "meta": [],
+              "effects": [
+                {
+                  "label": "Handling",
+                  "amount": "+10",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Stability",
+                  "amount": "+30",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Aim Assist",
+                  "amount": "+30",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Proximity Sensor Range",
+                  "amount": "40m"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "condition",
+              "triggers": [
+                {
+                  "event": "while",
+                  "text": "While"
+                }
+              ]
+            },
+            "id": "mida_gold_vital_intel.4_active",
+            "label": "mida gold radar buff",
+            "layers": [
+              {
+                "name": "mida_gold_radar_buff",
+                "ratings": {
+                  "15": 30,
+                  "23": 10,
+                  "25": 30
+                },
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1928",
+            "perk": "mida_gold_vital_intel",
+            "state": "4 active"
+          },
+          {
+            "activation": {
+              "kind": "condition",
+              "triggers": [
+                {
+                  "event": "while",
+                  "text": "While"
+                }
+              ]
+            },
+            "id": "mida_gold_vital_intel.5",
+            "label": "mida gold radar buff",
+            "layers": [
+              {
+                "name": "mida_gold_radar_buff",
+                "ratings": {
+                  "15": 30,
+                  "23": 10,
+                  "25": 30
+                },
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1928",
+            "perk": "mida_gold_vital_intel",
+            "state": "5"
+          }
+        ],
+        "controls": [
+          {
+            "id": "017C10B6:mida_gold_vital_intel.4_active",
+            "kind": "condition",
+            "label": "Vital Intel",
+            "state_id": "mida_gold_vital_intel.4_active"
+          }
+        ],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Barrel",
+    "mods": [],
+    "locked": {
+      "hash": "B70791D7",
+      "slug": "farshot-barrel-s",
+      "name": "Farshot Barrel",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_barrel",
+        "typeText": "Precision Barrel Mod",
+        "price": 540,
+        "image": "/_app/immutable/assets/farshot-barrel-s.BMlP99nF.webp",
+        "name": "Farshot Barrel",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Greatly increases ADS accuracy and range."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Range",
+            "value": 90
+          },
+          {
+            "name": "ADS Spread",
+            "value": 70
+          }
+        ],
+        "compatibleWeapons": [
+          "BR33 Volley Rifle",
+          "Hardline PR",
+          "Longshot",
+          "Outland",
+          "Repeater HPR",
+          "Stryder M1T",
+          "Twin Tap HBR"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Range",
+          "rating_id": 16,
+          "value": 90
+        },
+        {
+          "name": "ADS Spread",
+          "rating_id": 66,
+          "value": 70
+        }
+      ],
+      "changes": [
+        {
+          "name": "ADS Spread",
+          "before": 1.1650858,
+          "after": 0.6750497,
+          "delta": -0.4900361,
+          "rating": {
+            "base": 10,
+            "modified": 80
+          }
+        },
+        {
+          "name": "Range",
+          "before": 83.911,
+          "after": 105,
+          "delta": 21.089,
+          "rating": {
+            "base": 10,
+            "modified": 100
+          }
+        },
+        {
+          "name": "Damage Falloff End",
+          "before": 142.822,
+          "after": 185,
+          "delta": 42.178,
+          "rating": {
+            "base": 10,
+            "modified": 100
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 59.39908,
+          "after": 63.85395,
+          "delta": 4.45487
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Unique",
+    "mods": [],
+    "locked": {
+      "hash": "B039D13D",
+      "slug": "alert-extender-p",
+      "name": "Alert Extender",
+      "rarity": "Prestige",
+      "card": {
+        "rarity": "Prestige",
+        "type": "mod_unique",
+        "typeText": "Unique Mod",
+        "price": 1620,
+        "name": "Alert Extender",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Extends range of warning indicator system."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Stability",
+            "value": 10
+          },
+          {
+            "name": "Range",
+            "value": 10
+          },
+          {
+            "name": "Accuracy",
+            "value": 10
+          },
+          {
+            "name": "Reload",
+            "value": 10
+          },
+          {
+            "name": "Weapon Reserves",
+            "value": 10
+          },
+          {
+            "name": "Weight Reduction",
+            "value": 10
+          },
+          {
+            "name": "ADS Speed",
+            "value": 10
+          },
+          {
+            "name": "Handling",
+            "value": 10
+          },
+          {
+            "name": "Recoil Direction",
+            "value": 10
+          },
+          {
+            "name": "Aim Assist",
+            "value": 10
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Stability",
+          "rating_id": 15,
+          "value": 10
+        },
+        {
+          "name": "Range",
+          "rating_id": 16,
+          "value": 10
+        },
+        {
+          "name": "Accuracy",
+          "rating_id": 17,
+          "value": 10
+        },
+        {
+          "name": "Reload",
+          "rating_id": 19,
+          "value": 10
+        },
+        {
+          "name": "Weapon Reserves",
+          "rating_id": 20,
+          "value": 10
+        },
+        {
+          "name": "Weight Reduction",
+          "rating_id": 21,
+          "value": 10
+        },
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": 10
+        },
+        {
+          "name": "Handling",
+          "rating_id": 23,
+          "value": 10
+        },
+        {
+          "name": "Recoil Direction",
+          "rating_id": 24,
+          "value": 10
+        },
+        {
+          "name": "Aim Assist",
+          "rating_id": 25,
+          "value": 10
+        }
+      ],
+      "changes": [
+        {
+          "name": "Hipfire Spread",
+          "before": 2.1251564,
+          "after": 2.0001473,
+          "delta": -0.12500909999999976,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Recoil",
+          "before": 90,
+          "after": 80,
+          "delta": -10,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Range",
+          "before": 83.911,
+          "after": 87.725,
+          "delta": 3.813999999999993,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Damage Falloff End",
+          "before": 142.822,
+          "after": 150.451,
+          "delta": 7.628999999999991,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Reload Time",
+          "before": 3.423,
+          "after": 3.226,
+          "delta": -0.19700000000000006,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Equip Time",
+          "before": 0.94,
+          "after": 0.9,
+          "delta": -0.039999999999999925,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "ADS Time",
+          "before": 0.35,
+          "after": 0.333,
+          "delta": -0.01699999999999996,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Weight",
+          "before": 37.5,
+          "after": 30.000002,
+          "delta": -7.4999980000000015,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Aim Assist",
+          "before": 0.80305916,
+          "after": 0.8180602,
+          "delta": 0.015001040000000021,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 59.39908,
+          "after": 60.292,
+          "delta": 0.8929200000000037
+        },
+        {
+          "name": "Handling",
+          "before": 39.473896,
+          "after": 45.765995,
+          "delta": 6.292098999999993
+        }
+      ],
+      "perks": [
+        {
+          "id": "B039D13D",
+          "rules": [
+            {
+              "id": "80AA1731.1_active",
+              "passive": false,
+              "meta": [],
+              "effects": [
+                {
+                  "label": "Proximity Sensor Range",
+                  "amount": "+10m",
+                  "polarity": "up"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {
+          "unique": 1
+        }
+      }
+    }
+  }
+]

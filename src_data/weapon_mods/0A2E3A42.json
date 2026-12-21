@@ -1,0 +1,454 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "BF7B15D8",
+      "slug": "torch-bug",
+      "name": "Torch Bug",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 207,
+        "image": "/_app/immutable/assets/hurricane.B5Vj4x3Q.webp",
+        "name": "Torch Bug",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Eliminating a hostile causes them to "
+          },
+          {
+            "kind": "text",
+            "text": "explode",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": "."
+          }
+        ],
+        "traitName": "Universal Chip Mod",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Chip mods can be installed onto any weapon."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Reload",
+            "value": 30
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Reload",
+          "rating_id": 19,
+          "value": 30
+        }
+      ],
+      "changes": [
+        {
+          "name": "Reload Time",
+          "before": 3.596,
+          "after": 3.074,
+          "delta": -0.5220000000000002,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 48.520805,
+          "after": 49.74904,
+          "delta": 1.228234999999998
+        }
+      ],
+      "perks": [
+        {
+          "id": "BF7B15D8",
+          "rules": [
+            {
+              "id": "kills_make_explosion.2_active",
+              "passive": false,
+              "meta": [
+                "Within 4m"
+              ],
+              "effects": [
+                {
+                  "label": "Explosion Damage",
+                  "amount": "10 – 35"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "event",
+              "triggers": [
+                {
+                  "event": "elimination",
+                  "text": "Eliminate any hostile",
+                  "victims": [
+                    "runner",
+                    "uesc_base",
+                    "uesc_elite",
+                    "uesc_miniboss",
+                    "uesc_boss"
+                  ]
+                }
+              ]
+            },
+            "id": "kills_make_explosion.2_active",
+            "label": "detonation t1",
+            "layers": [
+              {
+                "area_radius": 4,
+                "name": "detonation_t1",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1991",
+            "perk": "kills_make_explosion",
+            "state": "2 active"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Magazine",
+    "mods": [],
+    "locked": {
+      "hash": "CAB377D1",
+      "slug": "hi-cap-chamber-d",
+      "name": "Hi-Cap Chamber",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_mag",
+        "typeText": "Volt Array Mod",
+        "price": 234,
+        "image": "/_app/immutable/assets/hi-cap-chamber-d.DUfdfi1Y.webp",
+        "name": "Hi-Cap Chamber",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Greatly increases magazine size."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Magazine",
+            "value": 50
+          }
+        ],
+        "compatibleWeapons": [
+          "V11 Punch",
+          "V22 Volt Thrower",
+          "V66 Lookout",
+          "V75 SCAR"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Magazine",
+          "rating_id": 18,
+          "value": 50
+        }
+      ],
+      "changes": [
+        {
+          "name": "Volt Drain",
+          "before": 4.5,
+          "after": 3,
+          "delta": -1.5,
+          "rating": {
+            "base": 10,
+            "modified": 60
+          }
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Optic",
+    "mods": [],
+    "locked": {
+      "hash": "72AFAF02",
+      "slug": "oracle-lens-d",
+      "name": "Oracle Lens",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_optic",
+        "typeText": "Pistol Optic Mod",
+        "price": 153,
+        "image": "/_app/immutable/assets/oracle-lens-d.YZQ5GOUz.webp",
+        "name": "Oracle Lens",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Greatly increases zoom and increases ADS accuracy and accuracy while moving."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Zoom",
+            "value": 3
+          },
+          {
+            "name": "Moving Accuracy",
+            "value": 20
+          },
+          {
+            "name": "ADS Spread",
+            "value": 60
+          }
+        ],
+        "compatibleWeapons": [
+          "CE Tactical Sidearm",
+          "KKV-9SD",
+          "Magnum MC",
+          "V11 Punch"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Zoom",
+          "rating_id": 13,
+          "value": 3
+        },
+        {
+          "name": "ADS Spread",
+          "rating_id": 66,
+          "value": 60
+        },
+        {
+          "name": "Moving Accuracy",
+          "rating_id": 65,
+          "value": 20
+        }
+      ],
+      "changes": [
+        {
+          "name": "Zoom",
+          "before": 1.1,
+          "after": 1.07,
+          "delta": -0.030000000000000027,
+          "rating": {
+            "base": 0,
+            "modified": 3
+          }
+        },
+        {
+          "name": "ADS Spread",
+          "before": 1.7191266,
+          "after": 1.1045814,
+          "delta": -0.6145452,
+          "rating": {
+            "base": 10,
+            "modified": 70
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 36.025776,
+          "after": 41.612553,
+          "delta": 5.586776999999998
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Barrel",
+    "mods": [],
+    "locked": {
+      "hash": "4118BE62",
+      "slug": "hipshot-dampener-d",
+      "name": "Hipshot Dampener",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_barrel",
+        "typeText": "Volt Dampener Mod",
+        "price": 180,
+        "image": "/_app/immutable/assets/hipshot-dampener-d.Dkp8NOma.webp",
+        "name": "Hipshot Dampener",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Increases accuracy when firing from the hip, movement speed with this weapon, and accuracy while moving."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Accuracy",
+            "value": 60
+          },
+          {
+            "name": "Weight Reduction",
+            "value": 30
+          },
+          {
+            "name": "Moving Accuracy",
+            "value": 60
+          }
+        ],
+        "compatibleWeapons": [
+          "V11 Punch",
+          "V22 Volt Thrower",
+          "V75 SCAR"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Accuracy",
+          "rating_id": 17,
+          "value": 60
+        },
+        {
+          "name": "Weight Reduction",
+          "rating_id": 21,
+          "value": 30
+        },
+        {
+          "name": "Moving Accuracy",
+          "rating_id": 65,
+          "value": 60
+        }
+      ],
+      "changes": [
+        {
+          "name": "Hipfire Spread",
+          "before": 3.12523,
+          "after": 2.375175,
+          "delta": -0.7500550000000001,
+          "rating": {
+            "base": 10,
+            "modified": 70
+          }
+        },
+        {
+          "name": "Weight",
+          "before": 26,
+          "after": 20,
+          "delta": -6,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 36.025776,
+          "after": 41.383316,
+          "delta": 5.35754
+        },
+        {
+          "name": "Handling",
+          "before": 48.520805,
+          "after": 51.18747,
+          "delta": 2.6666649999999947
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Unique",
+    "mods": [],
+    "locked": {
+      "hash": "2983C32A",
+      "slug": "unique-mod-v11-quick-charge-std",
+      "name": "Unique Mod (V11 Quick Charge)",
+      "rarity": "Standard",
+      "card": {
+        "rarity": "Standard",
+        "type": "mod_unique",
+        "typeText": "Unique Mod",
+        "price": 20,
+        "name": "Unique Mod (V11 Quick Charge)",
+        "ratings": [
+          {
+            "name": "Charge Time",
+            "value": 40
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Charge Time",
+          "rating_id": 26,
+          "value": 40
+        }
+      ],
+      "changes": [
+        {
+          "name": "Charge Time",
+          "before": 1.35,
+          "after": 0.9,
+          "delta": -0.45000000000000007,
+          "rating": {
+            "base": 50,
+            "modified": 90
+          }
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

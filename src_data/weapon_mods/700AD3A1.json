@@ -1,0 +1,549 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "FB3BA585",
+      "slug": "toxic-replicator",
+      "name": "Toxic Replicator",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 621,
+        "image": "/_app/immutable/assets/hurricane.B5Vj4x3Q.webp",
+        "name": "Toxic Replicator",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Eliminating hostiles afflicted by "
+          },
+          {
+            "kind": "icon",
+            "icon": "status_toxin"
+          },
+          {
+            "kind": "text",
+            "text": " Toxin",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " creates a burst of "
+          },
+          {
+            "kind": "icon",
+            "icon": "status_toxin"
+          },
+          {
+            "kind": "text",
+            "text": " Toxin",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " at their location."
+          }
+        ],
+        "traitName": "Universal Chip Mod",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Chip mods can be installed onto any weapon."
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [
+        {
+          "id": "FB3BA585",
+          "rules": [
+            {
+              "id": "killing_tox_spreads_tox.2_active",
+              "passive": false,
+              "meta": [],
+              "effects": [
+                {
+                  "label": "Radius",
+                  "amount": "3m"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "event",
+              "triggers": [
+                {
+                  "event": "elimination",
+                  "target_status": "status_effect_poison",
+                  "text": "Eliminate any hostile · target has status_effect_poison",
+                  "victims": [
+                    "runner",
+                    "uesc_base",
+                    "uesc_elite",
+                    "uesc_miniboss",
+                    "uesc_boss"
+                  ]
+                }
+              ]
+            },
+            "id": "killing_tox_spreads_tox.2_active",
+            "label": "killing tox spreads tox detonation",
+            "layers": [
+              {
+                "area_radius": 3,
+                "name": "killing_tox_spreads_tox_detonation",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1714",
+            "perk": "killing_tox_spreads_tox",
+            "state": "2 active"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Magazine",
+    "mods": [],
+    "locked": {
+      "hash": "4FF2D097",
+      "slug": "drum-mag-e",
+      "name": "Drum Mag",
+      "rarity": "Enhanced",
+      "card": {
+        "rarity": "Enhanced",
+        "type": "mod_mag",
+        "typeText": "Assault Magazine Mod",
+        "price": 78,
+        "image": "/_app/immutable/assets/drum-mag-e.BcwgvTcQ.webp",
+        "name": "Drum Mag",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Increases magazine size."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Magazine",
+            "value": 30
+          }
+        ],
+        "compatibleWeapons": [
+          "Bully SMG",
+          "Copperhead RF",
+          "Impact H-AR",
+          "M77 Assault Rifle",
+          "Overrun AR"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Magazine",
+          "rating_id": 18,
+          "value": 30
+        }
+      ],
+      "changes": [
+        {
+          "name": "Magazine",
+          "before": 30,
+          "after": 39,
+          "delta": 9,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Optic",
+    "mods": [],
+    "locked": {
+      "hash": "C3236298",
+      "slug": "twinscope-optic-e",
+      "name": "TwinScope Optic",
+      "rarity": "Enhanced",
+      "card": {
+        "rarity": "Enhanced",
+        "type": "mod_optic",
+        "typeText": "Assault Optic Mod",
+        "price": 69,
+        "image": "/_app/immutable/assets/twinscope-optic-e.CnDZ8xUk.webp",
+        "name": "TwinScope Optic",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Slightly increases zoom, ADS speed, and ADS accuracy."
+          }
+        ],
+        "traitName": "Toggle Zoom",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "[Key] Press: "
+          },
+          {
+            "kind": "text",
+            "text": "Toggle zoom",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " level while aimed down sights."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Zoom",
+            "value": 14
+          },
+          {
+            "name": "ADS Speed",
+            "value": 10
+          },
+          {
+            "name": "ADS Spread",
+            "value": 20
+          }
+        ],
+        "compatibleWeapons": [
+          "BRRT SMG",
+          "Bully SMG",
+          "Copperhead RF",
+          "Impact H-AR",
+          "Overrun AR",
+          "V75 SCAR"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Zoom",
+          "rating_id": 13,
+          "value": 14
+        },
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": 10
+        },
+        {
+          "name": "ADS Spread",
+          "rating_id": 66,
+          "value": 20
+        }
+      ],
+      "changes": [
+        {
+          "name": "Zoom",
+          "before": 1.1,
+          "after": 1.4,
+          "delta": 0.2999999999999998,
+          "rating": {
+            "base": 0,
+            "modified": 14
+          }
+        },
+        {
+          "name": "ADS Spread",
+          "before": 1.060078,
+          "after": 0.99207306,
+          "delta": -0.06800494000000012,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "ADS Time",
+          "before": 0.425,
+          "after": 0.4,
+          "delta": -0.024999999999999967,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 49.278896,
+          "after": 49.89712,
+          "delta": 0.6182239999999979
+        },
+        {
+          "name": "Handling",
+          "before": 46.02445,
+          "after": 46.262543,
+          "delta": 0.23809299999999922
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "always"
+            },
+            "id": "80AA192A.0_default_state",
+            "label": "0 default state",
+            "layers": [
+              {
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA192A",
+            "perk": "80AA192A",
+            "state": "0 default_state"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Barrel",
+    "mods": [],
+    "locked": {
+      "hash": "EE61EAEC",
+      "slug": "nano-suppressor-e",
+      "name": "Nano-Suppressor",
+      "rarity": "Enhanced",
+      "card": {
+        "rarity": "Enhanced",
+        "type": "mod_barrel",
+        "typeText": "CQC Barrel Mod",
+        "price": 69,
+        "image": "/_app/immutable/assets/nano-suppressor-e.DojlRBz6.webp",
+        "name": "Nano-Suppressor",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Slightly increases accuracy when firing from the hip."
+          }
+        ],
+        "traitName": "Suppressor",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Shots fired from this weapon are "
+          },
+          {
+            "kind": "text",
+            "text": "silenced",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": "."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Accuracy",
+            "value": 30
+          }
+        ],
+        "compatibleWeapons": [
+          "BRRT SMG",
+          "Bully SMG",
+          "CE Tactical Sidearm",
+          "Copperhead RF",
+          "D54 Battle Pistol",
+          "Magnum MC",
+          "Maverick"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Accuracy",
+          "rating_id": 17,
+          "value": 30
+        }
+      ],
+      "changes": [
+        {
+          "name": "Hipfire Spread",
+          "before": 2.3551733,
+          "after": 1.9001399,
+          "delta": -0.45503340000000003,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 49.278896,
+          "after": 52.529133,
+          "delta": 3.2502369999999985
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "always"
+            },
+            "id": "base.0_inactive",
+            "label": "0 inactive",
+            "layers": [
+              {
+                "strength": {
+                  "kind": "full"
+                }
+              },
+              {
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA16FF",
+            "perk": "base",
+            "state": "0 inactive"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {
+          "#7E327EC6": 1
+        }
+      }
+    }
+  },
+  {
+    "name": "Unique",
+    "mods": [],
+    "locked": {
+      "hash": "2DF2580D",
+      "slug": "unique-mod-snake-bite-std",
+      "name": "Unique Mod (Snake Bite)",
+      "rarity": "Standard",
+      "card": {
+        "rarity": "Standard",
+        "type": "mod_unique",
+        "typeText": "Unique Mod",
+        "price": 20,
+        "name": "Unique Mod (Snake Bite)",
+        "ratings": [
+          {
+            "name": "Magazine",
+            "value": 20
+          },
+          {
+            "name": "Moving Accuracy",
+            "value": 60
+          },
+          {
+            "name": "ADS Spread",
+            "value": 40
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Magazine",
+          "rating_id": 18,
+          "value": 20
+        },
+        {
+          "name": "Moving Accuracy",
+          "rating_id": 65,
+          "value": 60
+        },
+        {
+          "name": "ADS Spread",
+          "rating_id": 66,
+          "value": 40
+        }
+      ],
+      "changes": [
+        {
+          "name": "Magazine",
+          "before": 30,
+          "after": 36,
+          "delta": 6,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "ADS Spread",
+          "before": 1.060078,
+          "after": 0.92806834,
+          "delta": -0.13200966000000003,
+          "rating": {
+            "base": 10,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Moving Inaccuracy",
+          "before": 90.90909,
+          "after": 36.363636,
+          "delta": -54.54545400000001,
+          "rating": {
+            "base": 10,
+            "modified": 70
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 49.278896,
+          "after": 57.297165,
+          "delta": 8.018268999999997
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

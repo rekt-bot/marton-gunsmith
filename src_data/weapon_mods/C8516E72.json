@@ -1,0 +1,535 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "24780573",
+      "slug": "circuit-tracers",
+      "name": "Circuit Tracers",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 207,
+        "image": "/_app/immutable/assets/bushwhack.DIe-V3JI.webp",
+        "name": "Circuit Tracers",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Eliminations with this weapon "
+          },
+          {
+            "kind": "text",
+            "text": "reload the magazine",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " by a significant amount."
+          }
+        ],
+        "traitName": "Universal Chip Mod",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Chip mods can be installed onto any weapon."
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [
+        {
+          "id": "24780573",
+          "rules": [
+            {
+              "id": "80AA18AA.1_active",
+              "passive": false,
+              "meta": [],
+              "effects": [
+                {
+                  "label": "Reload",
+                  "amount": "25%"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "event",
+              "triggers": [
+                {
+                  "event": "elimination",
+                  "text": "Eliminate any hostile · not tick, tick_nest, projectile",
+                  "victims": [
+                    "runner",
+                    "uesc_base",
+                    "uesc_elite",
+                    "uesc_miniboss",
+                    "uesc_boss"
+                  ],
+                  "with": [
+                    "not tick, tick_nest, projectile"
+                  ]
+                }
+              ]
+            },
+            "id": "80AA18AA.1_active",
+            "label": "refill",
+            "layers": [
+              {
+                "name": "refill",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA18AA",
+            "perk": "80AA18AA",
+            "state": "1 active"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Magazine",
+    "mods": [],
+    "locked": {
+      "hash": "6AC27FE6",
+      "slug": "mega-belt-d",
+      "name": "Mega Belt",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_mag",
+        "typeText": "Belt-Fed Magazine Mod",
+        "price": 234,
+        "image": "/_app/immutable/assets/mega-belt-d.BBuXQhwt.webp",
+        "name": "Mega Belt",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Greatly increases magazine size."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Magazine",
+            "value": 50
+          }
+        ],
+        "compatibleWeapons": [
+          "Conquest LMG",
+          "Demolition HMG",
+          "Retaliator LMG"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Magazine",
+          "rating_id": 18,
+          "value": 50
+        }
+      ],
+      "changes": [
+        {
+          "name": "Magazine",
+          "before": 36,
+          "after": 86,
+          "delta": 50,
+          "rating": {
+            "base": 10,
+            "modified": 60
+          }
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Optic",
+    "mods": [],
+    "locked": {
+      "hash": "29B6E7A7",
+      "slug": "rangefinder-optic-1-3x-ii-d",
+      "name": "Rangefinder Optic 1.3x II",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_optic",
+        "typeText": "LMG Optic Mod",
+        "price": 207,
+        "image": "/_app/immutable/assets/rangefinder-optic-1-3x-ii-d.BJ59XRQr.webp",
+        "name": "Rangefinder Optic 1.3x II",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Slightly increases zoom and increases ADS accuracy, range, and accuracy while moving."
+          }
+        ],
+        "traitName": "Rangefinder",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Uses laser pulses to measure distance to the target."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Zoom",
+            "value": 15
+          },
+          {
+            "name": "Range",
+            "value": 20
+          },
+          {
+            "name": "Moving Accuracy",
+            "value": 20
+          },
+          {
+            "name": "ADS Spread",
+            "value": 20
+          }
+        ],
+        "compatibleWeapons": [
+          "Conquest LMG",
+          "Demolition HMG",
+          "Retaliator LMG"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Zoom",
+          "rating_id": 13,
+          "value": 15
+        },
+        {
+          "name": "Range",
+          "rating_id": 16,
+          "value": 20
+        },
+        {
+          "name": "ADS Spread",
+          "rating_id": 66,
+          "value": 20
+        },
+        {
+          "name": "Moving Accuracy",
+          "rating_id": 65,
+          "value": 20
+        }
+      ],
+      "changes": [
+        {
+          "name": "Zoom",
+          "before": 1.25,
+          "after": 1.5,
+          "delta": 0.25,
+          "rating": {
+            "base": 0,
+            "modified": 15
+          }
+        },
+        {
+          "name": "ADS Spread",
+          "before": 0.8500626,
+          "after": 0.65004784,
+          "delta": -0.20001475999999996,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Range",
+          "before": 60,
+          "after": 80,
+          "delta": 20,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Damage Falloff End",
+          "before": 110,
+          "after": 130,
+          "delta": 20,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Moving Inaccuracy",
+          "before": 90.90909,
+          "after": 72.72727,
+          "delta": -18.181820000000002,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 49.88432,
+          "after": 53.97537,
+          "delta": 4.091049999999996
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Shield",
+    "mods": [],
+    "locked": {
+      "hash": "323667A5",
+      "slug": "foundation-shield-d",
+      "name": "Foundation Shield",
+      "rarity": "Deluxe",
+      "card": {
+        "rarity": "Deluxe",
+        "type": "mod_shield",
+        "typeText": "Shield Mod",
+        "price": 207,
+        "image": "/_app/immutable/assets/foundation-shield-d.BsP6LFPx.webp",
+        "name": "Foundation Shield",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Increases accuracy while crouched and ADS accuracy."
+          }
+        ],
+        "traitName": "Assault Shield",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "[Key] Press: Activate an "
+          },
+          {
+            "kind": "text",
+            "text": "energy shield",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " that absorbs incoming damage."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Crouch Accuracy",
+            "value": 50
+          },
+          {
+            "name": "ADS Spread",
+            "value": 30
+          }
+        ],
+        "compatibleWeapons": [
+          "Conquest LMG",
+          "Demolition HMG",
+          "Retaliator LMG"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Crouch Accuracy",
+          "rating_id": 64,
+          "value": 50
+        },
+        {
+          "name": "ADS Spread",
+          "rating_id": 66,
+          "value": 30
+        }
+      ],
+      "changes": [
+        {
+          "name": "ADS Spread",
+          "before": 0.8500626,
+          "after": 0.50003684,
+          "delta": -0.35002575999999996,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Crouch Spread Bonus",
+          "before": 70,
+          "after": 40,
+          "delta": -30,
+          "rating": {
+            "base": 10,
+            "modified": 60
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 49.88432,
+          "after": 56.816376,
+          "delta": 6.932055999999996
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "event"
+            },
+            "id": "gun_shield.3",
+            "label": "slot 8",
+            "layers": [
+              {
+                "name": "slot 8",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1583",
+            "perk": "gun_shield",
+            "state": "3"
+          },
+          {
+            "activation": {
+              "kind": "condition",
+              "triggers": [
+                {
+                  "conditions": [
+                    "of_our_ancestors 0.001 to 1"
+                  ],
+                  "event": "while",
+                  "text": "While · if of_our_ancestors 0.001 to 1"
+                }
+              ]
+            },
+            "id": "gun_shield.7",
+            "label": "gun shield player hopon",
+            "layers": [
+              {
+                "name": "gun_shield_player_hopon",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1583",
+            "perk": "gun_shield",
+            "state": "7"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {
+          "gun_shield_ready": 0,
+          "gunshield_warmup": 1
+        }
+      }
+    }
+  },
+  {
+    "name": "Unique",
+    "mods": [],
+    "locked": {
+      "hash": "EB6431D8",
+      "slug": "pike-formation-std",
+      "name": "Pike Formation",
+      "rarity": "Standard",
+      "card": {
+        "rarity": "Standard",
+        "type": "mod_unique",
+        "typeText": "Unique Mod",
+        "price": 20,
+        "name": "Pike Formation",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Specialized mod for the Siege Engine LMG."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Rate of Fire",
+            "value": 10
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Rate of Fire",
+          "rating_id": 11,
+          "value": 10
+        }
+      ],
+      "changes": [
+        {
+          "name": "Rate of Fire",
+          "before": 540,
+          "after": 600,
+          "delta": 60,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Starting Rate of Fire",
+          "before": 210,
+          "after": 360,
+          "delta": 150,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

@@ -1,0 +1,406 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "B4E96659",
+      "slug": "blue-blood",
+      "name": "Blue Blood",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 621,
+        "image": "/_app/immutable/assets/heat-sink.B79_C2xt.webp",
+        "name": "Blue Blood",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Downing a hostile Runner "
+          },
+          {
+            "kind": "text",
+            "text": "restores health",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": "."
+          }
+        ],
+        "traitName": "Universal Chip Mod",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Chip mods can be installed onto any weapon."
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "event",
+              "triggers": [
+                {
+                  "event": "runner_downed",
+                  "text": "Down a Runner"
+                }
+              ]
+            },
+            "id": "restore_on_down.1_active_state",
+            "label": "restore health hopon",
+            "layers": [
+              {
+                "name": "restore_health_hopon",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1801",
+            "perk": "restore_on_down",
+            "state": "1 active_state"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Optic",
+    "mods": [],
+    "locked": {
+      "hash": "4FBAED77",
+      "slug": "rangefinder-lens-e",
+      "name": "Rangefinder Lens",
+      "rarity": "Enhanced",
+      "card": {
+        "rarity": "Enhanced",
+        "type": "mod_optic",
+        "typeText": "Pistol Optic Mod",
+        "price": 51,
+        "image": "/_app/immutable/assets/rangefinder-lens-e.CSf42xH7.webp",
+        "name": "Rangefinder Lens",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Slightly increases zoom, ADS accuracy, range, and accuracy while moving."
+          }
+        ],
+        "traitName": "Rangefinder",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Uses laser pulses to measure distance to the target."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Zoom",
+            "value": 16
+          },
+          {
+            "name": "Range",
+            "value": 10
+          },
+          {
+            "name": "Moving Accuracy",
+            "value": 10
+          },
+          {
+            "name": "ADS Spread",
+            "value": 10
+          }
+        ],
+        "compatibleWeapons": [
+          "CE Tactical Sidearm",
+          "KKV-9SD",
+          "Magnum MC",
+          "V11 Punch"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Zoom",
+          "rating_id": 13,
+          "value": 16
+        },
+        {
+          "name": "Range",
+          "rating_id": 16,
+          "value": 10
+        },
+        {
+          "name": "ADS Spread",
+          "rating_id": 66,
+          "value": 10
+        },
+        {
+          "name": "Moving Accuracy",
+          "rating_id": 65,
+          "value": 10
+        }
+      ],
+      "changes": [
+        {
+          "name": "Zoom",
+          "before": 1.4,
+          "after": 1.5999999,
+          "delta": 0.19999990000000012,
+          "rating": {
+            "base": 0,
+            "modified": 16
+          }
+        },
+        {
+          "name": "ADS Spread",
+          "before": 1.1495847,
+          "after": 1.0790795,
+          "delta": -0.07050519999999993,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Range",
+          "before": 29.5,
+          "after": 31,
+          "delta": 1.5,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Damage Falloff End",
+          "before": 39.5,
+          "after": 44,
+          "delta": 4.5,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Moving Inaccuracy",
+          "before": 85.454544,
+          "after": 79.99999,
+          "delta": -5.454554000000002,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 56.2011,
+          "after": 57.523872,
+          "delta": 1.3227720000000005
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Barrel",
+    "mods": [],
+    "locked": {
+      "hash": "8D0EFE0C",
+      "slug": "precision-barrel-e",
+      "name": "Precision Barrel",
+      "rarity": "Enhanced",
+      "card": {
+        "rarity": "Enhanced",
+        "type": "mod_barrel",
+        "typeText": "CQC Barrel Mod",
+        "price": 60,
+        "image": "/_app/immutable/assets/precision-barrel-e.DlTBcgLK.webp",
+        "name": "Precision Barrel",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Slightly increases ADS accuracy and range."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Range",
+            "value": 20
+          },
+          {
+            "name": "ADS Spread",
+            "value": 20
+          }
+        ],
+        "compatibleWeapons": [
+          "BRRT SMG",
+          "Bully SMG",
+          "CE Tactical Sidearm",
+          "Copperhead RF",
+          "D54 Battle Pistol",
+          "Magnum MC",
+          "Maverick"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Range",
+          "rating_id": 16,
+          "value": 20
+        },
+        {
+          "name": "ADS Spread",
+          "rating_id": 66,
+          "value": 20
+        }
+      ],
+      "changes": [
+        {
+          "name": "ADS Spread",
+          "before": 1.1495847,
+          "after": 1.0080742,
+          "delta": -0.14151049999999987,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Range",
+          "before": 29.5,
+          "after": 32.5,
+          "delta": 3,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Damage Falloff End",
+          "before": 39.5,
+          "after": 48.5,
+          "delta": 9,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 56.2011,
+          "after": 57.48756,
+          "delta": 1.2864600000000053
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Unique",
+    "mods": [],
+    "locked": {
+      "hash": "8C5DCFD5",
+      "slug": "unique-mod-ranger-mc-std",
+      "name": "Unique Mod (Ranger MC)",
+      "rarity": "Standard",
+      "card": {
+        "rarity": "Standard",
+        "type": "mod_unique",
+        "typeText": "Unique Mod",
+        "price": 20,
+        "name": "Unique Mod (Ranger MC)",
+        "ratings": [
+          {
+            "name": "Range",
+            "value": 60
+          },
+          {
+            "name": "Aim Assist",
+            "value": 60
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Range",
+          "rating_id": 16,
+          "value": 60
+        },
+        {
+          "name": "Aim Assist",
+          "rating_id": 25,
+          "value": 60
+        }
+      ],
+      "changes": [
+        {
+          "name": "Range",
+          "before": 29.5,
+          "after": 38.5,
+          "delta": 9,
+          "rating": {
+            "base": 10,
+            "modified": 70
+          }
+        },
+        {
+          "name": "Damage Falloff End",
+          "before": 39.5,
+          "after": 66.5,
+          "delta": 27,
+          "rating": {
+            "base": 10,
+            "modified": 70
+          }
+        },
+        {
+          "name": "Aim Assist",
+          "before": 1.2750939,
+          "after": 1.425105,
+          "delta": 0.15001110000000017,
+          "rating": {
+            "base": 10,
+            "modified": 70
+          }
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

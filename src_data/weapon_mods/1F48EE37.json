@@ -1,0 +1,866 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "0A00B80A",
+      "slug": "hurricane",
+      "name": "Hurricane",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 621,
+        "image": "/_app/immutable/assets/hurricane.B5Vj4x3Q.webp",
+        "name": "Hurricane",
+        "description": [
+          {
+            "kind": "text",
+            "text": "While airborne, this weapon has "
+          },
+          {
+            "kind": "text",
+            "text": "increased stability",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " and "
+          },
+          {
+            "kind": "text",
+            "text": "greatly reduced accuracy penalties",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": "."
+          }
+        ],
+        "traitName": "Universal Chip Mod",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Chip mods can be installed onto any weapon."
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [
+        {
+          "id": "0A00B80A",
+          "rules": [
+            {
+              "id": "buff_air_accuracy.2_active",
+              "passive": false,
+              "meta": [],
+              "effects": [
+                {
+                  "label": "Accuracy",
+                  "amount": "+20",
+                  "polarity": "up"
+                },
+                {
+                  "label": "ADS Spread",
+                  "amount": "+20",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Moving Accuracy",
+                  "amount": "+20",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Airborne Spread",
+                  "amount": "-100%",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Stability",
+                  "amount": "+80",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Aim Assist",
+                  "amount": "+20",
+                  "polarity": "up"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "condition",
+              "triggers": [
+                {
+                  "conditions": [
+                    "airborne 1 to 1"
+                  ],
+                  "event": "while",
+                  "text": "While · if airborne 1 to 1"
+                }
+              ]
+            },
+            "id": "buff_air_accuracy.2_active",
+            "label": "buff air accuracy t4",
+            "layers": [
+              {
+                "name": "buff_air_accuracy_t4",
+                "ratings": {
+                  "15": 80,
+                  "17": 20,
+                  "25": 20,
+                  "65": 20,
+                  "66": 20
+                },
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1864",
+            "perk": "buff_air_accuracy",
+            "state": "2 active"
+          }
+        ],
+        "controls": [
+          {
+            "id": "0A00B80A:buff_air_accuracy.2_active",
+            "kind": "condition",
+            "label": "Hurricane",
+            "state_id": "buff_air_accuracy.2_active"
+          }
+        ],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Magazine",
+    "mods": [],
+    "locked": {
+      "hash": "DA90E6C6",
+      "slug": "combat-mag-s",
+      "name": "Combat Mag",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_mag",
+        "typeText": "Precision Magazine Mod",
+        "price": 621,
+        "image": "/_app/immutable/assets/combat-mag-s.DLDgn8je.webp",
+        "name": "Combat Mag",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Greatly increases magazine size and reload speed."
+          }
+        ],
+        "traitName": "Vector Rounds",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "After aiming down sights for a short duration, this weapon's next shot "
+          },
+          {
+            "kind": "text",
+            "text": "reveals",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " nearby structures and hostiles."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Magazine",
+            "value": 30
+          },
+          {
+            "name": "Reload",
+            "value": 70
+          }
+        ],
+        "compatibleWeapons": [
+          "BR33 Volley Rifle",
+          "Hardline PR",
+          "Longshot",
+          "Stryder M1T",
+          "Twin Tap HBR"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Magazine",
+          "rating_id": 18,
+          "value": 30
+        },
+        {
+          "name": "Reload",
+          "rating_id": 19,
+          "value": 70
+        }
+      ],
+      "changes": [
+        {
+          "name": "Magazine",
+          "before": 27,
+          "after": 45,
+          "delta": 18,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Reload Time",
+          "before": 3,
+          "after": 1.941,
+          "delta": -1.059,
+          "rating": {
+            "base": 10,
+            "modified": 80
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 44.75522,
+          "after": 47.246986,
+          "delta": 2.4917659999999984
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "event",
+              "threshold": {
+                "input": {
+                  "name": "#091D1D44"
+                },
+                "op": "<",
+                "value": 1
+              },
+              "triggers": [
+                {
+                  "conditions": [
+                    "#091D1D44 < 1"
+                  ],
+                  "event": "trigger 0x1c",
+                  "text": "trigger 0x1c · if #091D1D44 < 1"
+                }
+              ]
+            },
+            "id": "glow_rounds.3_active",
+            "label": "glow round projectile",
+            "layers": [
+              {
+                "area_radius": 4,
+                "name": "glow_round_projectile",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1726",
+            "perk": "glow_rounds",
+            "state": "3 active"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Optic",
+    "mods": [],
+    "locked": {
+      "hash": "44309C23",
+      "slug": "cold-vigilance-scope-s",
+      "name": "Cold Vigilance Scope",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_optic",
+        "typeText": "Precision Optic Mod",
+        "price": 621,
+        "image": "/_app/immutable/assets/cold-vigilance-scope-s.Dj_83O-9.webp",
+        "name": "Cold Vigilance Scope",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Greatly increases zoom, ADS speed, ADS accuracy, and accuracy while moving."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Zoom",
+            "value": 16
+          },
+          {
+            "name": "ADS Speed",
+            "value": 70
+          },
+          {
+            "name": "Moving Accuracy",
+            "value": 40
+          },
+          {
+            "name": "ADS Spread",
+            "value": 30
+          }
+        ],
+        "compatibleWeapons": [
+          "BR33 Volley Rifle",
+          "Hardline PR",
+          "Repeater HPR",
+          "Stryder M1T",
+          "Twin Tap HBR",
+          "V66 Lookout"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Zoom",
+          "rating_id": 13,
+          "value": 16
+        },
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": 70
+        },
+        {
+          "name": "ADS Spread",
+          "rating_id": 66,
+          "value": 30
+        },
+        {
+          "name": "Moving Accuracy",
+          "rating_id": 65,
+          "value": 40
+        }
+      ],
+      "changes": [
+        {
+          "name": "Zoom",
+          "before": 1.4,
+          "after": 1.5999999,
+          "delta": 0.19999990000000012,
+          "rating": {
+            "base": 0,
+            "modified": 16
+          }
+        },
+        {
+          "name": "ADS Spread",
+          "before": 0.9620709,
+          "after": 0.87806463,
+          "delta": -0.08400626999999994,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "ADS Time",
+          "before": 0.4,
+          "after": 0.233,
+          "delta": -0.167,
+          "rating": {
+            "base": 10,
+            "modified": 80
+          }
+        },
+        {
+          "name": "Moving Inaccuracy",
+          "before": 16.363638,
+          "after": 9.090909,
+          "delta": -7.272729000000002,
+          "rating": {
+            "base": 10,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 61.220276,
+          "after": 62.893063,
+          "delta": 1.6727869999999996
+        },
+        {
+          "name": "Handling",
+          "before": 44.75522,
+          "after": 46.345695,
+          "delta": 1.5904749999999979
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Barrel",
+    "mods": [],
+    "locked": {
+      "hash": "66F57040",
+      "slug": "lockout-muzzle-brake-p",
+      "name": "Lockout Muzzle Brake",
+      "rarity": "Prestige",
+      "card": {
+        "rarity": "Prestige",
+        "type": "mod_barrel",
+        "typeText": "Precision Barrel Mod",
+        "price": 1620,
+        "image": "/_app/immutable/assets/lockout-muzzle-brake-p.BI10qCaC.webp",
+        "name": "Lockout Muzzle Brake",
+        "description": [
+          {
+            "kind": "text",
+            "text": "A custom-made mod for the BR33 Volley Rifle. Suppresses fire. Increases movement speed."
+          }
+        ],
+        "traitName": "Lockout Muzzle Brake",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "While firing from the hip, this weapon has greatly "
+          },
+          {
+            "kind": "text",
+            "text": "increased accuracy",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": ", "
+          },
+          {
+            "kind": "text",
+            "text": "stability",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": ", and "
+          },
+          {
+            "kind": "text",
+            "text": "range",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": "."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Accuracy",
+            "value": 90
+          },
+          {
+            "name": "Weight Reduction",
+            "value": 90
+          }
+        ],
+        "compatibleWeapons": [
+          "BR33 Volley Rifle"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Accuracy",
+          "rating_id": 17,
+          "value": 90
+        },
+        {
+          "name": "Weight Reduction",
+          "rating_id": 21,
+          "value": 90
+        }
+      ],
+      "changes": [
+        {
+          "name": "Hipfire Spread",
+          "before": 2.200162,
+          "after": 0.40002945,
+          "delta": -1.8001325500000003,
+          "rating": {
+            "base": 10,
+            "modified": 100
+          }
+        },
+        {
+          "name": "Weight",
+          "before": 28,
+          "after": 10,
+          "delta": -18,
+          "rating": {
+            "base": 10,
+            "modified": 100
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 61.220276,
+          "after": 74.07837,
+          "delta": 12.858094000000008
+        },
+        {
+          "name": "Handling",
+          "before": 44.75522,
+          "after": 52.755226,
+          "delta": 8.000005999999999
+        }
+      ],
+      "perks": [
+        {
+          "id": "66F57040",
+          "rules": [
+            {
+              "id": "burst_light_01.1",
+              "passive": false,
+              "meta": [
+                "Up to 4 Stacks"
+              ],
+              "effects": [
+                {
+                  "label": "Accuracy",
+                  "amount": "+90",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Hipfire Spread",
+                  "amount": "-99%",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Moving Accuracy",
+                  "amount": "+90",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Muzzle Velocity",
+                  "amount": "+25 – +60",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Weight Reduction",
+                  "amount": "+90",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Stability",
+                  "amount": "+95",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Aim Assist",
+                  "amount": "+90",
+                  "polarity": "up"
+                },
+                {
+                  "label": "Range",
+                  "amount": "+25 – +60",
+                  "polarity": "up"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "default",
+              "until": [
+                {
+                  "event": "trigger 0x18",
+                  "text": "trigger 0x18"
+                }
+              ]
+            },
+            "id": "burst_light_01.1",
+            "label": "hipfire bonus hopon",
+            "layers": [
+              {
+                "name": "hipfire_bonus_hopon",
+                "ratings": {
+                  "15": 95,
+                  "17": 90,
+                  "21": 90,
+                  "25": 90,
+                  "65": 90
+                },
+                "stat_effects": [
+                  {
+                    "applies_to_card": true,
+                    "factor": 0.01,
+                    "op": "multiply",
+                    "stat": "Hipfire Spread"
+                  }
+                ],
+                "strength": {
+                  "kind": "full"
+                }
+              },
+              {
+                "name": "hipfire_bonus_range",
+                "ratings": {
+                  "16": 25,
+                  "27": 25
+                },
+                "strength": {
+                  "input": {
+                    "name": "zoom_amount"
+                  },
+                  "kind": "scaled",
+                  "points": [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      0.25,
+                      1
+                    ],
+                    [
+                      0.5,
+                      1
+                    ],
+                    [
+                      0.75,
+                      1
+                    ],
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      1.4941
+                    ],
+                    [
+                      3,
+                      2.3176
+                    ],
+                    [
+                      4,
+                      2.4
+                    ],
+                    [
+                      5,
+                      2.4
+                    ]
+                  ]
+                }
+              }
+            ],
+            "machine": "80AA158E",
+            "perk": "burst_light_01",
+            "state": "1"
+          },
+          {
+            "activation": {
+              "kind": "always"
+            },
+            "id": "base.0_inactive",
+            "label": "0 inactive",
+            "layers": [
+              {
+                "strength": {
+                  "kind": "full"
+                }
+              },
+              {
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA16FF",
+            "perk": "base",
+            "state": "0 inactive"
+          }
+        ],
+        "controls": [
+          {
+            "id": "66F57040:burst_light_01.1",
+            "kind": "condition",
+            "label": "Lockout Muzzle Brake",
+            "state_id": "burst_light_01.1"
+          }
+        ],
+        "rounds": [],
+        "sets": {
+          "#7E327EC6": 1
+        }
+      }
+    }
+  },
+  {
+    "name": "Unique",
+    "mods": [],
+    "locked": {
+      "hash": "641636C3",
+      "slug": "unique-mod-competitive-integrity-p",
+      "name": "Unique Mod (Competitive Integrity)",
+      "rarity": "Prestige",
+      "card": {
+        "rarity": "Prestige",
+        "type": "mod_unique",
+        "typeText": "Unique Mod",
+        "price": 1620,
+        "name": "Unique Mod (Competitive Integrity)",
+        "ratings": [
+          {
+            "name": "Reload",
+            "value": 20
+          },
+          {
+            "name": "Weight Reduction",
+            "value": 10
+          },
+          {
+            "name": "ADS Speed",
+            "value": 20
+          },
+          {
+            "name": "Handling",
+            "value": 20
+          },
+          {
+            "name": "ADS Spread",
+            "value": 20
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Reload",
+          "rating_id": 19,
+          "value": 20
+        },
+        {
+          "name": "Weight Reduction",
+          "rating_id": 21,
+          "value": 10
+        },
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": 20
+        },
+        {
+          "name": "Handling",
+          "rating_id": 23,
+          "value": 20
+        },
+        {
+          "name": "ADS Spread",
+          "rating_id": 66,
+          "value": 20
+        }
+      ],
+      "changes": [
+        {
+          "name": "ADS Spread",
+          "before": 0.9620709,
+          "after": 0.9060668,
+          "delta": -0.0560041,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Reload Time",
+          "before": 3,
+          "after": 2.6,
+          "delta": -0.3999999999999999,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Equip Time",
+          "before": 0.94,
+          "after": 0.85,
+          "delta": -0.08999999999999997,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "ADS Time",
+          "before": 0.4,
+          "after": 0.367,
+          "delta": -0.03300000000000003,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Weight",
+          "before": 28,
+          "after": 26,
+          "delta": -2,
+          "rating": {
+            "base": 10,
+            "modified": 20
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 61.220276,
+          "after": 61.72941,
+          "delta": 0.5091340000000031
+        },
+        {
+          "name": "Handling",
+          "before": 44.75522,
+          "after": 47.649567,
+          "delta": 2.8943469999999962
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

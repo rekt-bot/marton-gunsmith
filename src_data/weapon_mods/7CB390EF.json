@@ -1,0 +1,338 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "B2DF2261",
+      "slug": "bounty-hunter",
+      "name": "Bounty Hunter",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 621,
+        "image": "/_app/immutable/assets/bushwhack.DIe-V3JI.webp",
+        "name": "Bounty Hunter",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Eliminating UESC "
+          },
+          {
+            "kind": "text",
+            "text": "pays you a generous amount of credits",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": "."
+          }
+        ],
+        "traitName": "Insurrection",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "This weapon deals significantly "
+          },
+          {
+            "kind": "text",
+            "text": "increased damage against UESC",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " forces."
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [
+        {
+          "id": "7B4A0876",
+          "rules": [
+            {
+              "id": "80AA18AD.1_active_state",
+              "passive": false,
+              "meta": [],
+              "effects": [
+                {
+                  "label": "Damage",
+                  "amount": "+12% vs UESC",
+                  "polarity": "up"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "always",
+              "triggers": [
+                {
+                  "event": "equip",
+                  "text": "Ready a weapon"
+                }
+              ]
+            },
+            "id": "kill_uesc_for_cash.1_active",
+            "label": "kill uesc for cash t4",
+            "layers": [
+              {
+                "name": "kill_uesc_for_cash_t4",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1524",
+            "perk": "kill_uesc_for_cash",
+            "state": "1 active"
+          },
+          {
+            "activation": {
+              "kind": "always",
+              "triggers": [
+                {
+                  "event": "equip",
+                  "text": "Ready a weapon"
+                }
+              ]
+            },
+            "damage_bonus": [
+              {
+                "kind": "full",
+                "multiplier": 1.12
+              }
+            ],
+            "id": "80AA18AD.1_active_state",
+            "label": "1 active state",
+            "layers": [],
+            "machine": "80AA18AD",
+            "perk": "80AA18AD",
+            "state": "1 active_state"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Magazine",
+    "mods": [],
+    "locked": {
+      "hash": "44055F92",
+      "slug": "hi-cap-heat-sink-s",
+      "name": "Hi-Cap Heat Sink",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_mag",
+        "typeText": "Volt Cell Mod",
+        "price": 701,
+        "image": "/_app/immutable/assets/hi-cap-heat-sink-s.B1pI2O6J.webp",
+        "name": "Hi-Cap Heat Sink",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Massively increases magazine size."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Magazine",
+            "value": 80
+          }
+        ],
+        "compatibleWeapons": [
+          "V00 ZEUS RG",
+          "V17 Flamethrower",
+          "V85 Circuit Breaker",
+          "V99 Channel Rifle"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Magazine",
+          "rating_id": 18,
+          "value": 80
+        }
+      ],
+      "changes": [
+        {
+          "name": "Volt Drain",
+          "before": 20,
+          "after": 7.2,
+          "delta": -12.8,
+          "rating": {
+            "base": 10,
+            "modified": 90
+          }
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Generator",
+    "mods": [],
+    "locked": {
+      "hash": "F98E4C73",
+      "slug": "turbo-generator-s",
+      "name": "Turbo Generator",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_generator",
+        "typeText": "Generator Mod",
+        "price": 621,
+        "image": "/_app/immutable/assets/turbo-generator-s.BqIVrmZt.webp",
+        "name": "Turbo Generator",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Greatly increases ADS speed and decreases charge time."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "ADS Speed",
+            "value": 80
+          },
+          {
+            "name": "Charge Time",
+            "value": 90
+          }
+        ],
+        "compatibleWeapons": [
+          "ARES RG",
+          "V00 ZEUS RG"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": 80
+        },
+        {
+          "name": "Charge Time",
+          "rating_id": 26,
+          "value": 90
+        }
+      ],
+      "changes": [
+        {
+          "name": "Charge Time",
+          "before": 1,
+          "after": 0.4,
+          "delta": -0.6,
+          "rating": {
+            "base": 10,
+            "modified": 100
+          }
+        },
+        {
+          "name": "ADS Time",
+          "before": 0.55,
+          "after": 0.35,
+          "delta": -0.20000000000000007,
+          "rating": {
+            "base": 10,
+            "modified": 90
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 40.419815,
+          "after": 45.340446,
+          "delta": 4.920631
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Unique",
+    "mods": [],
+    "locked": {
+      "hash": "7BFA4972",
+      "slug": "unique-mod-v00-fulmina-std",
+      "name": "Unique Mod (V00 Fulmina)",
+      "rarity": "Standard",
+      "card": {
+        "rarity": "Standard",
+        "type": "mod_unique",
+        "typeText": "Unique Mod",
+        "price": 20,
+        "name": "Unique Mod (V00 Fulmina)",
+        "ratings": [
+          {
+            "name": "Reload",
+            "value": 40
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Reload",
+          "rating_id": 19,
+          "value": 40
+        }
+      ],
+      "changes": [
+        {
+          "name": "Reload Time",
+          "before": 3.498,
+          "after": 2.706,
+          "delta": -0.7920000000000003,
+          "rating": {
+            "base": 40,
+            "modified": 80
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 40.419815,
+          "after": 41.97275,
+          "delta": 1.552934999999998
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

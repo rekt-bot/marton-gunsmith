@@ -1,0 +1,529 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "C69B9C85",
+      "slug": "circuit-tracers",
+      "name": "Circuit Tracers",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 621,
+        "image": "/_app/immutable/assets/bushwhack.DIe-V3JI.webp",
+        "name": "Circuit Tracers",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Eliminations with this weapon "
+          },
+          {
+            "kind": "text",
+            "text": "reload the magazine",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " by a massive amount."
+          }
+        ],
+        "traitName": "Universal Chip Mod",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "Chip mods can be installed onto any weapon."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Charge Time",
+            "value": 90
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Charge Time",
+          "rating_id": 26,
+          "value": 90
+        }
+      ],
+      "changes": [],
+      "perks": [
+        {
+          "id": "C69B9C85",
+          "rules": [
+            {
+              "id": "80AA1B39.1_active",
+              "passive": false,
+              "meta": [],
+              "effects": [
+                {
+                  "label": "Reload",
+                  "amount": "30%"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "event",
+              "triggers": [
+                {
+                  "event": "elimination",
+                  "text": "Eliminate any hostile · not tick, tick_nest, projectile",
+                  "victims": [
+                    "runner",
+                    "uesc_base",
+                    "uesc_elite",
+                    "uesc_miniboss",
+                    "uesc_boss"
+                  ],
+                  "with": [
+                    "not tick, tick_nest, projectile"
+                  ]
+                }
+              ]
+            },
+            "id": "80AA1B39.1_active",
+            "label": "refill",
+            "layers": [
+              {
+                "name": "refill",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1B39",
+            "perk": "80AA1B39",
+            "state": "1 active"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Magazine",
+    "mods": [],
+    "locked": {
+      "hash": "6AC27FE5",
+      "slug": "mega-belt-s",
+      "name": "Mega Belt",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_mag",
+        "typeText": "Belt-Fed Magazine Mod",
+        "price": 701,
+        "image": "/_app/immutable/assets/mega-belt-s.B_v5MDP5.webp",
+        "name": "Mega Belt",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Massively increases magazine size."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Magazine",
+            "value": 80
+          }
+        ],
+        "compatibleWeapons": [
+          "Conquest LMG",
+          "Demolition HMG",
+          "Retaliator LMG"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Magazine",
+          "rating_id": 18,
+          "value": 80
+        }
+      ],
+      "changes": [
+        {
+          "name": "Magazine",
+          "before": 44,
+          "after": 133,
+          "delta": 89,
+          "rating": {
+            "base": 10,
+            "modified": 90
+          }
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Optic",
+    "mods": [],
+    "locked": {
+      "hash": "7E8E03C4",
+      "slug": "clear-eyed-lens-s",
+      "name": "Clear-Eyed Lens",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_optic",
+        "typeText": "LMG Optic Mod",
+        "price": 621,
+        "image": "/_app/immutable/assets/clear-eyed-lens-s.CcWb_Vbu.webp",
+        "name": "Clear-Eyed Lens",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Slightly increases zoom and greatly increases ADS accuracy, range, and accuracy while crouched."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Zoom",
+            "value": 14
+          },
+          {
+            "name": "Range",
+            "value": 40
+          },
+          {
+            "name": "Crouch Accuracy",
+            "value": 30
+          },
+          {
+            "name": "ADS Spread",
+            "value": 70
+          }
+        ],
+        "compatibleWeapons": [
+          "Conquest LMG",
+          "Demolition HMG",
+          "Retaliator LMG"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Zoom",
+          "rating_id": 13,
+          "value": 14
+        },
+        {
+          "name": "Range",
+          "rating_id": 16,
+          "value": 40
+        },
+        {
+          "name": "ADS Spread",
+          "rating_id": 66,
+          "value": 70
+        },
+        {
+          "name": "Crouch Accuracy",
+          "rating_id": 64,
+          "value": 30
+        }
+      ],
+      "changes": [
+        {
+          "name": "Zoom",
+          "before": 1.25,
+          "after": 1.4,
+          "delta": 0.1499999999999999,
+          "rating": {
+            "base": 0,
+            "modified": 14
+          }
+        },
+        {
+          "name": "ADS Spread",
+          "before": 0.9835724,
+          "after": 0.7905582,
+          "delta": -0.19301420000000002,
+          "rating": {
+            "base": 10,
+            "modified": 80
+          }
+        },
+        {
+          "name": "Range",
+          "before": 51,
+          "after": 61,
+          "delta": 10,
+          "rating": {
+            "base": 20,
+            "modified": 60
+          }
+        },
+        {
+          "name": "Damage Falloff End",
+          "before": 84.6,
+          "after": 109.8,
+          "delta": 25.200000000000003,
+          "rating": {
+            "base": 20,
+            "modified": 60
+          }
+        },
+        {
+          "name": "Crouch Spread Bonus",
+          "before": 80,
+          "after": 60.000004,
+          "delta": -19.999996000000003,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 49.76439,
+          "after": 54.019062,
+          "delta": 4.254671999999999
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Shield",
+    "mods": [],
+    "locked": {
+      "hash": "29CCD41F",
+      "slug": "circuit-shield-p",
+      "name": "Circuit Shield",
+      "rarity": "Prestige",
+      "card": {
+        "rarity": "Prestige",
+        "type": "mod_shield",
+        "typeText": "Shield Mod",
+        "price": 1620,
+        "image": "/_app/immutable/assets/circuit-shield-p.DW_j00pk.webp",
+        "name": "Circuit Shield",
+        "description": [
+          {
+            "kind": "text",
+            "text": "A custom-made mod for the Retaliator LMG. Increases stability."
+          }
+        ],
+        "traitName": "Circuit Shield",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "[Key] Press: Activate an "
+          },
+          {
+            "kind": "text",
+            "text": "energy shield",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " that absorbs incoming damage."
+          },
+          {
+            "kind": "br"
+          },
+          {
+            "kind": "br"
+          },
+          {
+            "kind": "text",
+            "text": "Damage absorbed by this shield "
+          },
+          {
+            "kind": "text",
+            "text": "refunds ammo",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " back to the magazine."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Stability",
+            "value": 20
+          }
+        ],
+        "compatibleWeapons": [
+          "Retaliator LMG"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Stability",
+          "rating_id": 15,
+          "value": 20
+        }
+      ],
+      "changes": [
+        {
+          "name": "Recoil",
+          "before": 80,
+          "after": 70,
+          "delta": -10,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 24.631813,
+          "after": 26.631815,
+          "delta": 2.0000019999999985
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "event"
+            },
+            "id": "gun_shield.3",
+            "label": "slot 8",
+            "layers": [
+              {
+                "name": "slot 8",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1583",
+            "perk": "gun_shield",
+            "state": "3"
+          },
+          {
+            "activation": {
+              "kind": "condition",
+              "triggers": [
+                {
+                  "conditions": [
+                    "of_our_ancestors 0.001 to 1"
+                  ],
+                  "event": "while",
+                  "text": "While · if of_our_ancestors 0.001 to 1"
+                }
+              ]
+            },
+            "id": "gun_shield.7",
+            "label": "gun shield player hopon",
+            "layers": [
+              {
+                "name": "gun_shield_player_hopon",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1583",
+            "perk": "gun_shield",
+            "state": "7"
+          },
+          {
+            "activation": {
+              "kind": "condition",
+              "threshold": {
+                "input": {
+                  "name": "#BE51E994"
+                },
+                "op": ">",
+                "value": 0
+              },
+              "triggers": [
+                {
+                  "conditions": [
+                    "#BE51E994 > 0"
+                  ],
+                  "event": "while",
+                  "text": "While · if #BE51E994 > 0"
+                }
+              ]
+            },
+            "id": "80AA1B6F.2_active",
+            "label": "native refill",
+            "layers": [
+              {
+                "name": "native_refill",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA1B6F",
+            "perk": "80AA1B6F",
+            "state": "2 active"
+          }
+        ],
+        "controls": [],
+        "rounds": [],
+        "sets": {
+          "gun_shield_ready": 0,
+          "gunshield_warmup": 1
+        }
+      }
+    }
+  },
+  {
+    "name": "Unique",
+    "mods": [],
+    "locked": {
+      "hash": "2B32DB26",
+      "slug": "unique-mod-nemesis-siphon-p",
+      "name": "Unique Mod (Nemesis Siphon)",
+      "rarity": "Prestige",
+      "card": {
+        "rarity": "Prestige",
+        "type": "mod_unique",
+        "typeText": "Unique Mod",
+        "price": 1620,
+        "name": "Unique Mod (Nemesis Siphon)",
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

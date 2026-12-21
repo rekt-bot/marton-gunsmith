@@ -1,0 +1,834 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "39D86A9C",
+      "slug": "common-enemy",
+      "name": "Common Enemy",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 621,
+        "image": "/_app/immutable/assets/hurricane.B5Vj4x3Q.webp",
+        "name": "Common Enemy",
+        "description": [
+          {
+            "kind": "text",
+            "text": "Dealing damage to hostile combatants causes them to take a massive amount of "
+          },
+          {
+            "kind": "text",
+            "text": "increased damage",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " from allied or opposing Runners for a short duration."
+          }
+        ],
+        "traitName": "Last Resort",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "While you are "
+          },
+          {
+            "kind": "icon",
+            "icon": "status_overheat"
+          },
+          {
+            "kind": "text",
+            "text": " Overheated",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": ", non-precision "
+          },
+          {
+            "kind": "text",
+            "text": "damage is increased",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " by a massive amount."
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [
+        {
+          "id": "0D400BD9",
+          "name": "Common Enemy",
+          "rules": [
+            {
+              "id": "damage_increases_crew_damage.2_active",
+              "passive": false,
+              "meta": [
+                "For 3.5s"
+              ],
+              "effects": [
+                {
+                  "label": "Target Damage",
+                  "amount": "+35%",
+                  "polarity": "up"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "E9EC6B69",
+          "name": "Last Resort",
+          "rules": [
+            {
+              "id": "80AA14A6.1",
+              "passive": false,
+              "meta": [],
+              "effects": [
+                {
+                  "label": "Body Shot Damage",
+                  "amount": "+15%",
+                  "polarity": "up"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "kind": "event",
+              "triggers": [
+                {
+                  "event": "damage_dealt",
+                  "text": "Hit UESC",
+                  "victims": [
+                    "uesc_base",
+                    "uesc_elite",
+                    "uesc_miniboss",
+                    "uesc_boss"
+                  ]
+                }
+              ]
+            },
+            "id": "damage_increases_crew_damage.2_active",
+            "label": "damage increase t4",
+            "layers": [
+              {
+                "duration_seconds": 3.5,
+                "name": "damage_increase_t4",
+                "strength": {
+                  "kind": "full"
+                }
+              }
+            ],
+            "machine": "80AA16EC",
+            "perk": "damage_increases_crew_damage",
+            "state": "2 active"
+          },
+          {
+            "activation": {
+              "kind": "condition",
+              "threshold": {
+                "input": {
+                  "name": "#E030EC8C"
+                },
+                "op": "≥",
+                "value": 1
+              },
+              "triggers": [
+                {
+                  "conditions": [
+                    "#E030EC8C ≥ 1"
+                  ],
+                  "event": "while",
+                  "text": "While · if #E030EC8C ≥ 1"
+                }
+              ]
+            },
+            "damage_bonus": [
+              {
+                "hit": "non_precision",
+                "kind": "full",
+                "multiplier": 1.15,
+                "weapon_ids": [
+                  "AFE6ED2C",
+                  "ED7C6490",
+                  "D96E0003",
+                  "36AA52B8",
+                  "C66EFC47",
+                  "B29BAD62",
+                  "D96E0000",
+                  "F3D66647",
+                  "A08DD0B1",
+                  "6B3F177E",
+                  "EA9F475F",
+                  "C33FDB60",
+                  "202E5843",
+                  "6F95AD10",
+                  "88510E14",
+                  "F0F8B532",
+                  "3A28FADD",
+                  "5012EBFF",
+                  "202E5840",
+                  "6F95AD13",
+                  "B9B6EE5B",
+                  "6B3F177D",
+                  "B29BAD61",
+                  "95579489",
+                  "BA191C63",
+                  "6885FEDF",
+                  "895E544F",
+                  "B9935412",
+                  "09C7930E",
+                  "B80D4230",
+                  "8A399235",
+                  "F0FEC680",
+                  "5012EBFC"
+                ],
+                "weapons": [
+                  "ARES RG",
+                  "BR33 Volley Rifle",
+                  "BRRT SMG",
+                  "Bully SMG",
+                  "CE Tactical Sidearm",
+                  "Conquest LMG",
+                  "Copperhead RF",
+                  "D54 Battle Pistol",
+                  "Demolition HMG",
+                  "Hardline PR",
+                  "Impact H-AR",
+                  "KKV-9SD",
+                  "Longshot",
+                  "M77 Assault Rifle",
+                  "Magnum MC",
+                  "Maverick",
+                  "Misery Disciple",
+                  "Misriah 2442",
+                  "Outland",
+                  "Overrun AR",
+                  "Pfhorrunner",
+                  "Repeater HPR",
+                  "Retaliator LMG",
+                  "Stryder M1T",
+                  "Tilt-Shift LS",
+                  "Twin Tap HBR",
+                  "V00 ZEUS RG",
+                  "V11 Punch",
+                  "V22 Volt Thrower",
+                  "V66 Lookout",
+                  "V75 SCAR",
+                  "V99 Channel Rifle",
+                  "WSTR Combat Shotgun"
+                ]
+              }
+            ],
+            "id": "80AA14A6.1",
+            "label": "1",
+            "layers": [],
+            "machine": "80AA14A6",
+            "perk": "80AA14A6",
+            "state": "1"
+          }
+        ],
+        "controls": [
+          {
+            "id": "39D86A9C:80AA14A6.1",
+            "kind": "condition",
+            "label": "Last Resort",
+            "state_id": "80AA14A6.1"
+          }
+        ],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Magazine",
+    "mods": [],
+    "locked": {
+      "hash": "6E77F887",
+      "slug": "steady-mag-s",
+      "name": "Steady Mag",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_mag",
+        "typeText": "Pistol Magazine Mod",
+        "price": 378,
+        "image": "/_app/immutable/assets/steady-mag-s.CBrOMqQS.webp",
+        "name": "Steady Mag",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Greatly increases magazine size, stability, and range."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Stability",
+            "value": 50
+          },
+          {
+            "name": "Range",
+            "value": 20
+          },
+          {
+            "name": "Magazine",
+            "value": 30
+          }
+        ],
+        "compatibleWeapons": [
+          "CE Tactical Sidearm",
+          "D54 Battle Pistol",
+          "KKV-9SD"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Stability",
+          "rating_id": 15,
+          "value": 50
+        },
+        {
+          "name": "Range",
+          "rating_id": 16,
+          "value": 20
+        },
+        {
+          "name": "Magazine",
+          "rating_id": 18,
+          "value": 30
+        }
+      ],
+      "changes": [
+        {
+          "name": "Magazine",
+          "before": 21,
+          "after": 30,
+          "delta": 9,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Recoil",
+          "before": 93.5,
+          "after": 61,
+          "delta": -32.5,
+          "rating": {
+            "base": 10,
+            "modified": 60
+          }
+        },
+        {
+          "name": "Range",
+          "before": 25.9,
+          "after": 27.7,
+          "delta": 1.8000000000000007,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Damage Falloff End",
+          "before": 37,
+          "after": 43,
+          "delta": 6,
+          "rating": {
+            "base": 10,
+            "modified": 30
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 45.142937,
+          "after": 51.64293,
+          "delta": 6.499992999999996
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Barrel",
+    "mods": [],
+    "locked": {
+      "hash": "3FB3B34E",
+      "slug": "ironhold-barrel-s",
+      "name": "Ironhold Barrel",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_barrel",
+        "typeText": "CQC Barrel Mod",
+        "price": 540,
+        "image": "/_app/immutable/assets/ironhold-barrel-s.JYb5w2BP.webp",
+        "name": "Ironhold Barrel",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Greatly increases stability, ready speed, and accuracy while crouched."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Stability",
+            "value": 90
+          },
+          {
+            "name": "Handling",
+            "value": 45
+          },
+          {
+            "name": "Crouch Accuracy",
+            "value": 30
+          }
+        ],
+        "compatibleWeapons": [
+          "BRRT SMG",
+          "Bully SMG",
+          "CE Tactical Sidearm",
+          "Copperhead RF",
+          "D54 Battle Pistol",
+          "Magnum MC",
+          "Maverick"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Stability",
+          "rating_id": 15,
+          "value": 90
+        },
+        {
+          "name": "Handling",
+          "rating_id": 23,
+          "value": 45
+        },
+        {
+          "name": "Crouch Accuracy",
+          "rating_id": 64,
+          "value": 30
+        }
+      ],
+      "changes": [
+        {
+          "name": "Recoil",
+          "before": 93.5,
+          "after": 35,
+          "delta": -58.5,
+          "rating": {
+            "base": 10,
+            "modified": 100
+          }
+        },
+        {
+          "name": "Equip Time",
+          "before": 0.9,
+          "after": 0.72,
+          "delta": -0.18000000000000005,
+          "rating": {
+            "base": 10,
+            "modified": 55
+          }
+        },
+        {
+          "name": "Crouch Spread Bonus",
+          "before": 85,
+          "after": 70,
+          "delta": -15,
+          "rating": {
+            "base": 10,
+            "modified": 40
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 60.524826,
+          "after": 62.39983,
+          "delta": 1.8750040000000041
+        },
+        {
+          "name": "Handling",
+          "before": 45.142937,
+          "after": 58.342934,
+          "delta": 13.199996999999996
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Stock",
+    "mods": [],
+    "locked": {
+      "hash": "9F11DE22",
+      "slug": "versatile-stock-s",
+      "name": "Versatile Stock",
+      "rarity": "Superior",
+      "card": {
+        "rarity": "Superior",
+        "type": "mod_stock",
+        "typeText": "Shield Mod",
+        "price": 459,
+        "image": "/_app/immutable/assets/versatile-stock-s.xqz_T6Sl.webp",
+        "name": "Versatile Stock",
+        "description": [
+          {
+            "kind": "glyph",
+            "glyph": "arrow_up"
+          },
+          {
+            "kind": "text",
+            "text": " Improves recoil and provides a folding option."
+          }
+        ],
+        "traitName": "Folding Stock",
+        "traitDescription": [
+          {
+            "kind": "text",
+            "text": "[Key] Press: Toggle stock."
+          },
+          {
+            "kind": "br"
+          },
+          {
+            "kind": "br"
+          },
+          {
+            "kind": "text",
+            "text": "Folded slightly improves "
+          },
+          {
+            "kind": "text",
+            "text": "hipfire recoil",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": ", "
+          },
+          {
+            "kind": "text",
+            "text": "accuracy",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": ", and "
+          },
+          {
+            "kind": "text",
+            "text": "ready speed",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": "."
+          },
+          {
+            "kind": "br"
+          },
+          {
+            "kind": "br"
+          },
+          {
+            "kind": "text",
+            "text": "Unfolded slightly improves "
+          },
+          {
+            "kind": "text",
+            "text": "ADS speed",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": ", "
+          },
+          {
+            "kind": "text",
+            "text": "recoil",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": ", and "
+          },
+          {
+            "kind": "text",
+            "text": "accuracy",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": "."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Stability",
+            "value": 40
+          }
+        ],
+        "compatibleWeapons": [
+          "D54 Battle Pistol",
+          "KKV-9SD"
+        ]
+      },
+      "ratings": [
+        {
+          "name": "Stability",
+          "rating_id": 15,
+          "value": 40
+        }
+      ],
+      "changes": [
+        {
+          "name": "Recoil",
+          "before": 93.5,
+          "after": 67.5,
+          "delta": -26,
+          "rating": {
+            "base": 10,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 45.142937,
+          "after": 50.34293,
+          "delta": 5.199992999999999
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [
+          {
+            "activation": {
+              "default_on": true,
+              "kind": "toggle",
+              "until": [
+                {
+                  "event": "reload",
+                  "text": "Reload"
+                }
+              ]
+            },
+            "id": "folding_stock.0_folded",
+            "label": "folding stock folded hopon",
+            "layers": [
+              {
+                "name": "folding_stock_folded_hopon",
+                "ratings": {
+                  "32": -45
+                },
+                "strength": {
+                  "input": {
+                    "name": "#E1456349"
+                  },
+                  "kind": "scaled",
+                  "points": [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      0.25,
+                      0.75
+                    ],
+                    [
+                      0.5,
+                      0.5
+                    ],
+                    [
+                      0.75,
+                      0.25
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0
+                    ]
+                  ]
+                }
+              }
+            ],
+            "machine": "80AA184C",
+            "perk": "folding_stock",
+            "state": "0 folded"
+          },
+          {
+            "activation": {
+              "kind": "toggle",
+              "triggers": [
+                {
+                  "event": "reload",
+                  "text": "Reload"
+                }
+              ]
+            },
+            "id": "folding_stock.1_unfolded",
+            "label": "folding stock unfolded hopon",
+            "layers": [
+              {
+                "name": "folding_stock_unfolded_hopon",
+                "ratings": {
+                  "32": 45
+                },
+                "strength": {
+                  "input": {
+                    "name": "#E1456349"
+                  },
+                  "kind": "scaled",
+                  "points": [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      0.25,
+                      0.75
+                    ],
+                    [
+                      0.5,
+                      0.5
+                    ],
+                    [
+                      0.75,
+                      0.25
+                    ],
+                    [
+                      1,
+                      0
+                    ],
+                    [
+                      2,
+                      0
+                    ]
+                  ]
+                }
+              }
+            ],
+            "machine": "80AA184C",
+            "perk": "folding_stock",
+            "state": "1 unfolded"
+          }
+        ],
+        "controls": [
+          {
+            "default_option": "folded",
+            "id": "9F11DE22:80AA184C",
+            "kind": "mode",
+            "label": "Stock",
+            "options": [
+              {
+                "id": "folded",
+                "label": "Folded",
+                "state_id": "folding_stock.0_folded"
+              },
+              {
+                "id": "unfolded",
+                "label": "Unfolded",
+                "state_id": "folding_stock.1_unfolded"
+              }
+            ]
+          }
+        ],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Unique",
+    "mods": [],
+    "locked": {
+      "hash": "0941AD32",
+      "slug": "unique-mod-agony-disciple-std",
+      "name": "Unique Mod (Agony Disciple)",
+      "rarity": "Standard",
+      "card": {
+        "rarity": "Standard",
+        "type": "mod_unique",
+        "typeText": "Unique Mod",
+        "price": 20,
+        "name": "Unique Mod (Agony Disciple)",
+        "ratings": [
+          {
+            "name": "Reload",
+            "value": 40
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Reload",
+          "rating_id": 19,
+          "value": 40
+        }
+      ],
+      "changes": [
+        {
+          "name": "Reload Time",
+          "before": 2.686,
+          "after": 2.166,
+          "delta": -0.52,
+          "rating": {
+            "base": 10,
+            "modified": 50
+          }
+        },
+        {
+          "name": "Handling",
+          "before": 45.142937,
+          "after": 46.366463,
+          "delta": 1.2235259999999997
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

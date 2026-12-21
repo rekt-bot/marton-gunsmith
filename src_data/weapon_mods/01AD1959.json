@@ -1,0 +1,221 @@
+[
+  {
+    "name": "Chip",
+    "mods": [],
+    "locked": {
+      "hash": "C6951C26",
+      "slug": "law-of-embers",
+      "name": "Law of Embers",
+      "rarity": "Contraband",
+      "card": {
+        "rarity": "Contraband",
+        "type": "mod_chip",
+        "typeText": "Chip Mod",
+        "price": 1863,
+        "image": "/_app/immutable/assets/hurricane.B5Vj4x3Q.webp",
+        "name": "Law of Embers",
+        "description": [
+          {
+            "kind": "text",
+            "text": "This weapon shoots "
+          },
+          {
+            "kind": "text",
+            "text": "fiery projectiles",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " that explode on impact and increases the "
+          },
+          {
+            "kind": "text",
+            "text": "heat",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " of hostiles caught in the blast."
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [],
+      "changes": [],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Magazine",
+    "mods": [],
+    "locked": {
+      "hash": "FD2813BD",
+      "slug": "heart-of-fire-c",
+      "name": "Heart of Fire",
+      "rarity": "Contraband",
+      "card": {
+        "rarity": "Contraband",
+        "type": "mod_mag",
+        "typeText": "Precision Magazine Mod",
+        "price": 2106,
+        "image": "/_app/immutable/assets/heart-of-fire-c.h4aQcD0E.webp",
+        "name": "Heart of Fire",
+        "description": [
+          {
+            "kind": "text",
+            "text": "A custom magazine tuned for destructive delivery. This magazine used heavily modified MIPs rounds and "
+          },
+          {
+            "kind": "text",
+            "text": "cannot be reloaded",
+            "color": "#3c85ff"
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Magazine",
+            "value": 80
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Magazine",
+          "rating_id": 18,
+          "value": 80
+        }
+      ],
+      "changes": [],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  },
+  {
+    "name": "Optic",
+    "mods": [],
+    "locked": {
+      "hash": "03D07204",
+      "slug": "eyes-of-ash-c",
+      "name": "Eyes of Ash",
+      "rarity": "Contraband",
+      "card": {
+        "rarity": "Contraband",
+        "type": "mod_optic",
+        "typeText": "Precision Optic Mod",
+        "price": 1863,
+        "image": "/_app/immutable/assets/eyes-of-ash-c.-4Txc7e-.webp",
+        "name": "Eyes of Ash",
+        "description": [
+          {
+            "kind": "text",
+            "text": "A custom scope, tuned for explosive victory. This scope is a modified high zoom scope for precision rifles that "
+          },
+          {
+            "kind": "text",
+            "text": "has glint",
+            "color": "#3c85ff"
+          },
+          {
+            "kind": "text",
+            "text": " when aiming down sights."
+          }
+        ],
+        "ratings": [
+          {
+            "name": "Zoom",
+            "value": 35
+          },
+          {
+            "name": "ADS Speed",
+            "value": 60
+          },
+          {
+            "name": "ADS Spread",
+            "value": 60
+          }
+        ],
+        "compatibleWeapons": []
+      },
+      "ratings": [
+        {
+          "name": "Zoom",
+          "rating_id": 13,
+          "value": 35
+        },
+        {
+          "name": "ADS Speed",
+          "rating_id": 22,
+          "value": 60
+        },
+        {
+          "name": "ADS Spread",
+          "rating_id": 66,
+          "value": 60
+        }
+      ],
+      "changes": [
+        {
+          "name": "Zoom",
+          "before": 1.2,
+          "after": 3.5,
+          "delta": 2.3,
+          "rating": {
+            "base": 0,
+            "modified": 35
+          }
+        },
+        {
+          "name": "ADS Spread",
+          "before": 0.19511437,
+          "after": 0.12500921,
+          "delta": -0.07010516,
+          "rating": {
+            "base": 80,
+            "modified": 100
+          }
+        },
+        {
+          "name": "ADS Time",
+          "before": 0.283,
+          "after": 0.25,
+          "delta": -0.032999999999999974,
+          "rating": {
+            "base": 80,
+            "modified": 100
+          }
+        },
+        {
+          "name": "Accuracy",
+          "before": 82.01869,
+          "after": 82.656006,
+          "delta": 0.6373159999999984
+        },
+        {
+          "name": "Handling",
+          "before": 53.951073,
+          "after": 54.26536,
+          "delta": 0.3142870000000002
+        }
+      ],
+      "perks": [],
+      "gameplay": {
+        "states": [],
+        "controls": [],
+        "rounds": [],
+        "sets": {}
+      }
+    }
+  }
+]

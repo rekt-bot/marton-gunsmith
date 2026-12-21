@@ -1,0 +1,110 @@
+{
+  "runnerBaseHp": 120,
+  "shieldSlotHp": 20,
+  "maxShieldSlots": 4,
+  "patchNote": "Marathon Base Runner Health (120 HP, verified via Panacea Kit 120 Heal) + Modular Shield Slots (20 HP/slot, up to +80 Shield HP).",
+  "tiers": [
+    {
+      "id": "none",
+      "label": "No Shield",
+      "shortLabel": "Unshielded",
+      "subLabel": "Broken / 0 Slots",
+      "rarity": "None",
+      "color": "#717582",
+      "baseHp": 120,
+      "shieldHp": 0,
+      "damageReduction": 0,
+      "effectiveShieldHp": 0,
+      "totalEhp": 120,
+      "items": []
+    },
+    {
+      "id": "standard",
+      "label": "Base Shield",
+      "shortLabel": "Base (White)",
+      "subLabel": "1 Slot (+20)",
+      "rarity": "Standard",
+      "color": "#c5c5cb",
+      "baseHp": 120,
+      "shieldHp": 20,
+      "damageReduction": 0,
+      "effectiveShieldHp": 20,
+      "totalEhp": 140,
+      "items": [
+        "Base Runner Shield (1 Slot)"
+      ]
+    },
+    {
+      "id": "enhanced",
+      "label": "Enhanced Shield",
+      "shortLabel": "Enhanced (Green)",
+      "subLabel": "2 Slots / Reinf. V1 (+40)",
+      "rarity": "Enhanced",
+      "color": "#01df83",
+      "baseHp": 120,
+      "shieldHp": 40,
+      "damageReduction": 0,
+      "effectiveShieldHp": 40,
+      "totalEhp": 160,
+      "items": [
+        "Protector V1 (+1 Slot)",
+        "Reinforced Shields V1 (20 @ 50% DR)"
+      ]
+    },
+    {
+      "id": "deluxe",
+      "label": "Deluxe Shield",
+      "shortLabel": "Deluxe (Blue)",
+      "subLabel": "3 Slots (+60)",
+      "rarity": "Deluxe",
+      "color": "#479ce8",
+      "baseHp": 120,
+      "shieldHp": 60,
+      "damageReduction": 0,
+      "effectiveShieldHp": 60,
+      "totalEhp": 180,
+      "items": [
+        "Protector V2 (+2 Slots)"
+      ]
+    },
+    {
+      "id": "superior",
+      "label": "Superior Shield",
+      "shortLabel": "Superior (Purple)",
+      "subLabel": "4 Slots (+80)",
+      "rarity": "Superior",
+      "color": "#ae2aea",
+      "baseHp": 120,
+      "shieldHp": 80,
+      "damageReduction": 0,
+      "effectiveShieldHp": 80,
+      "totalEhp": 200,
+      "items": [
+        "Protector V3 (+3 Slots)"
+      ]
+    },
+    {
+      "id": "prestige",
+      "label": "Prestige Shield",
+      "shortLabel": "Prestige (Gold)",
+      "subLabel": "Spectre / Reinf. V2 (+80)",
+      "rarity": "Prestige",
+      "color": "#efd806",
+      "baseHp": 120,
+      "shieldHp": 80,
+      "damageReduction": 0,
+      "effectiveShieldHp": 80,
+      "totalEhp": 200,
+      "items": [
+        "Spectre Armor (+3 Slots, Invis on break)",
+        "Reinforced Shields V2 (40 @ 50% DR)"
+      ]
+    }
+  ],
+  "burstDelays": {
+    "d54-battle-pistol": 0.137,
+    "br33-volley-rifle": 0.228,
+    "brrt-smg": 0.16,
+    "twin-tap-hbr": 0.18
+  }
+}
