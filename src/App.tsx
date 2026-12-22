@@ -1,6 +1,7 @@
 import React from 'react';
-import type { PvpShieldsReference } from './types';
+import type { CardData, PvpShieldsReference, WeaponIndexEntry } from './types';
 import { loadIconsManifest, resolveIcon, withBase } from './lib/icons';
+import { Combobox, type ComboboxOption } from './components/Combobox';
 import { WelcomeDialog } from './components/WelcomeDialog';
 import { WeaponsPage } from './pages/WeaponsPage';
 import { ItemsPage } from './pages/ItemsPage';
@@ -30,6 +31,11 @@ function toBrowserUrl(appPathAndSearch: string): string {
 export function App() {
   const [ready, setReady] = React.useState(false);
   const [shieldsRef, setShieldsRef] = React.useState<PvpShieldsReference | null>(null);
+  const [weaponsList, setWeaponsList] = React.useState<WeaponIndexEntry[]>([]);
+  const [cardsPayload, setCardsPayload] = React.useState<{
+    weapons: Record<string, CardData>;
+    chips: Record<string, CardData>;
+  } | null>(null);
   const [locationState, setLocationState] = React.useState(() => ({
     pathname: stripBasePath(window.location.pathname),
     search: window.location.search,
@@ -46,8 +52,12 @@ export function App() {
     Promise.all([
       loadIconsManifest(),
       fetch(withBase('/api/pvp-shields.json')!).then((r) => r.json()),
-    ]).then(([, shields]) => {
+      fetch(withBase('/api/weapons/index.json')!).then((r) => r.json()),
+      fetch(withBase('/api/weapons/cards.json')!).then((r) => r.json()),
+    ]).then(([, shields, idx, cards]) => {
       setShieldsRef(shields);
+      setWeaponsList(idx);
+      setCardsPayload(cards);
       setReady(true);
     });
   }, []);
@@ -121,6 +131,43 @@ export function App() {
     [locationState.search],
   );
 
+  const weaponOptions: ComboboxOption[] = React.useMemo(
+    () =>
+      weaponsList.map((w) => ({
+        value: w.slug,
+        label: w.name,
+        group: w.group,
+        prefix: w.variant ? '└' : undefined,
+        rarities: [w.rarity],
+        icons: w.ammo
+          ? [
+              {
+                src: resolveIcon(`ammo_${w.ammo}`),
+                alt: `${w.ammo} ammo`,
+                filter: 'invert(1) brightness(0.5)',
+              },
+            ]
+          : [],
+        card: cardsPayload?.weapons?.[w.hash],
+      })),
+    [weaponsList, cardsPayload],
+  );
+
+  const handleWeaponChange = React.useCallback(
+    (newSlug: string) => {
+      const next = new URLSearchParams();
+      if (newSlug !== 'overrun-ar') next.set('id', newSlug);
+      updateSearch(next, false);
+    },
+    [updateSearch],
+  );
+
+  const isWeaponsRoute =
+    locationState.pathname !== '/items' &&
+    locationState.pathname !== '/changelog' &&
+    locationState.pathname !== '/cards';
+  const requestedWeaponSlug = searchParams.get('id') ?? 'overrun-ar';
+
   if (!ready || !shieldsRef) {
     return (
       <main className="mx-auto flex max-w-6xl flex-col gap-6 p-4 text-fg">
@@ -150,7 +197,7 @@ export function App() {
 
   return (
     <main className="mx-auto flex max-w-6xl flex-col gap-6 p-4 text-fg">
-      <nav className="rhea-nav flex items-center gap-6 border-b border-divider" aria-label="Sections">
+      <nav className="rhea-nav flex flex-wrap items-center gap-x-6 border-b border-divider sm:flex-nowrap" aria-label="Sections">
         <a
           href={toBrowserUrl(getSavedAppRoute('/weapons'))}
           onClick={(e) => {
@@ -207,6 +254,19 @@ export function App() {
             );
           })}
         </ul>
+        {isWeaponsRoute && weaponOptions.length > 0 && (
+          <div className="order-last w-full pb-3 sm:order-none sm:ml-auto sm:w-64 sm:pb-0 md:w-80 lg:w-90">
+            <span id="weapon-label" className="sr-only">
+              Weapon
+            </span>
+            <Combobox
+              labelledBy="weapon-label"
+              value={requestedWeaponSlug}
+              options={weaponOptions}
+              onChange={handleWeaponChange}
+            />
+          </div>
+        )}
       </nav>
 
       {locationState.pathname === '/items' ? (
@@ -222,6 +282,7 @@ export function App() {
           searchParams={searchParams}
           onUpdateSearch={updateSearch}
           shieldsRef={shieldsRef}
+          cardsPayload={cardsPayload}
         />
       )}
 

@@ -3,7 +3,6 @@ import type {
   CardData,
   PvpShieldsReference,
   WeaponDetail,
-  WeaponIndexEntry,
   WeaponModEntry,
   WeaponSlot,
 } from '../types';
@@ -44,8 +43,6 @@ import { StatBar } from '../components/StatBar';
 import { WeaponCanvas } from '../components/WeaponCanvas';
 import { PvpTtkPanel } from '../components/PvpTtkPanel';
 
-const SKIN_STORAGE_KEY = 'weapon-skins';
-
 function parseModsParam(modsParam: string | null, slots: WeaponSlot[]): Record<string, WeaponModEntry> {
   const result: Record<string, WeaponModEntry> = {};
   if (!modsParam) return result;
@@ -68,32 +65,24 @@ export function WeaponsPage({
   searchParams,
   onUpdateSearch,
   shieldsRef,
+  cardsPayload,
 }: {
   searchParams: URLSearchParams;
   onUpdateSearch: (next: URLSearchParams, replace?: boolean) => void;
   shieldsRef: PvpShieldsReference;
-}) {
-  const [weaponsList, setWeaponsList] = React.useState<WeaponIndexEntry[]>([]);
-  const [cardsPayload, setCardsPayload] = React.useState<{
+  cardsPayload: {
     weapons: Record<string, CardData>;
     chips: Record<string, CardData>;
-  } | null>(null);
+  } | null;
+}) {
   const [rawWeapon, setRawWeapon] = React.useState<WeaponDetail | null>(null);
   const [weaponSlotsCache, setWeaponSlotsCache] = React.useState<Record<string, WeaponSlot[]>>({});
   const [loadingWeapon, setLoadingWeapon] = React.useState(false);
 
   const [expanded, setExpanded] = React.useState(false);
-  const [savedSkins, setSavedSkins] = React.useState<Record<string, string>>(() => {
-    try {
-      const raw = JSON.parse(localStorage.getItem(SKIN_STORAGE_KEY) ?? '{}');
-      return raw && typeof raw === 'object' && !Array.isArray(raw) ? raw : {};
-    } catch {
-      return {};
-    }
-  });
 
   // Per-weapon mod selections, active inspected slot, situational state selections & stacks
-  const [modsCollapsed, setModsCollapsed] = React.useState(false);
+  const [modsCollapsed, setModsCollapsed] = React.useState(true);
   const [selectedModNames, setSelectedModNames] = React.useState<Record<string, string>>({});
   const [selectedModHashes, setSelectedModHashes] = React.useState<Record<string, string>>({});
   const [activeSlotName, setActiveSlotName] = React.useState<string | undefined>(undefined);
@@ -103,18 +92,6 @@ export function WeaponsPage({
 
   const requestedSlug = searchParams.get('id') ?? 'overrun-ar';
   const requestedModsParam = searchParams.get('mods');
-  const requestedSkinParam = searchParams.get('skin');
-
-  // Initial fetch of weapons index & cards.json
-  React.useEffect(() => {
-    Promise.all([
-      fetch(withBase('/api/weapons/index.json')!).then((r) => r.json()),
-      fetch(withBase('/api/weapons/cards.json')!).then((r) => r.json()),
-    ]).then(([idx, cards]) => {
-      setWeaponsList(idx);
-      setCardsPayload(cards);
-    });
-  }, []);
 
   // Fetch active weapon detail & compatible mods JSON
   React.useEffect(() => {
@@ -299,82 +276,10 @@ export function WeaponsPage({
     [weapon, unlockedMods],
   );
 
-  // Weapon & Skin Combobox options
-  const weaponOptions: ComboboxOption[] = React.useMemo(
-    () =>
-      weaponsList.map((w) => ({
-        value: w.slug,
-        label: w.name,
-        group: w.group,
-        prefix: w.variant ? '└' : undefined,
-        rarities: [w.rarity],
-        icons: w.ammo
-          ? [
-              {
-                src: resolveIcon(`ammo_${w.ammo}`),
-                alt: `${w.ammo} ammo`,
-                filter: 'invert(1) brightness(0.5)',
-              },
-            ]
-          : [],
-        card: cardsPayload?.weapons?.[w.hash],
-      })),
-    [weaponsList, cardsPayload],
-  );
-
-  const availableSkins = React.useMemo(
-    () => ((weapon?.skins?.length ?? 0) > 1 ? weapon!.skins! : []),
+  const defaultWeaponLayers = React.useMemo(
+    () => weapon?.skins?.[0]?.layers ?? null,
     [weapon],
   );
-
-  const baseWeaponHash = weapon?.baseWeapon?.hash ?? weapon?.hash ?? '';
-  const activeSkinSlug = React.useMemo(() => {
-    const candidate = requestedSkinParam ?? savedSkins[baseWeaponHash] ?? null;
-    if (candidate && availableSkins.some((s) => s.slug === candidate)) return candidate;
-    return availableSkins[0]?.slug ?? '';
-  }, [requestedSkinParam, savedSkins, baseWeaponHash, availableSkins]);
-
-  const activeSkinLayers = React.useMemo(() => {
-    if (!weapon?.skins?.length) return null;
-    const found = weapon.skins.find((s) => s.slug === activeSkinSlug) ?? weapon.skins[0];
-    return found?.layers ?? null;
-  }, [weapon, activeSkinSlug]);
-
-  const skinOptions: ComboboxOption[] = React.useMemo(
-    () =>
-      availableSkins.map((s) => ({
-        value: s.slug,
-        label: s.name,
-        rarities: [s.rarity],
-      })),
-    [availableSkins],
-  );
-
-  const handleWeaponChange = (newSlug: string) => {
-    const next = new URLSearchParams();
-    if (newSlug !== 'overrun-ar') next.set('id', newSlug);
-    onUpdateSearch(next, false);
-  };
-
-  const handleSkinChange = (newSkinSlug: string) => {
-    const isDefault = newSkinSlug === availableSkins[0]?.slug;
-    const next = new URLSearchParams(searchParams);
-    if (isDefault) next.delete('skin');
-    else next.set('skin', newSkinSlug);
-    onUpdateSearch(next, true);
-
-    setSavedSkins((prev) => {
-      const copy = { ...prev };
-      if (isDefault) delete copy[baseWeaponHash];
-      else copy[baseWeaponHash] = newSkinSlug;
-      try {
-        localStorage.setItem(SKIN_STORAGE_KEY, JSON.stringify(copy));
-      } catch {
-        // ignore
-      }
-      return copy;
-    });
-  };
 
   const handleToggleExpand = () => {
     const run = () => setExpanded((v) => !v);
@@ -441,47 +346,17 @@ export function WeaponsPage({
   return (
     <SituationalCardsContext.Provider value={situCardsMap}>
       <div className="flex flex-col gap-6">
-        {/* Top Weapon Selector */}
-        <div className="flex max-w-90 flex-col gap-1">
-          <span id="weapon-label" className="sr-only">
-            Weapon
-          </span>
-          {weaponOptions.length > 0 && (
-            <Combobox
-              labelledBy="weapon-label"
-              value={weapon.slug}
-              options={weaponOptions}
-              onChange={handleWeaponChange}
-            />
-          )}
-        </div>
-
-        {/* Skin Selector */}
-        {availableSkins.length > 0 && (
-          <div className="-mt-4 flex max-w-90 flex-col gap-1">
-            <span id="skin-label" className="sr-only">
-              Skin
-            </span>
-            <Combobox
-              labelledBy="skin-label"
-              value={activeSkinSlug}
-              options={skinOptions}
-              onChange={handleSkinChange}
-            />
-          </div>
-        )}
-
-        {/* Main 2-Column Weapon Builder (Left: Image + Stats, Right: Collapsible Mods + PvP TTK) */}
+        {/* Main 2-Column Weapon Builder (Left: Image + Stats, Right: PvP TTK + Collapsible Mods) */}
         <div
           className={`transition-opacity duration-150 ${loadingWeapon ? 'opacity-50' : ''}`}
           aria-busy={loadingWeapon}
         >
           <div className={`builder grid items-start gap-x-10 ${expanded ? 'expanded' : ''}`}>
             {/* Area 1: Layered Weapon Image Canvas */}
-            {activeSkinLayers && (
+            {defaultWeaponLayers && (
               <div className="vt-image mb-4 [grid-area:image]">
                 <WeaponCanvas
-                  layers={activeSkinLayers}
+                  layers={defaultWeaponLayers}
                   equippedModHashes={equippedSlots.map((e) => e.mod.hash)}
                   alt={weapon.name}
                   expanded={expanded}
@@ -514,8 +389,17 @@ export function WeaponsPage({
               />
             </div>
 
-            {/* Area 3: Right Column — Collapsible Mod Slots & Active Mod Inspector + Live PvP TTK Graph */}
+            {/* Area 3: Right Column — Live PvP TTK Graph + Collapsible Mod Slots & Active Mod Inspector */}
             <div className="vt-mods flex min-w-0 flex-col gap-6 [grid-area:mods] max-lg:mt-10">
+              {/* Live PvP TTK Graph & Breakpoint Analysis */}
+              <PvpTtkPanel
+                weapon={weapon}
+                results={statResults}
+                chargeStages={chargeStages}
+                chargingMode={chargingMode}
+                shieldsRef={shieldsRef}
+              />
+
               <section aria-labelledby="mods-label" className="w-90 max-w-full">
                 <button
                   type="button"
@@ -718,15 +602,6 @@ export function WeaponsPage({
                   </div>
                 )}
               </section>
-
-              {/* Live PvP TTK Graph & Breakpoint Analysis */}
-              <PvpTtkPanel
-                weapon={weapon}
-                results={statResults}
-                chargeStages={chargeStages}
-                chargingMode={chargingMode}
-                shieldsRef={shieldsRef}
-              />
             </div>
           </div>
         </div>
@@ -762,7 +637,11 @@ function WeaponDetailStatsSection({
   sitStacks: Record<string, number>;
   onChangeStacks: (keys: string[], val: number) => void;
 }) {
-  const [collapsedSections, setCollapsedSections] = React.useState<Record<string, boolean>>({});
+  const [collapsedSections, setCollapsedSections] = React.useState<Record<string, boolean>>({
+    Firepower: true,
+    Accuracy: true,
+    Handling: true,
+  });
   const COLLAPSIBLE_SECTIONS = React.useMemo(
     () => new Set(['Firepower', 'Accuracy', 'Handling']),
     [],
