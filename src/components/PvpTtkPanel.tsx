@@ -205,11 +205,9 @@ export function PvpTtkPanel({
               <span className="font-uav text-xs text-fg tabular-nums">
                 {distanceMeters === 0 ? 'POINT-BLANK' : `${distanceMeters}M`}
               </span>
-              {distanceMeters > summary.rangeStart && (
-                <span className="border border-stat-down/50 bg-stat-down/10 px-1.5 py-0.5 text-[0.68rem] text-stat-down">
-                  {Math.round(summary.distanceDamageScale * 100)}% DMG
-                </span>
-              )}
+              <span className="border border-stat-down/50 bg-stat-down/10 px-1.5 py-0.5 text-[0.68rem] text-stat-down">
+                {Math.round(summary.distanceDamageScale * 100)}% DMG
+              </span>
               {distanceMeters > 0 && (
                 <button
                   type="button"
@@ -242,11 +240,9 @@ export function PvpTtkPanel({
             <span className="font-uav text-sm text-fg tabular-nums">
               {distanceMeters === 0 ? 'POINT-BLANK' : `${distanceMeters}M`}
             </span>
-            {distanceMeters > summary.rangeStart && (
-              <span className="border border-stat-down/50 bg-stat-down/10 px-1.5 py-0.5 text-xs text-stat-down">
-                {Math.round(summary.distanceDamageScale * 100)}% DMG
-              </span>
-            )}
+            <span className="border border-stat-down/50 bg-stat-down/10 px-1.5 py-0.5 text-xs text-stat-down">
+              {Math.round(summary.distanceDamageScale * 100)}% DMG
+            </span>
             {distanceMeters > 0 && (
               <button
                 type="button"
@@ -391,161 +387,161 @@ export function PvpTtkPanel({
             {summary.tiers
               .filter((row: TierTtkResult) => row.tier.id !== 'prestige')
               .map((row: TierTtkResult) => {
-              const optPct = Math.min(100, (row.optimalTtk / scaleMaxSeconds) * 100);
-              const bodyPct = Math.min(100, (row.bodyTtk / scaleMaxSeconds) * 100);
-              const baseOptPct = Math.min(100, (row.baseOptimalTtk / scaleMaxSeconds) * 100);
-              const hasModDelta = Math.abs(row.optimalDelta) > 0.004;
-              const isFaster = row.optimalDelta < -0.004;
-              const isSelected = activeTierId === row.tier.id;
+                const optPct = Math.min(100, (row.optimalTtk / scaleMaxSeconds) * 100);
+                const bodyPct = Math.min(100, (row.bodyTtk / scaleMaxSeconds) * 100);
+                const baseOptPct = Math.min(100, (row.baseOptimalTtk / scaleMaxSeconds) * 100);
+                const hasModDelta = Math.abs(row.optimalDelta) > 0.004;
+                const isFaster = row.optimalDelta < -0.004;
+                const isSelected = activeTierId === row.tier.id;
 
-              const shotsMetaText =
-                summary.precisionMultiplier > 1.001 ? (
-                  <span>
-                    <strong className="text-fg-soft">{row.optimalStk}</strong> shots (
-                    <span className="text-stat-up">{row.critShotsRequired}H</span>{' '}
-                    <span>{row.bodyShotsAllowed}B</span>) · Body{' '}
-                    <strong className="text-fg-soft">{row.bodyStk}B</strong>
-                  </span>
-                ) : (
-                  <span>
-                    <strong className="text-fg-soft">{row.bodyStk}</strong>{' '}
-                    {row.bodyStk === 1 ? 'shot' : 'shots'} (No Crit Mult)
-                  </span>
-                );
+                const shotsMetaText =
+                  summary.precisionMultiplier > 1.001 ? (
+                    <span>
+                      <strong className="text-fg-soft">{row.optimalStk}</strong> shots (
+                      <span className="text-stat-up">{row.critShotsRequired}H</span>{' '}
+                      <span>{row.bodyShotsAllowed}B</span>) · Body{' '}
+                      <strong className="text-fg-soft">{row.bodyStk}B</strong>
+                    </span>
+                  ) : (
+                    <span>
+                      <strong className="text-fg-soft">{row.bodyStk}</strong>{' '}
+                      {row.bodyStk === 1 ? 'shot' : 'shots'} (No Crit Mult)
+                    </span>
+                  );
 
-              return (
-                <div
-                  key={row.tier.id}
-                  onPointerEnter={(e) => {
-                    if (e.pointerType === 'mouse') setActiveTierId(row.tier.id);
-                  }}
-                  onPointerLeave={(e) => {
-                    if (e.pointerType === 'mouse') {
-                      setActiveTierId((prev) => (prev === row.tier.id ? null : prev));
-                    }
-                  }}
-                  onPointerDown={(e) => {
-                    if (e.pointerType !== 'mouse') {
-                      setActiveTierId((prev) => (prev === row.tier.id ? null : row.tier.id));
-                    }
-                  }}
-                  className={[
-                    'group grid grid-cols-1 gap-1.5 py-2.5 transition-colors hover:bg-surface/60 @2xl:grid-cols-[12.5rem_1fr_11.5rem] @2xl:items-center @2xl:gap-3',
-                    isSelected ? 'bg-surface/40' : '',
-                  ]
-                    .filter(Boolean)
-                    .join(' ')}
-                >
-                  {/* Top (< @2xl) / Left (>= @2xl): Shield Label, EHP & Compact Optimal/Body Readout */}
-                  <div className="flex min-w-0 items-center justify-between gap-2">
-                    <div className="flex min-w-0 items-center gap-2">
-                      <span
-                        className="h-5 w-1.5 shrink-0 @2xl:h-7"
-                        style={{ backgroundColor: row.tier.color }}
-                        aria-hidden="true"
-                      />
-                      <div className="min-w-0">
-                        <div className="flex flex-wrap items-baseline gap-x-2">
-                          <span className="text-xs text-fg-subtle @2xl:hidden">
+                return (
+                  <div
+                    key={row.tier.id}
+                    onPointerEnter={(e) => {
+                      if (e.pointerType === 'mouse') setActiveTierId(row.tier.id);
+                    }}
+                    onPointerLeave={(e) => {
+                      if (e.pointerType === 'mouse') {
+                        setActiveTierId((prev) => (prev === row.tier.id ? null : prev));
+                      }
+                    }}
+                    onPointerDown={(e) => {
+                      if (e.pointerType !== 'mouse') {
+                        setActiveTierId((prev) => (prev === row.tier.id ? null : row.tier.id));
+                      }
+                    }}
+                    className={[
+                      'group grid grid-cols-1 gap-1.5 py-2.5 transition-colors hover:bg-surface/60 @2xl:grid-cols-[12.5rem_1fr_11.5rem] @2xl:items-center @2xl:gap-3',
+                      isSelected ? 'bg-surface/40' : '',
+                    ]
+                      .filter(Boolean)
+                      .join(' ')}
+                  >
+                    {/* Top (< @2xl) / Left (>= @2xl): Shield Label, EHP & Compact Optimal/Body Readout */}
+                    <div className="flex min-w-0 items-center justify-between gap-2">
+                      <div className="flex min-w-0 items-center gap-2">
+                        <span
+                          className="h-5 w-1.5 shrink-0 @2xl:h-7"
+                          style={{ backgroundColor: row.tier.color }}
+                          aria-hidden="true"
+                        />
+                        <div className="min-w-0">
+                          <div className="flex flex-wrap items-baseline gap-x-2">
+                            <span className="text-xs text-fg-subtle @2xl:hidden">
+                              <span className="font-uav text-fg-soft">{row.tier.totalEhp}</span> HP
+                            </span>
+                          </div>
+                          <p className="hidden truncate text-xs text-fg-subtle @2xl:block">
                             <span className="font-uav text-fg-soft">{row.tier.totalEhp}</span> HP
-                          </span>
+                            {row.tier.effectiveShieldHp > 0
+                              ? ` (120+${row.tier.effectiveShieldHp})`
+                              : ' (120)'}
+                          </p>
                         </div>
-                        <p className="hidden truncate text-xs text-fg-subtle @2xl:block">
-                          <span className="font-uav text-fg-soft">{row.tier.totalEhp}</span> HP
-                          {row.tier.effectiveShieldHp > 0
-                            ? ` (120+${row.tier.effectiveShieldHp})`
-                            : ' (120)'}
-                        </p>
+                      </div>
+
+                      {/* Compact right-aligned Optimal / Body time readout (< @2xl) */}
+                      <div className="flex shrink-0 items-center gap-1 font-uav text-xs text-fg tabular-nums @2xl:hidden">
+                        <span>{fmtSec(row.optimalTtk)}</span>
+                        <span className="text-fg-subtle">/</span>
+                        <span className="text-fg-muted">{fmtSec(row.bodyTtk)}</span>
                       </div>
                     </div>
 
-                    {/* Compact right-aligned Optimal / Body time readout (< @2xl) */}
-                    <div className="flex shrink-0 items-center gap-1 font-uav text-xs text-fg tabular-nums @2xl:hidden">
-                      <span>{fmtSec(row.optimalTtk)}</span>
-                      <span className="text-fg-subtle">/</span>
-                      <span className="text-fg-muted">{fmtSec(row.bodyTtk)}</span>
-                    </div>
-                  </div>
+                    {/* Center: Full-Width Dual Bar Chart */}
+                    <div className="relative flex min-h-7 items-center overflow-hidden bg-track/45 py-1 @2xl:h-8 @2xl:py-0">
+                      {/* Vertical gridlines */}
+                      {ticks.map((tick) => (
+                        <div
+                          key={tick}
+                          className="pointer-events-none absolute top-0 bottom-0 w-px bg-divider/35"
+                          style={{ left: `${(tick / scaleMaxSeconds) * 100}%` }}
+                        />
+                      ))}
 
-                  {/* Center: Full-Width Dual Bar Chart */}
-                  <div className="relative flex min-h-7 items-center overflow-hidden bg-track/45 py-1 @2xl:h-8 @2xl:py-0">
-                    {/* Vertical gridlines */}
-                    {ticks.map((tick) => (
+                      {/* Body TTK Outer Bar */}
                       <div
-                        key={tick}
-                        className="pointer-events-none absolute top-0 bottom-0 w-px bg-divider/35"
-                        style={{ left: `${(tick / scaleMaxSeconds) * 100}%` }}
+                        className="absolute top-1 bottom-1 left-0 border-r-2 border-fg-muted/80 bg-fg-muted/20 transition-all duration-200 ease-out"
+                        style={{ width: `${Math.max(0.8, bodyPct)}%` }}
+                        title={`Body TTK: ${fmtSec(row.bodyTtk)} (${row.bodyStk}B)`}
                       />
-                    ))}
 
-                    {/* Body TTK Outer Bar */}
-                    <div
-                      className="absolute top-1 bottom-1 left-0 border-r-2 border-fg-muted/80 bg-fg-muted/20 transition-all duration-200 ease-out"
-                      style={{ width: `${Math.max(0.8, bodyPct)}%` }}
-                      title={`Body TTK: ${fmtSec(row.bodyTtk)} (${row.bodyStk}B)`}
-                    />
-
-                    {/* Optimal TTK Inner Rarity-Colored Bar */}
-                    <div
-                      className="absolute top-1.5 bottom-1.5 left-0 transition-all duration-200 ease-out"
-                      style={{
-                        width: `${Math.max(row.optimalOneTap && row.optimalTtk === 0 ? 1.5 : 1.0, optPct)}%`,
-                        backgroundColor: row.tier.color,
-                      }}
-                    />
-
-                    {/* Stock Base Optimal TTK Marker */}
-                    {hasModDelta && (
+                      {/* Optimal TTK Inner Rarity-Colored Bar */}
                       <div
-                        className="pointer-events-none absolute top-0 bottom-0 z-10 w-0.5 bg-fg shadow-[0_0_4px_#000]"
-                        style={{ left: `${baseOptPct}%` }}
-                        title={`Base Stock Optimal TTK: ${fmtSec(row.baseOptimalTtk)}`}
+                        className="absolute top-1.5 bottom-1.5 left-0 transition-all duration-200 ease-out"
+                        style={{
+                          width: `${Math.max(row.optimalOneTap && row.optimalTtk === 0 ? 1.5 : 1.0, optPct)}%`,
+                          backgroundColor: row.tier.color,
+                        }}
                       />
-                    )}
 
-                    {/* Inline Badges on Bar */}
-                    <div className="relative z-10 mx-1.5 flex flex-wrap items-center gap-1.5 text-[0.7rem] drop-shadow-[0_1px_2px_rgba(0,0,0,0.95)] @sm:ml-2 @sm:gap-2 @sm:text-xs">
-                      {row.optimalOneTap && (
-                        <span className="bg-[#d0ff0b] px-1.5 py-0.5 font-display text-[0.62rem] font-bold text-black uppercase @sm:text-[0.65rem]">
-                          1-TAP
-                        </span>
-                      )}
+                      {/* Stock Base Optimal TTK Marker */}
                       {hasModDelta && (
-                        <span
-                          className={[
-                            'bg-surface-dark/90 px-1 py-0.5 font-uav tabular-nums',
-                            isFaster ? 'text-stat-up' : 'text-stat-down',
-                          ].join(' ')}
-                        >
-                          {fmtDelta(row.optimalDelta)}
-                          <TrendArrow up={isFaster} small />
-                        </span>
+                        <div
+                          className="pointer-events-none absolute top-0 bottom-0 z-10 w-0.5 bg-fg shadow-[0_0_4px_#000]"
+                          style={{ left: `${baseOptPct}%` }}
+                          title={`Base Stock Optimal TTK: ${fmtSec(row.baseOptimalTtk)}`}
+                        />
                       )}
-                      {row.reloadsRequired > 0 && (
-                        <span className="bg-surface-dark/90 px-1 py-0.5 text-[0.65rem] text-stat-down">
-                          +{row.reloadsRequired} RELOAD
-                        </span>
-                      )}
+
+                      {/* Inline Badges on Bar */}
+                      <div className="relative z-10 mx-1.5 flex flex-wrap items-center gap-1.5 text-[0.7rem] drop-shadow-[0_1px_2px_rgba(0,0,0,0.95)] @sm:ml-2 @sm:gap-2 @sm:text-xs">
+                        {row.optimalOneTap && (
+                          <span className="bg-[#d0ff0b] px-1.5 py-0.5 font-display text-[0.62rem] font-bold text-black uppercase @sm:text-[0.65rem]">
+                            1-TAP
+                          </span>
+                        )}
+                        {hasModDelta && (
+                          <span
+                            className={[
+                              'bg-surface-dark/90 px-1 py-0.5 font-uav tabular-nums',
+                              isFaster ? 'text-stat-up' : 'text-stat-down',
+                            ].join(' ')}
+                          >
+                            {fmtDelta(row.optimalDelta)}
+                            <TrendArrow up={isFaster} small />
+                          </span>
+                        )}
+                        {row.reloadsRequired > 0 && (
+                          <span className="bg-surface-dark/90 px-1 py-0.5 text-[0.65rem] text-stat-down">
+                            +{row.reloadsRequired} RELOAD
+                          </span>
+                        )}
+                      </div>
+                    </div>
+
+                    {/* Compact Sub-row: STK Mix + Shield HP (< @2xl) */}
+                    <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-0.5 text-[0.72rem] text-fg-subtle tabular-nums @2xl:hidden">
+                      {shotsMetaText}
+                    </div>
+
+                    {/* Wide Right Column (>= @2xl): Exact STK & Headshot Ratio Readout */}
+                    <div className="hidden @2xl:flex @2xl:flex-col @2xl:items-end @2xl:justify-center @2xl:gap-0.5">
+                      <div className="flex items-center gap-1.5 font-uav text-sm text-fg tabular-nums">
+                        <span>{fmtSec(row.optimalTtk)}</span>
+                        <span className="text-xs text-fg-subtle">/</span>
+                        <span className="text-xs text-fg-muted">{fmtSec(row.bodyTtk)}</span>
+                      </div>
+                      <div className="text-xs text-fg-subtle tabular-nums">{shotsMetaText}</div>
                     </div>
                   </div>
-
-                  {/* Compact Sub-row: STK Mix + Shield HP (< @2xl) */}
-                  <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-0.5 text-[0.72rem] text-fg-subtle tabular-nums @2xl:hidden">
-                    {shotsMetaText}
-                  </div>
-
-                  {/* Wide Right Column (>= @2xl): Exact STK & Headshot Ratio Readout */}
-                  <div className="hidden @2xl:flex @2xl:flex-col @2xl:items-end @2xl:justify-center @2xl:gap-0.5">
-                    <div className="flex items-center gap-1.5 font-uav text-sm text-fg tabular-nums">
-                      <span>{fmtSec(row.optimalTtk)}</span>
-                      <span className="text-xs text-fg-subtle">/</span>
-                      <span className="text-xs text-fg-muted">{fmtSec(row.bodyTtk)}</span>
-                    </div>
-                    <div className="text-xs text-fg-subtle tabular-nums">{shotsMetaText}</div>
-                  </div>
-                </div>
-              );
-            })}
+                );
+              })}
           </div>
 
           {/* Hover / Tap Shield Implant Reference Footer */}
