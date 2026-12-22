@@ -149,12 +149,11 @@ export function PvpTtkPanel({
               id="pvp-ttk-heading"
               className="font-display text-base leading-snug tracking-wide text-fg uppercase @sm:text-lg"
             >
-              PvP Time-To-Kill (TTK) vs Shield Tiers
+              TTK vs Shield Tiers
             </h2>
           </div>
           <p className="mt-1 text-xs leading-relaxed text-fg-subtle @sm:text-sm">
-            Runner Base <span className="text-fg-soft">120 HP</span> + Shields (
-            <span className="text-fg-soft">+20/slot</span>) ·{' '}
+            Base <span className="text-fg-soft">120 HP</span> + Shields ·{' '}
             <span className="text-fg">{Number(summary.perShotBodyDamage.toFixed(2))} body</span> /{' '}
             <span className="text-stat-up">
               {Number(summary.perShotCritDamage.toFixed(2))} crit ({summary.precisionMultiplier.toFixed(2)}×)
@@ -264,77 +263,77 @@ export function PvpTtkPanel({
         {(summary.hasOptionalChargeStages ||
           ((summary.isMandatoryCharge || chargeMode !== 'tap') && summary.activeChargeSeconds > 0) ||
           summary.hasVariableRpm) && (
-          <div className="flex w-full flex-wrap items-center gap-1.5 @2xl:w-auto @2xl:gap-2">
-            {summary.hasOptionalChargeStages && (
-              <div
-                className="flex w-full flex-wrap items-center gap-1 @sm:w-auto"
-                role="group"
-                aria-label="Charge fire mode"
-              >
-                <span className="mr-1 w-full text-[0.7rem] text-fg-subtle uppercase @sm:w-auto @sm:text-xs">
-                  FIRE MODE
-                </span>
-                <button
-                  type="button"
-                  onClick={() => setChargeMode('tap')}
-                  className={toggleBtnClass(chargeMode === 'tap', 'flex-1 @sm:flex-initial')}
+            <div className="flex w-full flex-wrap items-center gap-1.5 @2xl:w-auto @2xl:gap-2">
+              {summary.hasOptionalChargeStages && (
+                <div
+                  className="flex w-full flex-wrap items-center gap-1 @sm:w-auto"
+                  role="group"
+                  aria-label="Charge fire mode"
                 >
-                  Tap-Fire
-                </button>
-                {chargeStages.map((st) => (
+                  <span className="mr-1 w-full text-[0.7rem] text-fg-subtle uppercase @sm:w-auto @sm:text-xs">
+                    FIRE MODE
+                  </span>
                   <button
-                    key={st.stage}
                     type="button"
-                    onClick={() => setChargeMode(`stage-${st.stage}`)}
-                    className={toggleBtnClass(
-                      chargeMode === `stage-${st.stage}`,
-                      'flex-1 @sm:flex-initial',
-                    )}
+                    onClick={() => setChargeMode('tap')}
+                    className={toggleBtnClass(chargeMode === 'tap', 'flex-1 @sm:flex-initial')}
                   >
-                    Stage {st.stage}
-                    {st.seconds !== undefined ? ` (${st.seconds.toFixed(2)}s)` : ''}
+                    Tap-Fire
                   </button>
-                ))}
-              </div>
-            )}
+                  {chargeStages.map((st) => (
+                    <button
+                      key={st.stage}
+                      type="button"
+                      onClick={() => setChargeMode(`stage-${st.stage}`)}
+                      className={toggleBtnClass(
+                        chargeMode === `stage-${st.stage}`,
+                        'flex-1 @sm:flex-initial',
+                      )}
+                    >
+                      Stage {st.stage}
+                      {st.seconds !== undefined ? ` (${st.seconds.toFixed(2)}s)` : ''}
+                    </button>
+                  ))}
+                </div>
+              )}
 
-            {(summary.isMandatoryCharge || chargeMode !== 'tap') && summary.activeChargeSeconds > 0 && (
-              <button
-                type="button"
-                aria-pressed={includeInitialCharge}
-                onClick={() => setIncludeInitialCharge((v) => !v)}
-                className={toggleBtnClass(includeInitialCharge, 'w-full @sm:w-auto')}
-              >
-                {includeInitialCharge
-                  ? `+ Pre-Charge (${summary.activeChargeSeconds.toFixed(2)}S)`
-                  : 'Pre-Charged Peek (0.00S)'}
-              </button>
-            )}
-
-            {summary.hasVariableRpm && (
-              <div
-                className="grid w-full grid-cols-2 gap-1 @sm:flex @sm:w-auto @sm:items-center"
-                role="group"
-                aria-label="Rate of fire spool mode"
-              >
+              {(summary.isMandatoryCharge || chargeMode !== 'tap') && summary.activeChargeSeconds > 0 && (
                 <button
                   type="button"
-                  onClick={() => setSpoolMode('ramping')}
-                  className={toggleBtnClass(spoolMode === 'ramping')}
+                  aria-pressed={includeInitialCharge}
+                  onClick={() => setIncludeInitialCharge((v) => !v)}
+                  className={toggleBtnClass(includeInitialCharge, 'w-full @sm:w-auto')}
                 >
-                  From Cold ({Math.round(summary.startRpm)}→{Math.round(summary.effectiveRpm)})
+                  {includeInitialCharge
+                    ? `+ Pre-Charge (${summary.activeChargeSeconds.toFixed(2)}S)`
+                    : 'Pre-Charged Peek (0.00S)'}
                 </button>
-                <button
-                  type="button"
-                  onClick={() => setSpoolMode('sustained')}
-                  className={toggleBtnClass(spoolMode === 'sustained')}
+              )}
+
+              {summary.hasVariableRpm && (
+                <div
+                  className="grid w-full grid-cols-2 gap-1 @sm:flex @sm:w-auto @sm:items-center"
+                  role="group"
+                  aria-label="Rate of fire spool mode"
                 >
-                  {summary.startRpm > summary.effectiveRpm ? 'Cold Peak RPM' : 'Spun-Up Max RPM'}
-                </button>
-              </div>
-            )}
-          </div>
-        )}
+                  <button
+                    type="button"
+                    onClick={() => setSpoolMode('ramping')}
+                    className={toggleBtnClass(spoolMode === 'ramping')}
+                  >
+                    From Cold ({Math.round(summary.startRpm)}→{Math.round(summary.effectiveRpm)})
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setSpoolMode('sustained')}
+                    className={toggleBtnClass(spoolMode === 'sustained')}
+                  >
+                    {summary.startRpm > summary.effectiveRpm ? 'Cold Peak RPM' : 'Spun-Up Max RPM'}
+                  </button>
+                </div>
+              )}
+            </div>
+          )}
       </div>
 
       {/* Legend */}
@@ -389,7 +388,9 @@ export function PvpTtkPanel({
 
           {/* Bars Rows: Stacked full-width bar cards when < @2xl, 3-column table rows when >= @2xl */}
           <div className="flex flex-col divide-y divide-divider/35 border-t border-divider/60">
-            {summary.tiers.map((row: TierTtkResult) => {
+            {summary.tiers
+              .filter((row: TierTtkResult) => row.tier.id !== 'prestige')
+              .map((row: TierTtkResult) => {
               const optPct = Math.min(100, (row.optimalTtk / scaleMaxSeconds) * 100);
               const bodyPct = Math.min(100, (row.bodyTtk / scaleMaxSeconds) * 100);
               const baseOptPct = Math.min(100, (row.baseOptimalTtk / scaleMaxSeconds) * 100);
@@ -445,9 +446,6 @@ export function PvpTtkPanel({
                       />
                       <div className="min-w-0">
                         <div className="flex flex-wrap items-baseline gap-x-2">
-                          <span className="truncate text-sm font-semibold text-fg">
-                            {row.tier.shortLabel}
-                          </span>
                           <span className="text-xs text-fg-subtle @2xl:hidden">
                             <span className="font-uav text-fg-soft">{row.tier.totalEhp}</span> HP
                           </span>
@@ -507,9 +505,6 @@ export function PvpTtkPanel({
 
                     {/* Inline Badges on Bar */}
                     <div className="relative z-10 mx-1.5 flex flex-wrap items-center gap-1.5 text-[0.7rem] drop-shadow-[0_1px_2px_rgba(0,0,0,0.95)] @sm:ml-2 @sm:gap-2 @sm:text-xs">
-                      <span className="bg-surface-dark/85 px-1.5 py-0.5 font-uav text-fg tabular-nums">
-                        {fmtSec(row.optimalTtk)}
-                      </span>
                       {row.optimalOneTap && (
                         <span className="bg-[#d0ff0b] px-1.5 py-0.5 font-display text-[0.62rem] font-bold text-black uppercase @sm:text-[0.65rem]">
                           1-TAP
@@ -537,9 +532,6 @@ export function PvpTtkPanel({
                   {/* Compact Sub-row: STK Mix + Shield HP (< @2xl) */}
                   <div className="flex flex-wrap items-center justify-between gap-x-2 gap-y-0.5 text-[0.72rem] text-fg-subtle tabular-nums @2xl:hidden">
                     {shotsMetaText}
-                    <span className="text-[0.68rem] text-fg-subtle/80">
-                      {row.tier.effectiveShieldHp > 0 ? `120 + ${row.tier.effectiveShieldHp} Shield` : 'Base HP'}
-                    </span>
                   </div>
 
                   {/* Wide Right Column (>= @2xl): Exact STK & Headshot Ratio Readout */}
