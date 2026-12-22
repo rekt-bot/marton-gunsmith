@@ -73,7 +73,7 @@ export function App() {
     return () => window.removeEventListener('popstate', onPopState);
   }, []);
 
-  // Remember last query string per main section in sessionStorage (same UX as rhea.sarl)
+  // Remember last query string per main section in sessionStorage
   React.useEffect(() => {
     try {
       const stored = JSON.parse(sessionStorage.getItem(LAST_VISITED_KEY) ?? '{}');
@@ -171,7 +171,7 @@ export function App() {
   if (!ready || !shieldsRef) {
     return (
       <main className="mx-auto flex max-w-6xl flex-col gap-6 p-4 text-fg">
-        <p className="py-12 text-lg text-fg-subtle">Initializing Rhea database...</p>
+        <p className="py-12 text-lg text-fg-subtle">Initializing database...</p>
       </main>
     );
   }
@@ -197,23 +197,7 @@ export function App() {
 
   return (
     <main className="mx-auto flex max-w-6xl flex-col gap-6 p-4 text-fg">
-      <nav className="rhea-nav flex flex-wrap items-center gap-x-6 border-b border-divider sm:flex-nowrap" aria-label="Sections">
-        <a
-          href={toBrowserUrl(getSavedAppRoute('/weapons'))}
-          onClick={(e) => {
-            e.preventDefault();
-            navigate(getSavedAppRoute('/weapons'));
-          }}
-          className="no-underline"
-        >
-          <img
-            src={withBase('/_app/immutable/assets/logo.D1wJ4VnK.svg')}
-            alt="Rhea Home"
-            width={733}
-            height={309}
-            className="my-4 mr-2 w-24"
-          />
-        </a>
+      <nav className="rhea-nav flex flex-wrap items-center gap-x-6 border-b border-divider pt-2 sm:flex-nowrap sm:items-end" aria-label="Sections">
         <button
           type="button"
           popoverTarget="nav-menu"
@@ -242,7 +226,7 @@ export function App() {
                   }}
                   className={[
                     'flex-1 border-l-2 py-3 pl-4 text-lg no-underline transition-colors',
-                    'sm:-mb-px sm:border-b-2 sm:border-l-0 sm:pt-0 sm:pb-2 sm:pl-0',
+                    'sm:-mb-px sm:border-b-2 sm:border-l-0 sm:pt-0 sm:pb-2.5 sm:pl-0',
                     isCurrent
                       ? 'border-fg text-fg'
                       : 'border-transparent text-fg-subtle hover:text-fg-muted',
@@ -255,7 +239,7 @@ export function App() {
           })}
         </ul>
         {isWeaponsRoute && weaponOptions.length > 0 && (
-          <div className="order-last w-full pb-3 sm:order-none sm:ml-auto sm:w-64 sm:pb-0 md:w-80 lg:w-90">
+          <div className="order-last w-full pb-3 pt-2 sm:order-none sm:ml-auto sm:w-64 sm:pb-2 sm:pt-0 md:w-80 lg:w-90">
             <span id="weapon-label" className="sr-only">
               Weapon
             </span>

@@ -128,7 +128,7 @@ export function WeaponsPage({
         setSitSelection({});
         setSitStacks({});
         setLoadingWeapon(false);
-        document.title = `${w.name} | Rhea`;
+        document.title = `${w.name} | Marathon Database`;
       })
       .catch(() => {
         if (!cancelled) setLoadingWeapon(false);
@@ -558,7 +558,7 @@ export function WeaponsPage({
                                 value={selectedModNames[slot.name] ?? ''}
                                 options={buildSlotOptions(slot)}
                                 onPress={() => {
-                                  // Exact Rhea UX: clicking an equipped non-active slot focuses its card first; clicking again opens dropdown
+                                  // Clicking an equipped non-active slot focuses its card first; clicking again opens dropdown
                                   if (equippedBySlotMap.has(slot.name) && inspectedSlot?.slot !== slot.name) {
                                     setActiveSlotName(slot.name);
                                     return false;

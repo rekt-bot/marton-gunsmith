@@ -7,7 +7,7 @@ export function CardsGalleryPage() {
   const [items, setItems] = React.useState<CardData[]>([]);
 
   React.useEffect(() => {
-    document.title = 'Cards Gallery | Rhea';
+    document.title = 'Cards Gallery | Marathon Database';
     fetch(withBase('/api/cards-gallery.json')!)
       .then((r) => r.json())
       .then((d) => setItems(d.items ?? []))

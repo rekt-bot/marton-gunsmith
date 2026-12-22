@@ -90,11 +90,11 @@ export function WelcomeDialog() {
           ].join(' ')}
         >
           <h1 id="intro-title" className="font-serif text-[8.5cqi] leading-none font-normal uppercase lg:text-6xl">
-            Welcome to Rhea
+            Welcome
           </h1>
           <p className="text-[3.4cqi]/[1.45] lg:text-base">
-            <mark className="bg-bg px-[0.3em] text-(--lime) box-decoration-clone">Rhea</mark> is a Marathon
-            database crafted to look and feel like the game — enhanced locally with live{' '}
+            A <mark className="bg-bg px-[0.3em] text-(--lime) box-decoration-clone">Marathon</mark> database
+            crafted to look and feel like the game — enhanced locally with live{' '}
             <mark className="bg-bg px-[0.3em] text-(--lime) box-decoration-clone">PvP TTK</mark> shield
             analytics.
           </p>

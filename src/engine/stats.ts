@@ -17,7 +17,7 @@ import type {
   WeaponModEntry,
 } from '../types';
 
-/** Exact port of Rhea's CXVpygqa.js stat, situational, charge, and sprite-layer engine */
+/** Stat, situational, charge, and sprite-layer engine */
 
 export const STAT_META: Record<string, { unit: string; digits: [number, number] }> = {
   Firepower: { unit: '', digits: [1, 1] },

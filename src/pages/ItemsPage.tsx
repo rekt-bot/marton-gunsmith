@@ -238,7 +238,7 @@ export function ItemsPage({
 
   React.useEffect(() => {
     const typeLabel = data?.types.find((t) => t.slug === data.type)?.label ?? 'Items';
-    document.title = `${requestedItemSlug && selectedGroup ? `${selectedGroup.name} | ` : ''}${typeLabel} | Rhea`;
+    document.title = `${requestedItemSlug && selectedGroup ? `${selectedGroup.name} | ` : ''}${typeLabel} | Marathon Database`;
   }, [data, requestedItemSlug, selectedGroup]);
 
   const handleSelectType = (newType: string) => {

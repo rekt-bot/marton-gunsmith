@@ -37,7 +37,7 @@ export function WeaponCanvas({
 
   const pct = (val: number, total: number) => `${(val / total) * 100}%`;
 
-  // Animated skin mask + video renderer (identical to Rhea's 6.DKLhbRkv.js)
+  // Animated skin mask + video renderer
   React.useEffect(() => {
     const anim = layers.anim;
     const canvas = canvasRef.current;

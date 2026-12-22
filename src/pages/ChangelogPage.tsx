@@ -2,7 +2,7 @@ import React from 'react';
 
 export function ChangelogPage() {
   React.useEffect(() => {
-    document.title = 'Changelog | Rhea';
+    document.title = 'Changelog | Marathon Database';
   }, []);
 
   return (
