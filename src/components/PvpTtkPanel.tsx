@@ -385,7 +385,7 @@ export function PvpTtkPanel({
           {/* Bars Rows: Stacked full-width bar cards when < @2xl, 3-column table rows when >= @2xl */}
           <div className="flex flex-col divide-y divide-divider/35 border-t border-divider/60">
             {summary.tiers
-              .filter((row: TierTtkResult) => row.tier.id !== 'prestige')
+              .filter((row: TierTtkResult) => row.tier.id !== 'prestige' && row.tier.id !== 'none')
               .map((row: TierTtkResult) => {
                 const optPct = Math.min(100, (row.optimalTtk / scaleMaxSeconds) * 100);
                 const bodyPct = Math.min(100, (row.bodyTtk / scaleMaxSeconds) * 100);
