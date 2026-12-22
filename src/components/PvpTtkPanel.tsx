@@ -332,28 +332,6 @@ export function PvpTtkPanel({
           )}
       </div>
 
-      {/* Legend */}
-      <div className="mt-3 flex flex-col gap-1.5 text-xs text-fg-subtle @sm:flex-row @sm:flex-wrap @sm:items-center @sm:justify-between @sm:gap-2">
-        <div className="flex flex-wrap items-center gap-x-3.5 gap-y-1">
-          <span className="flex items-center gap-1.5">
-            <span className="inline-block h-2.5 w-4 shrink-0 bg-[#01df83]" />
-            <span className="text-fg-soft">Optimal (Crit)</span>
-          </span>
-          <span className="flex items-center gap-1.5">
-            <span className="inline-block h-2.5 w-4 shrink-0 border border-fg-muted/60 bg-fg-muted/20" />
-            <span className="text-fg-soft">Bodyshot</span>
-          </span>
-          <span className="flex items-center gap-1.5">
-            <span className="inline-block h-3 w-0.5 shrink-0 bg-fg" />
-            <span>Stock Base</span>
-          </span>
-        </div>
-        <span className="text-[0.72rem] @sm:text-xs">
-          Range: <strong className="text-fg-soft">{summary.rangeStart.toFixed(1)}M</strong> · Falloff End:{' '}
-          <strong className="text-fg-soft">{summary.rangeEnd.toFixed(1)}M</strong>
-        </span>
-      </div>
-
       {/* VIEW 1: SHIELD TIER GRAPH + BREAKPOINT MATRIX */}
       {viewMode === 'bars' ? (
         <div className="mt-3.5 @sm:mt-4">
@@ -490,31 +468,11 @@ export function PvpTtkPanel({
                         }}
                       />
 
-                      {/* Stock Base Optimal TTK Marker */}
-                      {hasModDelta && (
-                        <div
-                          className="pointer-events-none absolute top-0 bottom-0 z-10 w-0.5 bg-fg shadow-[0_0_4px_#000]"
-                          style={{ left: `${baseOptPct}%` }}
-                          title={`Base Stock Optimal TTK: ${fmtSec(row.baseOptimalTtk)}`}
-                        />
-                      )}
-
                       {/* Inline Badges on Bar */}
                       <div className="relative z-10 mx-1.5 flex flex-wrap items-center gap-1.5 text-[0.7rem] drop-shadow-[0_1px_2px_rgba(0,0,0,0.95)] @sm:ml-2 @sm:gap-2 @sm:text-xs">
                         {row.optimalOneTap && (
                           <span className="bg-[#d0ff0b] px-1.5 py-0.5 font-display text-[0.62rem] font-bold text-black uppercase @sm:text-[0.65rem]">
                             1-TAP
-                          </span>
-                        )}
-                        {hasModDelta && (
-                          <span
-                            className={[
-                              'bg-surface-dark/90 px-1 py-0.5 font-uav tabular-nums',
-                              isFaster ? 'text-stat-up' : 'text-stat-down',
-                            ].join(' ')}
-                          >
-                            {fmtDelta(row.optimalDelta)}
-                            <TrendArrow up={isFaster} small />
                           </span>
                         )}
                         {row.reloadsRequired > 0 && (
@@ -542,29 +500,6 @@ export function PvpTtkPanel({
                   </div>
                 );
               })}
-          </div>
-
-          {/* Hover / Tap Shield Implant Reference Footer */}
-          <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-divider/40 pt-2.5 text-xs leading-relaxed text-fg-subtle">
-            {activeTier ? (
-              <p>
-                <strong style={{ color: activeTier.tier.color }}>{activeTier.tier.label}</strong> (
-                {activeTier.tier.totalEhp} EHP):{' '}
-                {activeTier.tier.items.length > 0
-                  ? activeTier.tier.items.join(' · ')
-                  : 'Runner with depleted shields or no shield charge.'}{' '}
-                — Optimal requires{' '}
-                <strong className="text-fg">
-                  {activeTier.critShotsRequired} head + {activeTier.bodyShotsAllowed} body
-                </strong>{' '}
-                ({activeTier.critRatioPct}% crit accuracy).
-              </p>
-            ) : (
-              <p>
-                {isTouchPrimary ? 'Tap' : 'Hover'} any shield row for matching Marathon shield implants
-                (Protector V1–V3, Reinforced Shields V1–V2, Spectre Armor) &amp; crit accuracy forgiveness.
-              </p>
-            )}
           </div>
         </div>
       ) : (
