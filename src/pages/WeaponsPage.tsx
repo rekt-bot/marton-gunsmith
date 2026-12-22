@@ -32,7 +32,7 @@ import {
 } from '../engine/stats';
 import { rarityCssVar, resolveIcon, withBase } from '../lib/icons';
 import { Combobox, type ComboboxOption } from '../components/Combobox';
-import { ModSlotTile, PerksList, RarityRadioGroup, RheaCard } from '../components/Card';
+import { ModSlotTile, PerksList, RarityRadioGroup, MartonCard } from '../components/Card';
 import {
   DeltaPartsText,
   RichText,
@@ -492,10 +492,10 @@ export function WeaponsPage({
                               mod={
                                 equippedMod?.card
                                   ? {
-                                      rarity: equippedMod.card.rarity,
-                                      type: equippedMod.card.type,
-                                      image: equippedMod.card.image,
-                                    }
+                                    rarity: equippedMod.card.rarity,
+                                    type: equippedMod.card.type,
+                                    image: equippedMod.card.image,
+                                  }
                                   : equippedMod
                                     ? { rarity: equippedMod.rarity, type: `mod_${slotKey}` }
                                     : null
@@ -507,9 +507,8 @@ export function WeaponsPage({
                         return (
                           <React.Fragment key={slot.name}>
                             <span id={slotId} className="sr-only">
-                              {`${slot.name}: ${equippedMod?.name ?? 'Empty'}${
-                                slot.locked || slot.blocked ? ' (locked)' : ''
-                              }${isShown ? ' (shown)' : ''}`}
+                              {`${slot.name}: ${equippedMod?.name ?? 'Empty'}${slot.locked || slot.blocked ? ' (locked)' : ''
+                                }${isShown ? ' (shown)' : ''}`}
                             </span>
 
                             {slot.blocked ? (
@@ -593,7 +592,7 @@ export function WeaponsPage({
                             />
                           )}
                           {enrichModCard(inspectedSlot.mod) && (
-                            <RheaCard card={enrichModCard(inspectedSlot.mod)!} className="w-full" />
+                            <MartonCard card={enrichModCard(inspectedSlot.mod)!} className="w-full" />
                           )}
                         </div>
                         <PerksList groups={inspectedSlot.mod.perks} />
@@ -746,11 +745,11 @@ function WeaponDetailStatsSection({
         const primaryChange =
           primary && hasStatChanged(primary)
             ? {
-                parts: getStatDeltaParts(primary),
-                up: isStatImproved(primary.name, primary.value, primary.base),
-                fill: computeBarFill(row, primary.value) * 100,
-                builtFill: computeBarFill(row, primary.built) * 100,
-              }
+              parts: getStatDeltaParts(primary),
+              up: isStatImproved(primary.name, primary.value, primary.base),
+              fill: computeBarFill(row, primary.value) * 100,
+              builtFill: computeBarFill(row, primary.built) * 100,
+            }
             : undefined;
 
         const isCollapsibleSection = COLLAPSIBLE_SECTIONS.has(row.stat) && subStats.length > 0;
@@ -773,10 +772,10 @@ function WeaponDetailStatsSection({
                 collapsible={
                   isCollapsibleSection
                     ? {
-                        collapsed: isSectionCollapsed,
-                        onToggle: toggleSection,
-                        controlsId: subListId,
-                      }
+                      collapsed: isSectionCollapsed,
+                      onToggle: toggleSection,
+                      controlsId: subListId,
+                    }
                     : undefined
                 }
               />
@@ -829,11 +828,11 @@ function WeaponDetailStatsSection({
                               <span
                                 className={
                                   isStatImproved(sub.name, sub.value, sub.base) ||
-                                  isStatImproved(
-                                    rampingStartRof.name,
-                                    rampingStartRof.value,
-                                    rampingStartRof.base,
-                                  )
+                                    isStatImproved(
+                                      rampingStartRof.name,
+                                      rampingStartRof.value,
+                                      rampingStartRof.base,
+                                    )
                                     ? 'text-stat-up'
                                     : 'text-stat-down'
                                 }
@@ -960,19 +959,19 @@ function WeaponDetailStatsSection({
                     const sourceBadges =
                       cIdx === 0
                         ? cond.sources.map((src) => {
-                            const c = situCards.get(src.key);
-                            const r = c?.rarity ?? 'Standard';
-                            const ic = c?.type ?? 'weapon';
-                            return (
-                              <span
-                                key={src.key}
-                                className="flex size-5 shrink-0 items-center justify-center bg-(--rarity)"
-                                style={{ '--rarity': rarityCssVar(r) } as React.CSSProperties}
-                              >
-                                <img width={40} height={40} alt="" src={resolveIcon(ic)} className="w-4" />
-                              </span>
-                            );
-                          })
+                          const c = situCards.get(src.key);
+                          const r = c?.rarity ?? 'Standard';
+                          const ic = c?.type ?? 'weapon';
+                          return (
+                            <span
+                              key={src.key}
+                              className="flex size-5 shrink-0 items-center justify-center bg-(--rarity)"
+                              style={{ '--rarity': rarityCssVar(r) } as React.CSSProperties}
+                            >
+                              <img width={40} height={40} alt="" src={resolveIcon(ic)} className="w-4" />
+                            </span>
+                          );
+                        })
                         : null;
 
                     const ariaLabel = `${cond.label}, from ${cond.sources.map((s) => s.name).join(' and ')}`;

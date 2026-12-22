@@ -1,6 +1,6 @@
 import React from 'react';
 import type { CardData } from '../types';
-import { RheaCard } from '../components/Card';
+import { MartonCard } from '../components/Card';
 import { withBase } from '../lib/icons';
 
 export function CardsGalleryPage() {
@@ -11,13 +11,13 @@ export function CardsGalleryPage() {
     fetch(withBase('/api/cards-gallery.json')!)
       .then((r) => r.json())
       .then((d) => setItems(d.items ?? []))
-      .catch(() => {});
+      .catch(() => { });
   }, []);
 
   return (
     <div className="flex flex-wrap items-start justify-center gap-4 p-4">
       {items.map((card, idx) => (
-        <RheaCard key={`${card.name}-${idx}`} card={card} className="w-90" />
+        <MartonCard key={`${card.name}-${idx}`} card={card} className="w-90" />
       ))}
     </div>
   );

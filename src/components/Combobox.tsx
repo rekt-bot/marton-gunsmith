@@ -1,7 +1,7 @@
 import React from 'react';
 import type { CardData, Rarity } from '../types';
 import { rarityCssVar } from '../lib/icons';
-import { RheaCard } from './Card';
+import { MartonCard } from './Card';
 
 export interface ComboboxOption {
   value: string;
@@ -356,7 +356,7 @@ export function Combobox({
           aria-hidden="true"
           className="pointer-events-none fixed z-30 max-h-[calc(100dvh-1rem)] overflow-hidden shadow-2xl"
         >
-          <RheaCard card={hoverPreview.card} className="w-90" />
+          <MartonCard card={hoverPreview.card} className="w-90" />
         </div>
       )}
     </div>

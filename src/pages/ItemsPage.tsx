@@ -2,7 +2,7 @@ import React from 'react';
 import type { CardData, ItemEntry, ItemsCategoryPayload } from '../types';
 import { parseRichString, rarityCssVar, resolveIcon, richNodesToPlainText, withBase } from '../lib/icons';
 import { Combobox, type ComboboxOption } from '../components/Combobox';
-import { PerksList, RarityRadioGroup, RheaCard } from '../components/Card';
+import { PerksList, RarityRadioGroup, MartonCard } from '../components/Card';
 import { RichText } from '../components/RichText';
 
 const UNLOCKS_DIVIDER_WEBP =
@@ -307,7 +307,7 @@ export function ItemsPage({
           className="pointer-events-none fixed z-30 w-90 shadow-2xl"
           style={{ left: `${hoverCard.left}px`, top: `${hoverCard.top}px` }}
         >
-          <RheaCard card={hoverCard.card} className="w-full" />
+          <MartonCard card={hoverCard.card} className="w-full" />
         </div>
       )}
 
@@ -365,7 +365,7 @@ export function ItemsPage({
                   </div>
                 )}
 
-                <RheaCard card={selectedItem.card} className="w-full" />
+                <MartonCard card={selectedItem.card} className="w-full" />
                 <PerksList groups={selectedItem.card.perks ?? []} />
 
                 {/* Schema Unlocks Preview */}
@@ -476,8 +476,8 @@ export function ItemsPage({
             ) : (
               <div className="text-fg-subtle">
                 SYS_SCAN (YES) <br />
-                　　... <br />
-                　... <br />
+                ... <br />
+                ... <br />
                 ... <br />
                 <br />
                 SEGFAULT <br />

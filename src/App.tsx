@@ -141,12 +141,12 @@ export function App() {
         rarities: [w.rarity],
         icons: w.ammo
           ? [
-              {
-                src: resolveIcon(`ammo_${w.ammo}`),
-                alt: `${w.ammo} ammo`,
-                filter: 'invert(1) brightness(0.5)',
-              },
-            ]
+            {
+              src: resolveIcon(`ammo_${w.ammo}`),
+              alt: `${w.ammo} ammo`,
+              filter: 'invert(1) brightness(0.5)',
+            },
+          ]
           : [],
         card: cardsPayload?.weapons?.[w.hash],
       })),
@@ -197,7 +197,7 @@ export function App() {
 
   return (
     <main className="mx-auto flex max-w-6xl flex-col gap-6 p-4 text-fg">
-      <nav className="rhea-nav flex flex-wrap items-center gap-x-6 border-b border-divider pt-2 sm:flex-nowrap sm:items-end" aria-label="Sections">
+      <nav className="marton-nav flex flex-wrap items-center gap-x-6 border-b border-divider pt-2 sm:flex-nowrap sm:items-end" aria-label="Sections">
         <button
           type="button"
           popoverTarget="nav-menu"
@@ -207,7 +207,7 @@ export function App() {
           <img width={40} height={40} alt="" src={resolveIcon('menuin')} className="icon-closed w-6" />
           <img width={40} height={40} alt="" src={resolveIcon('menuout')} className="icon-open w-6" />
         </button>
-        <ul ref={navMenuRef} id="nav-menu" popover="auto" className="rhea-menu">
+        <ul ref={navMenuRef} id="nav-menu" popover="auto" className="marton-menu">
           {navItems.map((item) => {
             const isCurrent = locationState.pathname === item.path;
             const appRoute = getSavedAppRoute(item.path);

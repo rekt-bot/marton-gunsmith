@@ -197,7 +197,7 @@ export function RarityRadioGroup<T extends { hash: string; rarity: Rarity }>({
 
 const OMIT_MOD_CHANGES = new Set(['Accuracy', 'Handling']);
 
-export function RheaCard({ card, className = '' }: { card: CardData; className?: string }) {
+export function MartonCard({ card, className = '' }: { card: CardData; className?: string }) {
   const rarity = card.rarity ?? 'Standard';
   const filteredChanges = React.useMemo(
     () => (card.changes ?? []).filter((c) => !OMIT_MOD_CHANGES.has(c.name)),
@@ -298,10 +298,10 @@ export function RheaCard({ card, className = '' }: { card: CardData; className?:
               const fill = trend?.baseFill ?? row.fill;
               const change = trend
                 ? {
-                    parts: [],
-                    up: trend.up,
-                    fill: trend.baseFill === undefined ? undefined : row.fill,
-                  }
+                  parts: [],
+                  up: trend.up,
+                  fill: trend.baseFill === undefined ? undefined : row.fill,
+                }
                 : undefined;
               return (
                 <div key={row.label} className="mb-2.5">
