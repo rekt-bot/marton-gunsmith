@@ -1,6 +1,6 @@
-# Rhea — Local Curated Marathon Database & PvP TTK Calculator
+# Local Curated Marathon Database & PvP TTK Calculator
 
-A full local recreation of **[rhea.sarl](https://rhea.sarl/)** with 100% locally archived Marathon item, weapon, mod, skin, font, and sprite data — enhanced with live **PvP Time-To-Kill (TTK)** analytics across all Runner shield tiers for every weapon.
+100% locally archived Marathon item, weapon, mod, skin, font, and sprite data — enhanced with live **PvP Time-To-Kill (TTK)** analytics across all Runner shield tiers for every weapon.
 
 ## Quick Start
 
@@ -49,10 +49,5 @@ This project is pre-configured for **GitHub Pages** (both root/custom domains an
   - `scripts/prepare_public_data.py` — Generates normalized `public/api/*` endpoints (including `public/api/pvp-shields.json` for Runner base HP, shield tier HP, and burst delays).
 - After editing any file in `src_data/` or `scripts/prepare_public_data.py`, run:
   ```powershell
-  npm run sync-data
-  ```
-- To re-scrape upstream `rhea.sarl` updates in the future:
-  ```powershell
-  python -u scripts/scrape_rhea.py
   npm run sync-data
   ```
