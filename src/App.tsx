@@ -131,27 +131,32 @@ export function App() {
     [locationState.search],
   );
 
-  const weaponOptions: ComboboxOption[] = React.useMemo(
-    () =>
-      weaponsList.map((w) => ({
+  const weaponOptions: ComboboxOption[] = React.useMemo(() => {
+    let currentBaseName: string | undefined;
+    return weaponsList.map((w) => {
+      if (!w.variant) {
+        currentBaseName = w.name;
+      }
+      return {
         value: w.slug,
         label: w.name,
         group: w.group,
         prefix: w.variant ? '└' : undefined,
+        searchTerms: w.variant && currentBaseName ? [currentBaseName] : undefined,
         rarities: [w.rarity],
         icons: w.ammo
           ? [
-            {
-              src: resolveIcon(`ammo_${w.ammo}`),
-              alt: `${w.ammo} ammo`,
-              filter: 'invert(1) brightness(0.5)',
-            },
-          ]
+              {
+                src: resolveIcon(`ammo_${w.ammo}`),
+                alt: `${w.ammo} ammo`,
+                filter: 'invert(1) brightness(0.5)',
+              },
+            ]
           : [],
         card: cardsPayload?.weapons?.[w.hash],
-      })),
-    [weaponsList, cardsPayload],
-  );
+      };
+    });
+  }, [weaponsList, cardsPayload]);
 
   const handleWeaponChange = React.useCallback(
     (newSlug: string) => {
@@ -244,6 +249,8 @@ export function App() {
               Weapon
             </span>
             <Combobox
+              searchable
+              placeholder="Search weapons..."
               labelledBy="weapon-label"
               value={requestedWeaponSlug}
               options={weaponOptions}

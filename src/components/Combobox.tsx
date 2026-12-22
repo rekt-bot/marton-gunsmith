@@ -8,6 +8,7 @@ export interface ComboboxOption {
   label: string;
   group?: string;
   prefix?: string;
+  searchTerms?: string[];
   rarities?: Rarity[];
   icons?: { src?: string; alt: string; filter?: string }[];
   card?: CardData;
@@ -18,6 +19,8 @@ export function Combobox({
   options,
   labelledBy,
   disabled = false,
+  searchable = false,
+  placeholder = 'Search...',
   className = '',
   onChange,
   onPress,
@@ -27,6 +30,8 @@ export function Combobox({
   options: ComboboxOption[];
   labelledBy?: string;
   disabled?: boolean;
+  searchable?: boolean;
+  placeholder?: string;
   className?: string;
   onChange: (newValue: string) => void;
   onPress?: () => boolean | void;
@@ -34,10 +39,12 @@ export function Combobox({
 }) {
   const id = React.useId();
   const rootRef = React.useRef<HTMLDivElement>(null);
+  const inputRef = React.useRef<HTMLInputElement>(null);
   const listRef = React.useRef<HTMLDivElement>(null);
   const previewRef = React.useRef<HTMLDivElement>(null);
 
   const [open, setOpen] = React.useState(false);
+  const [query, setQuery] = React.useState('');
   const [activeIndex, setActiveIndex] = React.useState(-1);
   const [hoverPreview, setHoverPreview] = React.useState<{
     card: CardData;
@@ -52,9 +59,21 @@ export function Combobox({
     [options, value],
   );
 
+  const visibleOptions = React.useMemo(() => {
+    if (!searchable) return options;
+    const q = query.trim().toLowerCase();
+    if (!q) return options;
+    return options.filter(
+      (opt) =>
+        opt.label.toLowerCase().includes(q) ||
+        (opt.group?.toLowerCase().includes(q) ?? false) ||
+        (opt.searchTerms?.some((t) => t.toLowerCase().includes(q)) ?? false),
+    );
+  }, [options, query, searchable]);
+
   const groupedOptions = React.useMemo(() => {
     const groups: { group?: string; items: { option: ComboboxOption; i: number }[] }[] = [];
-    options.forEach((option, i) => {
+    visibleOptions.forEach((option, i) => {
       const last = groups.at(-1);
       if (last && last.group === option.group) {
         last.items.push({ option, i });
@@ -63,7 +82,7 @@ export function Combobox({
       }
     });
     return groups;
-  }, [options]);
+  }, [visibleOptions]);
 
   const clearPreview = React.useCallback(() => {
     window.clearTimeout(hoverTimerRef.current);
@@ -71,7 +90,10 @@ export function Combobox({
   }, []);
 
   React.useEffect(() => {
-    if (!open) clearPreview();
+    if (!open) {
+      clearPreview();
+      setQuery('');
+    }
   }, [open, clearPreview]);
 
   React.useEffect(() => {
@@ -112,7 +134,7 @@ export function Combobox({
 
   const openList = () => {
     setOpen(true);
-    const idx = selectedOption ? options.indexOf(selectedOption) : 0;
+    const idx = selectedOption ? visibleOptions.indexOf(selectedOption) : 0;
     setActiveIndex(Math.max(0, idx));
   };
 
@@ -126,8 +148,12 @@ export function Combobox({
 
   const chooseOption = (opt: ComboboxOption) => {
     setOpen(false);
+    setQuery('');
     if (opt.value !== (value ?? '')) {
       onChange(opt.value);
+    }
+    if (searchable) {
+      inputRef.current?.blur();
     }
   };
 
@@ -152,7 +178,7 @@ export function Combobox({
 
   const handleKeyDown = (e: React.KeyboardEvent) => {
     clearPreview();
-    if (
+    if (!searchable &&
       e.key.length === 1 &&
       !e.ctrlKey &&
       !e.metaKey &&
@@ -169,7 +195,7 @@ export function Combobox({
       if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
         e.preventDefault();
         openList();
-      } else if (e.key === 'Enter' || e.key === ' ') {
+      } else if (!searchable && (e.key === 'Enter' || e.key === ' ')) {
         e.preventDefault();
         toggleList();
       }
@@ -179,32 +205,44 @@ export function Combobox({
     switch (e.key) {
       case 'ArrowDown':
         e.preventDefault();
-        setActiveIndex((prev) => Math.min(prev + 1, options.length - 1));
+        setActiveIndex((prev) => Math.min(prev + 1, visibleOptions.length - 1));
         break;
       case 'ArrowUp':
         e.preventDefault();
         setActiveIndex((prev) => Math.max(prev - 1, 0));
         break;
       case 'Home':
-        e.preventDefault();
-        setActiveIndex(0);
+        if (!searchable) {
+          e.preventDefault();
+          setActiveIndex(0);
+        }
         break;
       case 'End':
-        e.preventDefault();
-        setActiveIndex(options.length - 1);
+        if (!searchable) {
+          e.preventDefault();
+          setActiveIndex(visibleOptions.length - 1);
+        }
         break;
       case 'Enter':
-      case ' ':
         e.preventDefault();
-        if (options[activeIndex]) chooseOption(options[activeIndex]);
+        if (visibleOptions[activeIndex]) chooseOption(visibleOptions[activeIndex]);
+        break;
+      case ' ':
+        if (!searchable) {
+          e.preventDefault();
+          if (visibleOptions[activeIndex]) chooseOption(visibleOptions[activeIndex]);
+        }
         break;
       case 'Escape':
         e.preventDefault();
         e.stopPropagation();
         setOpen(false);
+        setQuery('');
+        if (searchable) inputRef.current?.blur();
         break;
       case 'Tab':
         setOpen(false);
+        setQuery('');
         break;
     }
   };
@@ -260,40 +298,143 @@ export function Combobox({
 
   return (
     <div ref={rootRef} className={[!children ? 'relative' : '', className].filter(Boolean).join(' ')}>
-      <button
-        type="button"
-        role="combobox"
-        aria-haspopup="listbox"
-        aria-expanded={open}
-        aria-controls={`${id}-list`}
-        aria-labelledby={labelledBy}
-        aria-activedescendant={open && activeIndex >= 0 ? `${id}-opt-${activeIndex}` : undefined}
-        disabled={disabled}
-        onClick={toggleList}
-        onKeyDown={handleKeyDown}
-        className={
-          children
-            ? 'block w-full cursor-pointer [transition:filter_150ms_ease,scale_160ms_var(--ease-out)] enabled:hover:brightness-125 motion-safe:enabled:active:scale-97'
-            : 'flex w-full cursor-pointer items-center gap-2 border border-divider bg-surface px-2 py-1.5 text-left disabled:text-fg-subtle'
-        }
-      >
-        {children ? (
-          children
-        ) : (
-          <>
-            {renderOptionContent(selectedOption, false)}
+      {searchable && !children ? (
+        <div
+          className="flex w-full items-center gap-2 border border-divider bg-surface px-2 py-1.5 text-left focus-within:border-fg-muted"
+          onClick={() => inputRef.current?.focus()}
+        >
+          <input
+            ref={inputRef}
+            type="text"
+            role="combobox"
+            aria-autocomplete="list"
+            aria-haspopup="listbox"
+            aria-expanded={open}
+            aria-controls={`${id}-list`}
+            aria-labelledby={labelledBy}
+            aria-activedescendant={open && activeIndex >= 0 && visibleOptions[activeIndex] ? `${id}-opt-${activeIndex}` : undefined}
+            disabled={disabled}
+            autoComplete="off"
+            spellCheck={false}
+            value={open ? query : (selectedOption?.label ?? '')}
+            placeholder={selectedOption?.label ?? placeholder}
+            onFocus={() => {
+              if (!open && onPress?.() !== false) {
+                openList();
+              }
+            }}
+            onChange={(e) => {
+              setQuery(e.currentTarget.value);
+              if (!open) setOpen(true);
+              setActiveIndex(0);
+            }}
+            onKeyDown={handleKeyDown}
+            className="min-w-0 flex-1 bg-transparent text-fg placeholder:text-fg-subtle focus:outline-none disabled:text-fg-subtle"
+          />
+          {!open && selectedOption?.icons?.map((ic, idx) =>
+            ic.src ? (
+              <img
+                key={idx}
+                width={40}
+                height={40}
+                src={ic.src}
+                alt={ic.alt}
+                title={ic.alt}
+                className="w-4 shrink-0"
+                style={ic.filter ? { filter: ic.filter } : undefined}
+              />
+            ) : null,
+          )}
+          {!open && selectedOption?.rarities && selectedOption.rarities.length > 0 && (
+            <span className="flex shrink-0 gap-0.5" aria-label={selectedOption.rarities.join(', ')}>
+              {selectedOption.rarities.map((r, idx) => (
+                <span
+                  key={`${r}-${idx}`}
+                  title={r}
+                  className="size-2 bg-(--rarity)"
+                  style={{ '--rarity': rarityCssVar(r) } as React.CSSProperties}
+                />
+              ))}
+            </span>
+          )}
+          {open && query && (
+            <button
+              type="button"
+              aria-label="Clear search"
+              onMouseDown={(e) => e.preventDefault()}
+              onClick={() => {
+                setQuery('');
+                setActiveIndex(0);
+                inputRef.current?.focus();
+              }}
+              className="shrink-0 cursor-pointer px-0.5 text-fg-subtle transition-colors hover:text-fg"
+            >
+              ×
+            </button>
+          )}
+          <button
+            type="button"
+            tabIndex={-1}
+            aria-label={open ? 'Close options' : 'Open options'}
+            onMouseDown={(e) => e.preventDefault()}
+            onClick={(e) => {
+              e.stopPropagation();
+              if (open) {
+                setOpen(false);
+                inputRef.current?.blur();
+              } else {
+                inputRef.current?.focus();
+              }
+            }}
+            className="shrink-0 cursor-pointer p-0.5 text-fg-soft transition-colors hover:text-fg"
+          >
             <svg
               viewBox="0 0 10 6"
               aria-hidden="true"
-              className={['ml-auto w-2.5 shrink-0 fill-current', open ? 'rotate-180' : '']
+              className={['w-2.5 shrink-0 fill-current', open ? 'rotate-180' : '']
                 .filter(Boolean)
                 .join(' ')}
             >
               <path d="M0 0h10L5 6z" />
             </svg>
-          </>
-        )}
-      </button>
+          </button>
+        </div>
+      ) : (
+        <button
+          type="button"
+          role="combobox"
+          aria-haspopup="listbox"
+          aria-expanded={open}
+          aria-controls={`${id}-list`}
+          aria-labelledby={labelledBy}
+          aria-activedescendant={open && activeIndex >= 0 ? `${id}-opt-${activeIndex}` : undefined}
+          disabled={disabled}
+          onClick={toggleList}
+          onKeyDown={handleKeyDown}
+          className={
+            children
+              ? 'block w-full cursor-pointer [transition:filter_150ms_ease,scale_160ms_var(--ease-out)] enabled:hover:brightness-125 motion-safe:enabled:active:scale-97'
+              : 'flex w-full cursor-pointer items-center gap-2 border border-divider bg-surface px-2 py-1.5 text-left disabled:text-fg-subtle'
+          }
+        >
+          {children ? (
+            children
+          ) : (
+            <>
+              {renderOptionContent(selectedOption, false)}
+              <svg
+                viewBox="0 0 10 6"
+                aria-hidden="true"
+                className={['ml-auto w-2.5 shrink-0 fill-current', open ? 'rotate-180' : '']
+                  .filter(Boolean)
+                  .join(' ')}
+              >
+                <path d="M0 0h10L5 6z" />
+              </svg>
+            </>
+          )}
+        </button>
+      )}
 
       {open && (
         <div
@@ -307,46 +448,53 @@ export function Combobox({
             children ? 'mt-1' : 'border-t-0',
           ].join(' ')}
         >
-          {groupedOptions.map((grp, gIdx) => {
-            const renderItems = grp.items.map(({ option, i }) => (
-              <div
-                key={option.value || '__empty__'}
-                id={`${id}-opt-${i}`}
-                role="option"
-                aria-selected={option === selectedOption}
-                onPointerMove={() => setActiveIndex(i)}
-                onPointerEnter={(e) => handleOptionPointerEnter(e, option)}
-                onClick={() => chooseOption(option)}
-                className={[
-                  'flex cursor-pointer items-center gap-2 px-2 py-1.5',
-                  option.group ? 'scroll-mt-8' : '',
-                  i === activeIndex ? 'bg-divider' : '',
-                  option === selectedOption ? 'text-fg-muted' : '',
-                ]
-                  .filter(Boolean)
-                  .join(' ')}
-              >
-                {renderOptionContent(option, true)}
-              </div>
-            ));
-
-            if (!grp.group) {
-              return <React.Fragment key={`grp-${gIdx}`}>{renderItems}</React.Fragment>;
-            }
-
-            return (
-              <div key={grp.group} role="group" aria-labelledby={`${id}-grp-${gIdx}`}>
+          {groupedOptions.length === 0 ? (
+            <div className="px-2 py-2 text-sm text-fg-subtle">No matches found</div>
+          ) : (
+            groupedOptions.map((grp, gIdx) => {
+              const renderItems = grp.items.map(({ option, i }) => (
                 <div
-                  id={`${id}-grp-${gIdx}`}
-                  onPointerEnter={clearPreview}
-                  className="sticky top-0 z-10 bg-surface px-2 pt-2 pb-1 text-sm text-fg-subtle"
+                  key={option.value || '__empty__'}
+                  id={`${id}-opt-${i}`}
+                  role="option"
+                  aria-selected={option === selectedOption}
+                  onPointerMove={() => setActiveIndex(i)}
+                  onPointerEnter={(e) => handleOptionPointerEnter(e, option)}
+                  onMouseDown={(e) => {
+                    if (searchable) e.preventDefault();
+                  }}
+                  onClick={() => chooseOption(option)}
+                  className={[
+                    'flex cursor-pointer items-center gap-2 px-2 py-1.5',
+                    option.group ? 'scroll-mt-8' : '',
+                    i === activeIndex ? 'bg-divider' : '',
+                    option === selectedOption ? 'text-fg-muted' : '',
+                  ]
+                    .filter(Boolean)
+                    .join(' ')}
                 >
-                  {grp.group}
+                  {renderOptionContent(option, true)}
                 </div>
-                {renderItems}
-              </div>
-            );
-          })}
+              ));
+
+              if (!grp.group) {
+                return <React.Fragment key={`grp-${gIdx}`}>{renderItems}</React.Fragment>;
+              }
+
+              return (
+                <div key={grp.group} role="group" aria-labelledby={`${id}-grp-${gIdx}`}>
+                  <div
+                    id={`${id}-grp-${gIdx}`}
+                    onPointerEnter={clearPreview}
+                    className="sticky top-0 z-10 bg-surface px-2 pt-2 pb-1 text-sm text-fg-subtle"
+                  >
+                    {grp.group}
+                  </div>
+                  {renderItems}
+                </div>
+              );
+            })
+          )}
         </div>
       )}
 
