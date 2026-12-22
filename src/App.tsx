@@ -272,7 +272,7 @@ export function App() {
 
       <WelcomeDialog />
 
-      <footer className="mt-12 flex flex-col gap-8 border-t border-divider pt-12 sm:mt-24 sm:flex-row sm:justify-between">
+      <footer className="mt-12 border-t border-divider pt-12 sm:mt-24">
         <div className="text-fg-subtle">
           <p>
             inspired by <a href="https://rhea.sarl">rhea.sarl</a> (<a href="https://github.com/dvrp0">dvrp0_</a>) ·
@@ -284,17 +284,6 @@ export function App() {
           </p>
           <p>all related assets and content © Bungie, Inc.</p>
         </div>
-        <img
-          src={withBase('/_app/immutable/assets/footer.DG-GvcfW.webp')}
-          srcSet={`${withBase('/_app/immutable/assets/footer-480.RLdokh55.webp')} 480w, ${withBase('/_app/immutable/assets/footer.DG-GvcfW.webp')} 824w`}
-          sizes="(min-width: 640px) 384px, calc(100vw - 2rem)"
-          alt=""
-          width={824}
-          height={380}
-          loading="lazy"
-          decoding="async"
-          className="w-full sm:w-auto sm:max-w-96"
-        />
       </footer>
     </main>
   );
